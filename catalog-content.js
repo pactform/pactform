@@ -6,7 +6,7 @@
 /* PACTFORM_DATA:BEGIN */
 window.PACTFORM_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T09:46:28.000Z",
+  "updatedAt": "2026-12-04T10:00:14.000Z",
   "categories": [
     {
       "slug": "commercial",
@@ -8207,6 +8207,2561 @@ window.PACTFORM_DATA = {
         "chair-163/foto8.webp",
         "chair-163/foto9.webp",
         "chair-163/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-164",
+      "legacyKey": "chair-164",
+      "code": "164",
+      "name": "Chair 164",
+      "categories": [
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Lounge Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Soft & Rounded",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Hotel & Resort",
+        "Bar & Lounge",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Plush royal-blue velvet compact lounge armchair with tapered black legs.",
+      "dims": "approx. W680 x D720 x H800 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Hotel & Resort, Bar & Lounge, Workplace",
+      "images": [
+        "chair-164/foto1.webp",
+        "chair-164/foto2.webp",
+        "chair-164/foto3.webp",
+        "chair-164/foto4.webp",
+        "chair-164/foto5.webp",
+        "chair-164/foto6.webp",
+        "chair-164/foto7.webp",
+        "chair-164/foto8.webp",
+        "chair-164/foto9.webp",
+        "chair-164/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-165",
+      "legacyKey": "chair-165",
+      "code": "165",
+      "name": "Chair 165",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Classic",
+        "Tailored",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Charcoal button-tufted high-back dining chair with dark tapered legs.",
+      "dims": "approx. W480 x D560 x H900 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-165/foto1.webp",
+        "chair-165/foto2.webp",
+        "chair-165/foto3.webp",
+        "chair-165/foto4.webp",
+        "chair-165/foto5.webp",
+        "chair-165/foto6.webp",
+        "chair-165/foto7.webp",
+        "chair-165/foto8.webp",
+        "chair-165/foto9.webp",
+        "chair-165/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-166",
+      "legacyKey": "chair-166",
+      "code": "166",
+      "name": "Chair 166",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Classic",
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Warm brown textured woven high-back dining chair with dark tapered legs.",
+      "dims": "approx. W480 x D560 x H900 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-166/foto1.webp",
+        "chair-166/foto2.webp",
+        "chair-166/foto3.webp",
+        "chair-166/foto4.webp",
+        "chair-166/foto5.webp",
+        "chair-166/foto6.webp",
+        "chair-166/foto7.webp",
+        "chair-166/foto8.webp",
+        "chair-166/foto9.webp",
+        "chair-166/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-167",
+      "legacyKey": "chair-167",
+      "code": "167",
+      "name": "Chair 167",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Rattan & Cane",
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tropical",
+        "Lightweight"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Oval woven cane-back dining chair with teal upholstered seat and slim black steel legs.",
+      "dims": "approx. W490 x D530 x H840 mm",
+      "materialsText": "Rattan & Cane, Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-167/foto1.webp",
+        "chair-167/foto2.webp",
+        "chair-167/foto3.webp",
+        "chair-167/foto4.webp",
+        "chair-167/foto5.webp",
+        "chair-167/foto6.webp",
+        "chair-167/foto7.webp",
+        "chair-167/foto8.webp",
+        "chair-167/foto9.webp",
+        "chair-167/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-168",
+      "legacyKey": "chair-168",
+      "code": "168",
+      "name": "Chair 168",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Rattan & Cane",
+        "Steel",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Industrial",
+        "Warm Contemporary",
+        "Lightweight"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Woven cane-back dining armchair with terracotta upholstered seat and matte black tubular steel frame.",
+      "dims": "approx. W520 x D530 x H800 mm",
+      "materialsText": "Rattan & Cane, Steel, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Bar & Lounge",
+      "images": [
+        "chair-168/foto1.webp",
+        "chair-168/foto2.webp",
+        "chair-168/foto3.webp",
+        "chair-168/foto4.webp",
+        "chair-168/foto5.webp",
+        "chair-168/foto6.webp",
+        "chair-168/foto7.webp",
+        "chair-168/foto8.webp",
+        "chair-168/foto9.webp",
+        "chair-168/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-169",
+      "legacyKey": "chair-169",
+      "code": "169",
+      "name": "Chair 169",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Teal velvet curved-back bar stool on black steel legs with brass foot tips.",
+      "dims": "approx. W480 x D500 x H980 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-169/foto1.webp",
+        "chair-169/foto2.webp",
+        "chair-169/foto3.webp",
+        "chair-169/foto4.webp",
+        "chair-169/foto5.webp",
+        "chair-169/foto6.webp",
+        "chair-169/foto7.webp",
+        "chair-169/foto8.webp",
+        "chair-169/foto9.webp",
+        "chair-169/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-170",
+      "legacyKey": "chair-170",
+      "code": "170",
+      "name": "Chair 170",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Sculptural"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Slate-blue winged-back upholstered bar stool on black metal legs with brass tips.",
+      "dims": "approx. W490 x D510 x H1000 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-170/foto1.webp",
+        "chair-170/foto2.webp",
+        "chair-170/foto3.webp",
+        "chair-170/foto4.webp",
+        "chair-170/foto5.webp",
+        "chair-170/foto6.webp",
+        "chair-170/foto7.webp",
+        "chair-170/foto8.webp",
+        "chair-170/foto9.webp",
+        "chair-170/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-171",
+      "legacyKey": "chair-171",
+      "code": "171",
+      "name": "Chair 171",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Two-tone dark teal and light gray cut-out arched bar stool with brass-tipped black legs.",
+      "dims": "approx. W480 x D500 x H980 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-171/foto1.webp",
+        "chair-171/foto2.webp",
+        "chair-171/foto3.webp",
+        "chair-171/foto4.webp",
+        "chair-171/foto5.webp",
+        "chair-171/foto6.webp",
+        "chair-171/foto7.webp",
+        "chair-171/foto8.webp",
+        "chair-171/foto9.webp",
+        "chair-171/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-172",
+      "legacyKey": "chair-172",
+      "code": "172",
+      "name": "Chair 172",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Decorative"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Deep emerald-green velvet tub bar stool on black steel legs with brass foot caps.",
+      "dims": "approx. W500 x D510 x H980 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-172/foto1.webp",
+        "chair-172/foto2.webp",
+        "chair-172/foto3.webp",
+        "chair-172/foto4.webp",
+        "chair-172/foto5.webp",
+        "chair-172/foto6.webp",
+        "chair-172/foto7.webp",
+        "chair-172/foto8.webp",
+        "chair-172/foto9.webp",
+        "chair-172/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-173",
+      "legacyKey": "chair-173",
+      "code": "173",
+      "name": "Chair 173",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Warm ochre-orange upholstered bar stool with rounded backrest and brass-tipped black legs.",
+      "dims": "approx. W480 x D500 x H990 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-173/foto1.webp",
+        "chair-173/foto2.webp",
+        "chair-173/foto3.webp",
+        "chair-173/foto4.webp",
+        "chair-173/foto5.webp",
+        "chair-173/foto6.webp",
+        "chair-173/foto7.webp",
+        "chair-173/foto8.webp",
+        "chair-173/foto9.webp",
+        "chair-173/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-174",
+      "legacyKey": "chair-174",
+      "code": "174",
+      "name": "Chair 174",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Dark forest-green upholstered bar stool with curved backrest and brass-tipped black legs.",
+      "dims": "approx. W480 x D500 x H990 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-174/foto1.webp",
+        "chair-174/foto2.webp",
+        "chair-174/foto3.webp",
+        "chair-174/foto4.webp",
+        "chair-174/foto5.webp",
+        "chair-174/foto6.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-175",
+      "legacyKey": "chair-175",
+      "code": "175",
+      "name": "Chair 175",
+      "categories": [
+        "dining-chairs",
+        "commercial",
+        "outdoor"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Covered Outdoor",
+      "materials": [
+        "Rattan & Cane",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Tropical",
+        "Warm Contemporary",
+        "Organic"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Natural rattan and bentwood bistro dining chair with woven cane back and seat.",
+      "dims": "approx. W480 x D520 x H840 mm",
+      "materialsText": "Rattan & Cane, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-175/foto1.webp",
+        "chair-175/foto2.webp",
+        "chair-175/foto3.webp",
+        "chair-175/foto4.webp",
+        "chair-175/foto5.webp",
+        "chair-175/foto6.webp",
+        "chair-175/foto7.webp",
+        "chair-175/foto8.webp",
+        "chair-175/foto9.webp",
+        "chair-175/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-176",
+      "legacyKey": "chair-176",
+      "code": "176",
+      "name": "Chair 176",
+      "categories": [
+        "dining-chairs",
+        "commercial",
+        "outdoor"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Covered Outdoor",
+      "materials": [
+        "Rattan & Cane",
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Tropical",
+        "Classic",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Natural timber medallion cane-back dining chair with soft gray upholstered seat.",
+      "dims": "approx. W480 x D520 x H850 mm",
+      "materialsText": "Rattan & Cane, Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-176/foto1.webp",
+        "chair-176/foto2.webp",
+        "chair-176/foto3.webp",
+        "chair-176/foto4.webp",
+        "chair-176/foto5.webp",
+        "chair-176/foto6.webp",
+        "chair-176/foto7.webp",
+        "chair-176/foto8.webp",
+        "chair-176/foto9.webp",
+        "chair-176/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-177",
+      "legacyKey": "chair-177",
+      "code": "177",
+      "name": "Chair 177",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Rattan & Cane"
+      ],
+      "styles": [
+        "Classic",
+        "Warm Contemporary",
+        "Organic"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Black bentwood dining chair with natural woven cane backrest and seat.",
+      "dims": "approx. W490 x D530 x H840 mm",
+      "materialsText": "Solid Timber, Rattan & Cane",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-177/foto1.webp",
+        "chair-177/foto2.webp",
+        "chair-177/foto3.webp",
+        "chair-177/foto4.webp",
+        "chair-177/foto5.webp",
+        "chair-177/foto6.webp",
+        "chair-177/foto7.webp",
+        "chair-177/foto8.webp",
+        "chair-177/foto9.webp",
+        "chair-177/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-178",
+      "legacyKey": "chair-178",
+      "code": "178",
+      "name": "Chair 178",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Rattan & Cane"
+      ],
+      "styles": [
+        "Classic",
+        "Mid-century Inspired",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Black solid timber café dining chair with natural woven rattan back and seat.",
+      "dims": "approx. W480 x D520 x H850 mm",
+      "materialsText": "Solid Timber, Rattan & Cane",
+      "goodFor": "Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-178/foto1.webp",
+        "chair-178/foto2.webp",
+        "chair-178/foto3.webp",
+        "chair-178/foto4.webp",
+        "chair-178/foto5.webp",
+        "chair-178/foto6.webp",
+        "chair-178/foto7.webp",
+        "chair-178/foto8.webp",
+        "chair-178/foto9.webp",
+        "chair-178/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-179",
+      "legacyKey": "chair-179",
+      "code": "179",
+      "name": "Chair 179",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Rattan & Cane",
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tropical",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Terracotta-orange upholstered dining chair with woven cane back panel and black metal legs.",
+      "dims": "approx. W520 x D540 x H810 mm",
+      "materialsText": "Rattan & Cane, Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-179/foto1.webp",
+        "chair-179/foto2.webp",
+        "chair-179/foto3.webp",
+        "chair-179/foto4.webp",
+        "chair-179/foto5.webp",
+        "chair-179/foto6.webp",
+        "chair-179/foto7.webp",
+        "chair-179/foto8.webp",
+        "chair-179/foto9.webp",
+        "chair-179/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-180",
+      "legacyKey": "chair-180",
+      "code": "180",
+      "name": "Chair 180",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Burnt-orange upholstered bar stool with curved winged back and brass-tipped black legs.",
+      "dims": "approx. W490 x D510 x H990 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-180/foto1.webp",
+        "chair-180/foto2.webp",
+        "chair-180/foto3.webp",
+        "chair-180/foto4.webp",
+        "chair-180/foto5.webp",
+        "chair-180/foto6.webp",
+        "chair-180/foto7.webp",
+        "chair-180/foto8.webp",
+        "chair-180/foto9.webp",
+        "chair-180/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-181",
+      "legacyKey": "chair-181",
+      "code": "181",
+      "name": "Chair 181",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Decorative"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Two-tone light gray and terracotta-orange upholstered bar stool with brass-tipped black legs.",
+      "dims": "approx. W490 x D510 x H1000 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-181/foto1.webp",
+        "chair-181/foto2.webp",
+        "chair-181/foto3.webp",
+        "chair-181/foto4.webp",
+        "chair-181/foto5.webp",
+        "chair-181/foto6.webp",
+        "chair-181/foto7.webp",
+        "chair-181/foto8.webp",
+        "chair-181/foto9.webp",
+        "chair-181/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-182",
+      "legacyKey": "chair-182",
+      "code": "182",
+      "name": "Chair 182",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Decorative",
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Deep navy-blue diamond-quilted velvet bar stool on black steel legs with brass footrest and tips.",
+      "dims": "approx. W490 x D510 x H1010 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-182/foto1.webp",
+        "chair-182/foto2.webp",
+        "chair-182/foto3.webp",
+        "chair-182/foto4.webp",
+        "chair-182/foto5.webp",
+        "chair-182/foto6.webp",
+        "chair-182/foto7.webp",
+        "chair-182/foto8.webp",
+        "chair-182/foto9.webp",
+        "chair-182/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-183",
+      "legacyKey": "chair-183",
+      "code": "183",
+      "name": "Chair 183",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Chestnut-brown upholstered bar stool with stitched curved back and brass-tipped black legs.",
+      "dims": "approx. W480 x D500 x H990 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-183/foto1.webp",
+        "chair-183/foto2.webp",
+        "chair-183/foto3.webp",
+        "chair-183/foto4.webp",
+        "chair-183/foto5.webp",
+        "chair-183/foto6.webp",
+        "chair-183/foto7.webp",
+        "chair-183/foto8.webp",
+        "chair-183/foto9.webp",
+        "chair-183/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-184",
+      "legacyKey": "chair-184",
+      "code": "184",
+      "name": "Chair 184",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Light-gray minimalist upholstered bar stool on black metal legs with brass tips.",
+      "dims": "approx. W470 x D500 x H990 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Workplace",
+      "images": [
+        "chair-184/foto1.webp",
+        "chair-184/foto2.webp",
+        "chair-184/foto3.webp",
+        "chair-184/foto4.webp",
+        "chair-184/foto5.webp",
+        "chair-184/foto6.webp",
+        "chair-184/foto7.webp",
+        "chair-184/foto8.webp",
+        "chair-184/foto9.webp",
+        "chair-184/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-185",
+      "legacyKey": "chair-185",
+      "code": "185",
+      "name": "Chair 185",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Decorative"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Warm orange vertically-channelled arched-back bar stool with brass-tipped black legs.",
+      "dims": "approx. W480 x D500 x H990 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-185/foto1.webp",
+        "chair-185/foto2.webp",
+        "chair-185/foto3.webp",
+        "chair-185/foto4.webp",
+        "chair-185/foto5.webp",
+        "chair-185/foto6.webp",
+        "chair-185/foto7.webp",
+        "chair-185/foto8.webp",
+        "chair-185/foto9.webp",
+        "chair-185/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-186",
+      "legacyKey": "chair-186",
+      "code": "186",
+      "name": "Chair 186",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Rattan & Cane",
+        "Steel",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Industrial",
+        "Lightweight"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Oval woven cane backrest dining chair with terracotta padded seat and slim black metal legs.",
+      "dims": "approx. W490 x D530 x H820 mm",
+      "materialsText": "Rattan & Cane, Steel, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Bar & Lounge",
+      "images": [
+        "chair-186/foto1.webp",
+        "chair-186/foto2.webp",
+        "chair-186/foto3.webp",
+        "chair-186/foto4.webp",
+        "chair-186/foto5.webp",
+        "chair-186/foto6.webp",
+        "chair-186/foto7.webp",
+        "chair-186/foto8.webp",
+        "chair-186/foto9.webp",
+        "chair-186/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-187",
+      "legacyKey": "chair-187",
+      "code": "187",
+      "name": "Chair 187",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Scandinavian",
+        "Mid-century Inspired",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Black upholstered bent-back dining chair with natural oak tapered wooden legs.",
+      "dims": "approx. W480 x D510 x H790 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Workplace",
+      "images": [
+        "chair-187/foto1.webp",
+        "chair-187/foto2.webp",
+        "chair-187/foto3.webp",
+        "chair-187/foto4.webp",
+        "chair-187/foto5.webp",
+        "chair-187/foto6.webp",
+        "chair-187/foto7.webp",
+        "chair-187/foto8.webp",
+        "chair-187/foto9.webp",
+        "chair-187/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-188",
+      "legacyKey": "chair-188",
+      "code": "188",
+      "name": "Chair 188",
+      "categories": [
+        "dining-chairs",
+        "commercial",
+        "outdoor"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Covered Outdoor",
+      "materials": [
+        "Solid Timber",
+        "Rattan & Cane"
+      ],
+      "styles": [
+        "Scandinavian",
+        "Tropical",
+        "Organic"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Natural solid oak armchair with woven cane backrest and seat.",
+      "dims": "approx. W540 x D530 x H800 mm",
+      "materialsText": "Solid Timber, Rattan & Cane",
+      "goodFor": "Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-188/foto1.webp",
+        "chair-188/foto2.webp",
+        "chair-188/foto3.webp",
+        "chair-188/foto4.webp",
+        "chair-188/foto5.webp",
+        "chair-188/foto6.webp",
+        "chair-188/foto7.webp",
+        "chair-188/foto8.webp",
+        "chair-188/foto9.webp",
+        "chair-188/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-189",
+      "legacyKey": "chair-189",
+      "code": "189",
+      "name": "Chair 189",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Mid-century Inspired",
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Walnut timber armchair with olive-green leather upholstered seat and backrest.",
+      "dims": "approx. W570 x D550 x H780 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-189/foto1.webp",
+        "chair-189/foto2.webp",
+        "chair-189/foto3.webp",
+        "chair-189/foto4.webp",
+        "chair-189/foto5.webp",
+        "chair-189/foto6.webp",
+        "chair-189/foto7.webp",
+        "chair-189/foto8.webp",
+        "chair-189/foto9.webp",
+        "chair-189/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-190",
+      "legacyKey": "chair-190",
+      "code": "190",
+      "name": "Chair 190",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Scandinavian",
+        "Minimal",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Scandinavian natural oak dining chair with curved wooden back rail and gray upholstered seat.",
+      "dims": "approx. W510 x D520 x H780 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-190/foto1.webp",
+        "chair-190/foto2.webp",
+        "chair-190/foto3.webp",
+        "chair-190/foto4.webp",
+        "chair-190/foto5.webp",
+        "chair-190/foto6.webp",
+        "chair-190/foto7.webp",
+        "chair-190/foto8.webp",
+        "chair-190/foto9.webp",
+        "chair-190/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-191",
+      "legacyKey": "chair-191",
+      "code": "191",
+      "name": "Chair 191",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Decorative"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Burnt-orange fluted-back upholstered bar stool on black tapered legs with brass tips.",
+      "dims": "approx. W490 x D510 x H980 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-191/foto1.webp",
+        "chair-191/foto2.webp",
+        "chair-191/foto3.webp",
+        "chair-191/foto4.webp",
+        "chair-191/foto5.webp",
+        "chair-191/foto6.webp",
+        "chair-191/foto7.webp",
+        "chair-191/foto8.webp",
+        "chair-191/foto9.webp",
+        "chair-191/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-192",
+      "legacyKey": "chair-192",
+      "code": "192",
+      "name": "Chair 192",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Two-tone cream and charcoal open-back bar stool with brushed brass arm accents and black steel frame.",
+      "dims": "approx. W510 x D510 x H990 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-192/foto1.webp",
+        "chair-192/foto2.webp",
+        "chair-192/foto3.webp",
+        "chair-192/foto4.webp",
+        "chair-192/foto5.webp",
+        "chair-192/foto6.webp",
+        "chair-192/foto7.webp",
+        "chair-192/foto8.webp",
+        "chair-192/foto9.webp",
+        "chair-192/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-193",
+      "legacyKey": "chair-193",
+      "code": "193",
+      "name": "Chair 193",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Warm camel upholstered curved-back bar stool on walnut timber legs with brass footrest.",
+      "dims": "approx. W520 x D520 x H990 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-193/foto1.webp",
+        "chair-193/foto2.webp",
+        "chair-193/foto3.webp",
+        "chair-193/foto4.webp",
+        "chair-193/foto5.webp",
+        "chair-193/foto6.webp",
+        "chair-193/foto7.webp",
+        "chair-193/foto8.webp",
+        "chair-193/foto9.webp",
+        "chair-193/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-194",
+      "legacyKey": "chair-194",
+      "code": "194",
+      "name": "Chair 194",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Two-tone light gray and terracotta-accented bar stool on slim dark legs with brass footrest.",
+      "dims": "approx. W490 x D500 x H990 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-194/foto1.webp",
+        "chair-194/foto2.webp",
+        "chair-194/foto3.webp",
+        "chair-194/foto4.webp",
+        "chair-194/foto5.webp",
+        "chair-194/foto6.webp",
+        "chair-194/foto7.webp",
+        "chair-194/foto8.webp",
+        "chair-194/foto9.webp",
+        "chair-194/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-195",
+      "legacyKey": "chair-195",
+      "code": "195",
+      "name": "Chair 195",
+      "categories": [
+        "bar-stools",
+        "commercial",
+        "office"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Tailored",
+        "Industrial"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Minimalist taupe-gray leather low-back bar stool on a slender matte dark steel base.",
+      "dims": "approx. W450 x D480 x H980 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Workplace",
+      "images": [
+        "chair-195/foto1.webp",
+        "chair-195/foto2.webp",
+        "chair-195/foto3.webp",
+        "chair-195/foto4.webp",
+        "chair-195/foto5.webp",
+        "chair-195/foto6.webp",
+        "chair-195/foto7.webp",
+        "chair-195/foto8.webp",
+        "chair-195/foto9.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-196",
+      "legacyKey": "chair-196",
+      "code": "196",
+      "name": "Chair 196",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Plywood",
+        "Steel"
+      ],
+      "styles": [
+        "Industrial",
+        "Mid-century Inspired",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café"
+      ],
+      "features": [],
+      "desc": "Walnut bentwood backrest and seat bar stool on light wood and black metal legs.",
+      "dims": "approx. W460 x D490 x H990 mm",
+      "materialsText": "Solid Timber, Plywood, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café",
+      "images": [
+        "chair-196/foto1.webp",
+        "chair-196/foto2.webp",
+        "chair-196/foto3.webp",
+        "chair-196/foto4.webp",
+        "chair-196/foto5.webp",
+        "chair-196/foto6.webp",
+        "chair-196/foto7.webp",
+        "chair-196/foto8.webp",
+        "chair-196/foto9.webp",
+        "chair-196/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-197",
+      "legacyKey": "chair-197",
+      "code": "197",
+      "name": "Chair 197",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Polymer",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Scandinavian",
+        "Minimal",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Education"
+      ],
+      "features": [],
+      "desc": "Molded taupe-brown polypropylene tub shell dining chair on solid natural oak legs.",
+      "dims": "approx. W550 x D520 x H780 mm",
+      "materialsText": "Polymer, Solid Timber",
+      "goodFor": "Restaurant & Café, Workplace, Education",
+      "images": [
+        "chair-197/foto1.webp",
+        "chair-197/foto2.webp",
+        "chair-197/foto3.webp",
+        "chair-197/foto4.webp",
+        "chair-197/foto5.webp",
+        "chair-197/foto6.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-198",
+      "legacyKey": "chair-198",
+      "code": "198",
+      "name": "Chair 198",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Industrial",
+        "Mid-century Inspired",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Cognac ribbed leather café dining chair with matte black tubular steel frame.",
+      "dims": "approx. W470 x D520 x H820 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Bar & Lounge",
+      "images": [
+        "chair-198/foto1.webp",
+        "chair-198/foto2.webp",
+        "chair-198/foto3.webp",
+        "chair-198/foto4.webp",
+        "chair-198/foto5.webp",
+        "chair-198/foto6.webp",
+        "chair-198/foto7.webp",
+        "chair-198/foto8.webp",
+        "chair-198/foto9.webp",
+        "chair-198/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-199",
+      "legacyKey": "chair-199",
+      "code": "199",
+      "name": "Chair 199",
+      "categories": [
+        "dining-chairs",
+        "commercial",
+        "outdoor"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Outdoor",
+      "materials": [
+        "Steel",
+        "Aluminium"
+      ],
+      "styles": [
+        "Industrial",
+        "Lightweight",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Pool Decks"
+      ],
+      "features": [
+        "Stackable"
+      ],
+      "desc": "Mustard-yellow powder-coated slatted metal outdoor armchair.",
+      "dims": "approx. W540 x D540 x H790 mm",
+      "materialsText": "Steel, Aluminium",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Pool Decks",
+      "images": [
+        "chair-199/foto1.webp",
+        "chair-199/foto2.webp",
+        "chair-199/foto3.webp",
+        "chair-199/foto4.webp",
+        "chair-199/foto5.webp",
+        "chair-199/foto6.webp",
+        "chair-199/foto7.webp",
+        "chair-199/foto8.webp",
+        "chair-199/foto9.webp",
+        "chair-199/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-200",
+      "legacyKey": "chair-200",
+      "code": "200",
+      "name": "Chair 200",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Polymer",
+        "Stainless Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Lightweight",
+        "Industrial"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Public & Cultural Space",
+        "Workplace"
+      ],
+      "features": [
+        "Stackable"
+      ],
+      "desc": "Clear transparent polycarbonate folding chair with chrome-plated steel frame.",
+      "dims": "approx. W470 x D490 x H780 mm",
+      "materialsText": "Polymer, Stainless Steel",
+      "goodFor": "Restaurant & Café, Public & Cultural Space, Workplace",
+      "images": [
+        "chair-200/foto1.webp",
+        "chair-200/foto2.webp",
+        "chair-200/foto3.webp",
+        "chair-200/foto4.webp",
+        "chair-200/foto5.webp",
+        "chair-200/foto6.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-201",
+      "legacyKey": "chair-201",
+      "code": "201",
+      "name": "Chair 201",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Polymer",
+        "Stainless Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Lightweight",
+        "Industrial"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Public & Cultural Space",
+        "Workplace"
+      ],
+      "features": [
+        "Stackable"
+      ],
+      "desc": "Amber-orange transparent polycarbonate folding chair with chrome-plated steel frame.",
+      "dims": "approx. W470 x D490 x H780 mm",
+      "materialsText": "Polymer, Stainless Steel",
+      "goodFor": "Restaurant & Café, Public & Cultural Space, Workplace",
+      "images": [
+        "chair-201/foto1.webp",
+        "chair-201/foto2.webp",
+        "chair-201/foto3.webp",
+        "chair-201/foto4.webp",
+        "chair-201/foto5.webp",
+        "chair-201/foto6.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-202",
+      "legacyKey": "chair-202",
+      "code": "202",
+      "name": "Chair 202",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Rattan & Cane",
+        "Steel"
+      ],
+      "styles": [
+        "Industrial",
+        "Tropical",
+        "Lightweight"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café"
+      ],
+      "features": [],
+      "desc": "Woven natural cane backrest and seat bar stool on a slim black steel frame.",
+      "dims": "approx. W460 x D480 x H990 mm",
+      "materialsText": "Rattan & Cane, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café",
+      "images": [
+        "chair-202/foto1.webp",
+        "chair-202/foto2.webp",
+        "chair-202/foto3.webp",
+        "chair-202/foto4.webp",
+        "chair-202/foto5.webp",
+        "chair-202/foto6.webp",
+        "chair-202/foto7.webp",
+        "chair-202/foto8.webp",
+        "chair-202/foto9.webp",
+        "chair-202/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-203",
+      "legacyKey": "chair-203",
+      "code": "203",
+      "name": "Chair 203",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Rattan & Cane",
+        "Solid Timber",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Industrial",
+        "Organic"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café"
+      ],
+      "features": [],
+      "desc": "Curved cane-back bar stool with natural wood seat and black steel legs.",
+      "dims": "approx. W490 x D500 x H980 mm",
+      "materialsText": "Rattan & Cane, Solid Timber, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café",
+      "images": [
+        "chair-203/foto1.webp",
+        "chair-203/foto2.webp",
+        "chair-203/foto3.webp",
+        "chair-203/foto4.webp",
+        "chair-203/foto5.webp",
+        "chair-203/foto6.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-204",
+      "legacyKey": "chair-204",
+      "code": "204",
+      "name": "Chair 204",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Mid-century Inspired",
+        "Warm Contemporary",
+        "Sculptural"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Two-tone terracotta and gray curved tub bar stool on geometric wire-braced steel legs.",
+      "dims": "approx. W520 x D520 x H980 mm",
+      "materialsText": "Fabric Upholstery, Leather Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-204/foto1.webp",
+        "chair-204/foto2.webp",
+        "chair-204/foto3.webp",
+        "chair-204/foto4.webp",
+        "chair-204/foto5.webp",
+        "chair-204/foto6.webp",
+        "chair-204/foto7.webp",
+        "chair-204/foto8.webp",
+        "chair-204/foto9.webp",
+        "chair-204/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-205",
+      "legacyKey": "chair-205",
+      "code": "205",
+      "name": "Chair 205",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Minimal",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Deep navy-blue velvet rounded bar stool on brushed brass-finished metal legs.",
+      "dims": "approx. W460 x D490 x H990 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-205/foto1.webp",
+        "chair-205/foto2.webp",
+        "chair-205/foto3.webp",
+        "chair-205/foto4.webp",
+        "chair-205/foto5.webp",
+        "chair-205/foto6.webp",
+        "chair-205/foto7.webp",
+        "chair-205/foto8.webp",
+        "chair-205/foto9.webp",
+        "chair-205/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-206",
+      "legacyKey": "chair-206",
+      "code": "206",
+      "name": "Chair 206",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Steel",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Lightweight",
+        "Geometric",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Brushed brass wire-basket backrest bar stool with cream upholstered seat pad.",
+      "dims": "approx. W490 x D500 x H980 mm",
+      "materialsText": "Steel, Fabric Upholstery",
+      "goodFor": "Bar & Lounge, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-206/foto1.webp",
+        "chair-206/foto2.webp",
+        "chair-206/foto3.webp",
+        "chair-206/foto4.webp",
+        "chair-206/foto5.webp",
+        "chair-206/foto6.webp",
+        "chair-206/foto7.webp",
+        "chair-206/foto8.webp",
+        "chair-206/foto9.webp",
+        "chair-206/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-207",
+      "legacyKey": "chair-207",
+      "code": "207",
+      "name": "Chair 207",
+      "categories": [
+        "bar-stools",
+        "commercial"
+      ],
+      "productType": "Bar Stools",
+      "location": "Indoor",
+      "materials": [
+        "Steel",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Industrial",
+        "Classic",
+        "Lightweight"
+      ],
+      "settings": [
+        "Bar & Lounge",
+        "Restaurant & Café"
+      ],
+      "features": [],
+      "desc": "Black spindled Windsor-inspired metal bar stool with charcoal upholstered seat.",
+      "dims": "approx. W460 x D490 x H1000 mm",
+      "materialsText": "Steel, Fabric Upholstery",
+      "goodFor": "Bar & Lounge, Restaurant & Café",
+      "images": [
+        "chair-207/foto1.webp",
+        "chair-207/foto2.webp",
+        "chair-207/foto3.webp",
+        "chair-207/foto4.webp",
+        "chair-207/foto5.webp",
+        "chair-207/foto6.webp",
+        "chair-207/foto7.webp",
+        "chair-207/foto8.webp",
+        "chair-207/foto9.webp",
+        "chair-207/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-208",
+      "legacyKey": "chair-208",
+      "code": "208",
+      "name": "Chair 208",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Warm taupe upholstered curved-back dining armchair on a solid walnut timber frame.",
+      "dims": "approx. W580 x D550 x H780 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-208/foto1.webp",
+        "chair-208/foto2.webp",
+        "chair-208/foto3.webp",
+        "chair-208/foto4.webp",
+        "chair-208/foto5.webp",
+        "chair-208/foto6.webp",
+        "chair-208/foto7.webp",
+        "chair-208/foto8.webp",
+        "chair-208/foto9.webp",
+        "chair-208/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-209",
+      "legacyKey": "chair-209",
+      "code": "209",
+      "name": "Chair 209",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm stone-taupe curved tub dining armchair with walnut tapered wooden legs.",
+      "dims": "approx. W570 x D560 x H790 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-209/foto1.webp",
+        "chair-209/foto2.webp",
+        "chair-209/foto3.webp",
+        "chair-209/foto4.webp",
+        "chair-209/foto5.webp",
+        "chair-209/foto6.webp",
+        "chair-209/foto7.webp",
+        "chair-209/foto8.webp",
+        "chair-209/foto9.webp",
+        "chair-209/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-210",
+      "legacyKey": "chair-210",
+      "code": "210",
+      "name": "Chair 210",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Decorative"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Charcoal vertically-fluted high-back dining chair on dark walnut legs with brass tips.",
+      "dims": "approx. W510 x D550 x H840 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-210/foto1.webp",
+        "chair-210/foto2.webp",
+        "chair-210/foto3.webp",
+        "chair-210/foto4.webp",
+        "chair-210/foto5.webp",
+        "chair-210/foto6.webp",
+        "chair-210/foto7.webp",
+        "chair-210/foto8.webp",
+        "chair-210/foto9.webp",
+        "chair-210/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-211",
+      "legacyKey": "chair-211",
+      "code": "211",
+      "name": "Chair 211",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Classic",
+        "Warm Contemporary",
+        "Organic"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Walnut Ming-inspired spindled timber armchair with cognac leather upholstered seat.",
+      "dims": "approx. W560 x D540 x H820 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-211/foto1.webp",
+        "chair-211/foto2.webp",
+        "chair-211/foto3.webp",
+        "chair-211/foto4.webp",
+        "chair-211/foto5.webp",
+        "chair-211/foto6.webp",
+        "chair-211/foto7.webp",
+        "chair-211/foto8.webp",
+        "chair-211/foto9.webp",
+        "chair-211/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-212",
+      "legacyKey": "chair-212",
+      "code": "212",
+      "name": "Chair 212",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Taupe leather upholstered low-arm dining and meeting chair on dark tapered legs.",
+      "dims": "approx. W550 x D550 x H820 mm",
+      "materialsText": "Leather Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-212/foto1.webp",
+        "chair-212/foto2.webp",
+        "chair-212/foto3.webp",
+        "chair-212/foto4.webp",
+        "chair-212/foto5.webp",
+        "chair-212/foto6.webp",
+        "chair-212/foto7.webp",
+        "chair-212/foto8.webp",
+        "chair-212/foto9.webp",
+        "chair-212/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-213",
+      "legacyKey": "chair-213",
+      "code": "213",
+      "name": "Chair 213",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Decorative"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Dark charcoal quilted velvet tub armchair with brass trim and brass-tipped black legs.",
+      "dims": "approx. W560 x D560 x H800 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-213/foto1.webp",
+        "chair-213/foto2.webp",
+        "chair-213/foto3.webp",
+        "chair-213/foto4.webp",
+        "chair-213/foto5.webp",
+        "chair-213/foto6.webp",
+        "chair-213/foto7.webp",
+        "chair-213/foto8.webp",
+        "chair-213/foto9.webp",
+        "chair-213/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-214",
+      "legacyKey": "chair-214",
+      "code": "214",
+      "name": "Chair 214",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm taupe curved wrap-around dining armchair with slender black metal legs.",
+      "dims": "approx. W560 x D560 x H800 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-214/foto1.webp",
+        "chair-214/foto2.webp",
+        "chair-214/foto3.webp",
+        "chair-214/foto4.webp",
+        "chair-214/foto5.webp",
+        "chair-214/foto6.webp",
+        "chair-214/foto7.webp",
+        "chair-214/foto8.webp",
+        "chair-214/foto9.webp",
+        "chair-214/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-215",
+      "legacyKey": "chair-215",
+      "code": "215",
+      "name": "Chair 215",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm sand-beige winged upholstered dining armchair on black legs with brass foot caps.",
+      "dims": "approx. W570 x D570 x H820 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-215/foto1.webp",
+        "chair-215/foto2.webp",
+        "chair-215/foto3.webp",
+        "chair-215/foto4.webp",
+        "chair-215/foto5.webp",
+        "chair-215/foto6.webp",
+        "chair-215/foto7.webp",
+        "chair-215/foto8.webp",
+        "chair-215/foto9.webp",
+        "chair-215/foto10.webp"
       ],
       "captions": [],
       "published": true,
