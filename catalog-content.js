@@ -6,7 +6,7 @@
 /* PACTFORM_DATA:BEGIN */
 window.PACTFORM_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T10:00:14.000Z",
+  "updatedAt": "2026-12-04T10:11:14.000Z",
   "categories": [
     {
       "slug": "commercial",
@@ -10762,6 +10762,2036 @@ window.PACTFORM_DATA = {
         "chair-215/foto8.webp",
         "chair-215/foto9.webp",
         "chair-215/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-216",
+      "legacyKey": "chair-216",
+      "code": "216",
+      "name": "Chair 216",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Classic",
+        "Warm Contemporary",
+        "Organic"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Walnut Ming-inspired open-back solid timber dining chair with cognac leather seat.",
+      "dims": "approx. W500 x D520 x H850 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-216/foto1.webp",
+        "chair-216/foto2.webp",
+        "chair-216/foto3.webp",
+        "chair-216/foto4.webp",
+        "chair-216/foto5.webp",
+        "chair-216/foto6.webp",
+        "chair-216/foto7.webp",
+        "chair-216/foto8.webp",
+        "chair-216/foto9.webp",
+        "chair-216/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-217",
+      "legacyKey": "chair-217",
+      "code": "217",
+      "name": "Chair 217",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Classic",
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "High-back cream upholstered dining chair framed in solid walnut timber.",
+      "dims": "approx. W520 x D560 x H900 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-217/foto1.webp",
+        "chair-217/foto2.webp",
+        "chair-217/foto3.webp",
+        "chair-217/foto4.webp",
+        "chair-217/foto5.webp",
+        "chair-217/foto6.webp",
+        "chair-217/foto7.webp",
+        "chair-217/foto8.webp",
+        "chair-217/foto9.webp",
+        "chair-217/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-218",
+      "legacyKey": "chair-218",
+      "code": "218",
+      "name": "Chair 218",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm taupe upholstered wrap-around dining armchair on a solid walnut frame.",
+      "dims": "approx. W570 x D560 x H800 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-218/foto1.webp",
+        "chair-218/foto2.webp",
+        "chair-218/foto3.webp",
+        "chair-218/foto4.webp",
+        "chair-218/foto5.webp",
+        "chair-218/foto6.webp",
+        "chair-218/foto7.webp",
+        "chair-218/foto8.webp",
+        "chair-218/foto9.webp",
+        "chair-218/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-219",
+      "legacyKey": "chair-219",
+      "code": "219",
+      "name": "Chair 219",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Mid-century Inspired",
+        "Tailored",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Dark espresso curved-rail timber dining armchair with tailored dove-gray upholstery.",
+      "dims": "approx. W560 x D540 x H790 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-219/foto1.webp",
+        "chair-219/foto2.webp",
+        "chair-219/foto3.webp",
+        "chair-219/foto4.webp",
+        "chair-219/foto5.webp",
+        "chair-219/foto6.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-220",
+      "legacyKey": "chair-220",
+      "code": "220",
+      "name": "Chair 220",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Warm beige open-back curved dining armchair on tapered walnut wooden legs.",
+      "dims": "approx. W560 x D540 x H790 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-220/foto1.webp",
+        "chair-220/foto2.webp",
+        "chair-220/foto3.webp",
+        "chair-220/foto4.webp",
+        "chair-220/foto5.webp",
+        "chair-220/foto6.webp",
+        "chair-220/foto7.webp",
+        "chair-220/foto8.webp",
+        "chair-220/foto9.webp",
+        "chair-220/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-221",
+      "legacyKey": "chair-221",
+      "code": "221",
+      "name": "Chair 221",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Sculptural",
+        "Tailored",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Hotel & Resort",
+        "Workplace",
+        "Restaurant & Café"
+      ],
+      "features": [],
+      "desc": "Architectural split-back gray upholstered dining armchair with dark timber frame.",
+      "dims": "approx. W570 x D560 x H860 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Hotel & Resort, Workplace, Restaurant & Café",
+      "images": [
+        "chair-221/foto1.webp",
+        "chair-221/foto2.webp",
+        "chair-221/foto3.webp",
+        "chair-221/foto4.webp",
+        "chair-221/foto5.webp",
+        "chair-221/foto6.webp",
+        "chair-221/foto7.webp",
+        "chair-221/foto8.webp",
+        "chair-221/foto9.webp",
+        "chair-221/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-222",
+      "legacyKey": "chair-222",
+      "code": "222",
+      "name": "Chair 222",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Sculptural",
+        "Tailored"
+      ],
+      "settings": [
+        "Hotel & Resort",
+        "Workplace",
+        "Restaurant & Café"
+      ],
+      "features": [],
+      "desc": "Curved open-arm dark timber dining chair with tapered gray upholstered back panel.",
+      "dims": "approx. W560 x D550 x H830 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Hotel & Resort, Workplace, Restaurant & Café",
+      "images": [
+        "chair-222/foto1.webp",
+        "chair-222/foto2.webp",
+        "chair-222/foto3.webp",
+        "chair-222/foto4.webp",
+        "chair-222/foto5.webp",
+        "chair-222/foto6.webp",
+        "chair-222/foto7.webp",
+        "chair-222/foto8.webp",
+        "chair-222/foto9.webp",
+        "chair-222/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-223",
+      "legacyKey": "chair-223",
+      "code": "223",
+      "name": "Chair 223",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Decorative",
+        "Classic",
+        "Tailored"
+      ],
+      "settings": [
+        "Hotel & Resort",
+        "Restaurant & Café"
+      ],
+      "features": [],
+      "desc": "Sculptural taupe high-back luxury dining armchair with tailored pleated skirt detail and brushed brass frame.",
+      "dims": "approx. W550 x D580 x H880 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Hotel & Resort, Restaurant & Café",
+      "images": [
+        "chair-223/foto1.webp",
+        "chair-223/foto2.webp",
+        "chair-223/foto3.webp",
+        "chair-223/foto4.webp",
+        "chair-223/foto5.webp",
+        "chair-223/foto6.webp",
+        "chair-223/foto7.webp",
+        "chair-223/foto8.webp",
+        "chair-223/foto9.webp",
+        "chair-223/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-224",
+      "legacyKey": "chair-224",
+      "code": "224",
+      "name": "Chair 224",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Slate-blue leather upholstered dining armchair set within a slim dark timber outer frame.",
+      "dims": "approx. W550 x D550 x H860 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-224/foto1.webp",
+        "chair-224/foto2.webp",
+        "chair-224/foto3.webp",
+        "chair-224/foto4.webp",
+        "chair-224/foto5.webp",
+        "chair-224/foto6.webp",
+        "chair-224/foto7.webp",
+        "chair-224/foto8.webp",
+        "chair-224/foto9.webp",
+        "chair-224/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-225",
+      "legacyKey": "chair-225",
+      "code": "225",
+      "name": "Chair 225",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Cognac leather upholstered dining armchair framed in dark walnut timber.",
+      "dims": "approx. W550 x D550 x H860 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-225/foto1.webp",
+        "chair-225/foto2.webp",
+        "chair-225/foto3.webp",
+        "chair-225/foto4.webp",
+        "chair-225/foto5.webp",
+        "chair-225/foto6.webp",
+        "chair-225/foto7.webp",
+        "chair-225/foto8.webp",
+        "chair-225/foto9.webp",
+        "chair-225/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-226",
+      "legacyKey": "chair-226",
+      "code": "226",
+      "name": "Chair 226",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Mid-century Inspired",
+        "Warm Contemporary",
+        "Organic"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Sculpted walnut timber dining armchair with cognac leather seat and curved top rail.",
+      "dims": "approx. W560 x D550 x H840 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-226/foto1.webp",
+        "chair-226/foto2.webp",
+        "chair-226/foto3.webp",
+        "chair-226/foto4.webp",
+        "chair-226/foto5.webp",
+        "chair-226/foto6.webp",
+        "chair-226/foto7.webp",
+        "chair-226/foto8.webp",
+        "chair-226/foto9.webp",
+        "chair-226/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-227",
+      "legacyKey": "chair-227",
+      "code": "227",
+      "name": "Chair 227",
+      "categories": [
+        "dining-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Scandinavian",
+        "Organic"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Spindled walnut timber armchair with warm gray upholstered seat and loose back cushion.",
+      "dims": "approx. W590 x D570 x H800 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-227/foto1.webp",
+        "chair-227/foto2.webp",
+        "chair-227/foto3.webp",
+        "chair-227/foto4.webp",
+        "chair-227/foto5.webp",
+        "chair-227/foto6.webp",
+        "chair-227/foto7.webp",
+        "chair-227/foto8.webp",
+        "chair-227/foto9.webp",
+        "chair-227/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-228",
+      "legacyKey": "chair-228",
+      "code": "228",
+      "name": "Chair 228",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Mid-century Inspired",
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Dark walnut timber dining armchair with olive-green upholstered seat and backrest.",
+      "dims": "approx. W580 x D560 x H780 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-228/foto1.webp",
+        "chair-228/foto2.webp",
+        "chair-228/foto3.webp",
+        "chair-228/foto4.webp",
+        "chair-228/foto5.webp",
+        "chair-228/foto6.webp",
+        "chair-228/foto7.webp",
+        "chair-228/foto8.webp",
+        "chair-228/foto9.webp",
+        "chair-228/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-229",
+      "legacyKey": "chair-229",
+      "code": "229",
+      "name": "Chair 229",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Olive-green upholstered high-back dining armchair on a dark stained timber frame.",
+      "dims": "approx. W560 x D550 x H830 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-229/foto1.webp",
+        "chair-229/foto2.webp",
+        "chair-229/foto3.webp",
+        "chair-229/foto4.webp",
+        "chair-229/foto5.webp",
+        "chair-229/foto6.webp",
+        "chair-229/foto7.webp",
+        "chair-229/foto8.webp",
+        "chair-229/foto9.webp",
+        "chair-229/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-230",
+      "legacyKey": "chair-230",
+      "code": "230",
+      "name": "Chair 230",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm stone-taupe winged tub dining armchair with dark walnut tapered legs.",
+      "dims": "approx. W580 x D570 x H810 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-230/foto1.webp",
+        "chair-230/foto2.webp",
+        "chair-230/foto3.webp",
+        "chair-230/foto4.webp",
+        "chair-230/foto5.webp",
+        "chair-230/foto6.webp",
+        "chair-230/foto7.webp",
+        "chair-230/foto8.webp",
+        "chair-230/foto9.webp",
+        "chair-230/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-231",
+      "legacyKey": "chair-231",
+      "code": "231",
+      "name": "Chair 231",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Mid-century Inspired",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Open-back taupe upholstered dining armchair on a walnut frame with brass foot tips.",
+      "dims": "approx. W560 x D550 x H800 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-231/foto1.webp",
+        "chair-231/foto2.webp",
+        "chair-231/foto3.webp",
+        "chair-231/foto4.webp",
+        "chair-231/foto5.webp",
+        "chair-231/foto6.webp",
+        "chair-231/foto7.webp",
+        "chair-231/foto8.webp",
+        "chair-231/foto9.webp",
+        "chair-231/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-232",
+      "legacyKey": "chair-232",
+      "code": "232",
+      "name": "Chair 232",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Sculptural"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Split-back taupe curved tub dining armchair on tapered walnut legs with brass tips.",
+      "dims": "approx. W580 x D560 x H780 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-232/foto1.webp",
+        "chair-232/foto2.webp",
+        "chair-232/foto3.webp",
+        "chair-232/foto4.webp",
+        "chair-232/foto5.webp",
+        "chair-232/foto6.webp",
+        "chair-232/foto7.webp",
+        "chair-232/foto8.webp",
+        "chair-232/foto9.webp",
+        "chair-232/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-233",
+      "legacyKey": "chair-233",
+      "code": "233",
+      "name": "Chair 233",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Curved open-back taupe dining armchair on dark walnut legs with brass foot caps.",
+      "dims": "approx. W560 x D550 x H790 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-233/foto1.webp",
+        "chair-233/foto2.webp",
+        "chair-233/foto3.webp",
+        "chair-233/foto4.webp",
+        "chair-233/foto5.webp",
+        "chair-233/foto6.webp",
+        "chair-233/foto7.webp",
+        "chair-233/foto8.webp",
+        "chair-233/foto9.webp",
+        "chair-233/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-234",
+      "legacyKey": "chair-234",
+      "code": "234",
+      "name": "Chair 234",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Minimal",
+        "Tailored",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Minimalist dark walnut dining armchair with sleek horizontal taupe upholstered backrest.",
+      "dims": "approx. W560 x D540 x H790 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-234/foto1.webp",
+        "chair-234/foto2.webp",
+        "chair-234/foto3.webp",
+        "chair-234/foto4.webp",
+        "chair-234/foto5.webp",
+        "chair-234/foto6.webp",
+        "chair-234/foto7.webp",
+        "chair-234/foto8.webp",
+        "chair-234/foto9.webp",
+        "chair-234/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-235",
+      "legacyKey": "chair-235",
+      "code": "235",
+      "name": "Chair 235",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Rounded warm taupe upholstered dining armchair embraced by a curved walnut timber frame.",
+      "dims": "approx. W560 x D550 x H800 mm",
+      "materialsText": "Solid Timber, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-235/foto1.webp",
+        "chair-235/foto2.webp",
+        "chair-235/foto3.webp",
+        "chair-235/foto4.webp",
+        "chair-235/foto5.webp",
+        "chair-235/foto6.webp",
+        "chair-235/foto7.webp",
+        "chair-235/foto8.webp",
+        "chair-235/foto9.webp",
+        "chair-235/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-236",
+      "legacyKey": "chair-236",
+      "code": "236",
+      "name": "Chair 236",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber"
+      ],
+      "styles": [
+        "Sculptural",
+        "Organic",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Sculptural solid walnut wishbone-inspired dining armchair with curved steam-bent crest rail.",
+      "dims": "approx. W560 x D540 x H770 mm",
+      "materialsText": "Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-236/foto1.webp",
+        "chair-236/foto2.webp",
+        "chair-236/foto3.webp",
+        "chair-236/foto4.webp",
+        "chair-236/foto5.webp",
+        "chair-236/foto6.webp",
+        "chair-236/foto7.webp",
+        "chair-236/foto8.webp",
+        "chair-236/foto9.webp",
+        "chair-236/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-237",
+      "legacyKey": "chair-237",
+      "code": "237",
+      "name": "Chair 237",
+      "categories": [
+        "dining-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Scandinavian",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Walnut open-slat framed dining armchair with plush ivory upholstered cushions.",
+      "dims": "approx. W580 x D570 x H800 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-237/foto1.webp",
+        "chair-237/foto2.webp",
+        "chair-237/foto3.webp",
+        "chair-237/foto4.webp",
+        "chair-237/foto5.webp",
+        "chair-237/foto6.webp",
+        "chair-237/foto7.webp",
+        "chair-237/foto8.webp",
+        "chair-237/foto9.webp",
+        "chair-237/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-238",
+      "legacyKey": "chair-238",
+      "code": "238",
+      "name": "Chair 238",
+      "categories": [
+        "dining-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Sculptural",
+        "Soft & Rounded",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Hotel & Resort",
+        "Restaurant & Café",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Sculptural arched-bolster taupe dining armchair with warm wood inner frame.",
+      "dims": "approx. W590 x D570 x H780 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Hotel & Resort, Restaurant & Café, Bar & Lounge",
+      "images": [
+        "chair-238/foto1.webp",
+        "chair-238/foto2.webp",
+        "chair-238/foto3.webp",
+        "chair-238/foto4.webp",
+        "chair-238/foto5.webp",
+        "chair-238/foto6.webp",
+        "chair-238/foto7.webp",
+        "chair-238/foto8.webp",
+        "chair-238/foto9.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-239",
+      "legacyKey": "chair-239",
+      "code": "239",
+      "name": "Chair 239",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Oval-back warm taupe upholstered dining armchair on a slim brushed brass steel frame.",
+      "dims": "approx. W550 x D550 x H810 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-239/foto1.webp",
+        "chair-239/foto2.webp",
+        "chair-239/foto3.webp",
+        "chair-239/foto4.webp",
+        "chair-239/foto5.webp",
+        "chair-239/foto6.webp",
+        "chair-239/foto7.webp",
+        "chair-239/foto8.webp",
+        "chair-239/foto9.webp",
+        "chair-239/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-240",
+      "legacyKey": "chair-240",
+      "code": "240",
+      "name": "Chair 240",
+      "categories": [
+        "dining-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Sculptural",
+        "Warm Contemporary",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Hotel & Resort",
+        "Restaurant & Café",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Curved open-back taupe upholstered armchair with sculptural rounded walnut column legs.",
+      "dims": "approx. W580 x D560 x H790 mm",
+      "materialsText": "Solid Timber, Fabric Upholstery",
+      "goodFor": "Hotel & Resort, Restaurant & Café, Workplace",
+      "images": [
+        "chair-240/foto1.webp",
+        "chair-240/foto2.webp",
+        "chair-240/foto3.webp",
+        "chair-240/foto4.webp",
+        "chair-240/foto5.webp",
+        "chair-240/foto6.webp",
+        "chair-240/foto7.webp",
+        "chair-240/foto8.webp",
+        "chair-240/foto9.webp",
+        "chair-240/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-241",
+      "legacyKey": "chair-241",
+      "code": "241",
+      "name": "Chair 241",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Rattan & Cane",
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tropical",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Cream upholstered dining chair with woven cane mid-back panel and brass-tipped black legs.",
+      "dims": "approx. W530 x D550 x H810 mm",
+      "materialsText": "Rattan & Cane, Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-241/foto1.webp",
+        "chair-241/foto2.webp",
+        "chair-241/foto3.webp",
+        "chair-241/foto4.webp",
+        "chair-241/foto5.webp",
+        "chair-241/foto6.webp",
+        "chair-241/foto7.webp",
+        "chair-241/foto8.webp",
+        "chair-241/foto9.webp",
+        "chair-241/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-242",
+      "legacyKey": "chair-242",
+      "code": "242",
+      "name": "Chair 242",
+      "categories": [
+        "dining-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Rattan & Cane",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Sculptural",
+        "Geometric",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Hotel & Resort",
+        "Restaurant & Café",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Architectural black-framed dining armchair with woven cane panel, cream bolster crest, and brass tips.",
+      "dims": "approx. W580 x D560 x H800 mm",
+      "materialsText": "Solid Timber, Rattan & Cane, Fabric Upholstery",
+      "goodFor": "Hotel & Resort, Restaurant & Café, Bar & Lounge",
+      "images": [
+        "chair-242/foto1.webp",
+        "chair-242/foto2.webp",
+        "chair-242/foto3.webp",
+        "chair-242/foto4.webp",
+        "chair-242/foto5.webp",
+        "chair-242/foto6.webp",
+        "chair-242/foto7.webp",
+        "chair-242/foto8.webp",
+        "chair-242/foto9.webp",
+        "chair-242/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-243",
+      "legacyKey": "chair-243",
+      "code": "243",
+      "name": "Chair 243",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Rattan & Cane",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Organic",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Dark espresso leather and solid timber dining armchair with curved woven cane backrest.",
+      "dims": "approx. W560 x D550 x H800 mm",
+      "materialsText": "Solid Timber, Rattan & Cane, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-243/foto1.webp",
+        "chair-243/foto2.webp",
+        "chair-243/foto3.webp",
+        "chair-243/foto4.webp",
+        "chair-243/foto5.webp",
+        "chair-243/foto6.webp",
+        "chair-243/foto7.webp",
+        "chair-243/foto8.webp",
+        "chair-243/foto9.webp",
+        "chair-243/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-244",
+      "legacyKey": "chair-244",
+      "code": "244",
+      "name": "Chair 244",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm taupe velvet sculpted tub dining chair on black tapered legs with brass foot tips.",
+      "dims": "approx. W550 x D560 x H800 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-244/foto1.webp",
+        "chair-244/foto2.webp",
+        "chair-244/foto3.webp",
+        "chair-244/foto4.webp",
+        "chair-244/foto5.webp",
+        "chair-244/foto6.webp",
+        "chair-244/foto7.webp",
+        "chair-244/foto8.webp",
+        "chair-244/foto9.webp",
+        "chair-244/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-245",
+      "legacyKey": "chair-245",
+      "code": "245",
+      "name": "Chair 245",
+      "categories": [
+        "dining-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Solid Timber",
+        "Leather Upholstery",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Mid-century Inspired",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Dark timber framed cognac leather armchair accented with a tailored charcoal lumbar pillow.",
+      "dims": "approx. W580 x D570 x H800 mm",
+      "materialsText": "Solid Timber, Leather Upholstery, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-245/foto1.webp",
+        "chair-245/foto2.webp",
+        "chair-245/foto3.webp",
+        "chair-245/foto4.webp",
+        "chair-245/foto5.webp",
+        "chair-245/foto6.webp",
+        "chair-245/foto7.webp",
+        "chair-245/foto8.webp",
+        "chair-245/foto9.webp",
+        "chair-245/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-246",
+      "legacyKey": "chair-246",
+      "code": "246",
+      "name": "Chair 246",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Rich espresso leather curved tub dining armchair on a brushed brass steel base.",
+      "dims": "approx. W570 x D560 x H790 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-246/foto1.webp",
+        "chair-246/foto2.webp",
+        "chair-246/foto3.webp",
+        "chair-246/foto4.webp",
+        "chair-246/foto5.webp",
+        "chair-246/foto6.webp",
+        "chair-246/foto7.webp",
+        "chair-246/foto8.webp",
+        "chair-246/foto9.webp",
+        "chair-246/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-247",
+      "legacyKey": "chair-247",
+      "code": "247",
+      "name": "Chair 247",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Two-tone warm taupe and muted sage-green open-back dining armchair on dark tapered legs.",
+      "dims": "approx. W560 x D550 x H800 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-247/foto1.webp",
+        "chair-247/foto2.webp",
+        "chair-247/foto3.webp",
+        "chair-247/foto4.webp",
+        "chair-247/foto5.webp",
+        "chair-247/foto6.webp",
+        "chair-247/foto7.webp",
+        "chair-247/foto8.webp",
+        "chair-247/foto9.webp",
+        "chair-247/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-248",
+      "legacyKey": "chair-248",
+      "code": "248",
+      "name": "Chair 248",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Leather Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Two-tone taupe and espresso curved-wing dining armchair on dark timber legs with brass tips.",
+      "dims": "approx. W550 x D560 x H820 mm",
+      "materialsText": "Fabric Upholstery, Leather Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-248/foto1.webp",
+        "chair-248/foto2.webp",
+        "chair-248/foto3.webp",
+        "chair-248/foto4.webp",
+        "chair-248/foto5.webp",
+        "chair-248/foto6.webp",
+        "chair-248/foto7.webp",
+        "chair-248/foto8.webp",
+        "chair-248/foto9.webp",
+        "chair-248/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-249",
+      "legacyKey": "chair-249",
+      "code": "249",
+      "name": "Chair 249",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm beige arched upholstered dining chair with dark contrasting outer wrap and brass-tipped legs.",
+      "dims": "approx. W540 x D560 x H820 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-249/foto1.webp",
+        "chair-249/foto2.webp",
+        "chair-249/foto3.webp",
+        "chair-249/foto4.webp",
+        "chair-249/foto5.webp",
+        "chair-249/foto6.webp",
+        "chair-249/foto7.webp",
+        "chair-249/foto8.webp",
+        "chair-249/foto9.webp",
+        "chair-249/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-250",
+      "legacyKey": "chair-250",
+      "code": "250",
+      "name": "Chair 250",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Minimal",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Refined warm stone-beige oval-back dining chair with slender dark tapered steel legs.",
+      "dims": "approx. W520 x D550 x H820 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-250/foto1.webp",
+        "chair-250/foto2.webp",
+        "chair-250/foto3.webp",
+        "chair-250/foto4.webp",
+        "chair-250/foto5.webp",
+        "chair-250/foto6.webp",
+        "chair-250/foto7.webp",
+        "chair-250/foto8.webp",
+        "chair-250/foto9.webp",
+        "chair-250/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-251",
+      "legacyKey": "chair-251",
+      "code": "251",
+      "name": "Chair 251",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm taupe sculpted wrap-around dining armchair on dark tapered legs with brass tips.",
+      "dims": "approx. W560 x D560 x H810 mm",
+      "materialsText": "Fabric Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-251/foto1.webp",
+        "chair-251/foto2.webp",
+        "chair-251/foto3.webp",
+        "chair-251/foto4.webp",
+        "chair-251/foto5.webp",
+        "chair-251/foto6.webp",
+        "chair-251/foto7.webp",
+        "chair-251/foto8.webp",
+        "chair-251/foto9.webp",
+        "chair-251/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-252",
+      "legacyKey": "chair-252",
+      "code": "252",
+      "name": "Chair 252",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Leather Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Decorative"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm taupe arched dining chair with saddle-brown outer shell trim and brass-tipped dark legs.",
+      "dims": "approx. W530 x D560 x H830 mm",
+      "materialsText": "Fabric Upholstery, Leather Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-252/foto1.webp",
+        "chair-252/foto2.webp",
+        "chair-252/foto3.webp",
+        "chair-252/foto4.webp",
+        "chair-252/foto5.webp",
+        "chair-252/foto6.webp",
+        "chair-252/foto7.webp",
+        "chair-252/foto8.webp",
+        "chair-252/foto9.webp",
+        "chair-252/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-253",
+      "legacyKey": "chair-253",
+      "code": "253",
+      "name": "Chair 253",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Rich taupe-brown rounded tub dining armchair on dark tapered legs with brass foot caps.",
+      "dims": "approx. W570 x D570 x H800 mm",
+      "materialsText": "Leather Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-253/foto1.webp",
+        "chair-253/foto2.webp",
+        "chair-253/foto3.webp",
+        "chair-253/foto4.webp",
+        "chair-253/foto5.webp",
+        "chair-253/foto6.webp",
+        "chair-253/foto7.webp",
+        "chair-253/foto8.webp",
+        "chair-253/foto9.webp",
+        "chair-253/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-254",
+      "legacyKey": "chair-254",
+      "code": "254",
+      "name": "Chair 254",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Solid Timber"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Structured warm taupe leather dining armchair with cushioned armrests and walnut tapered legs.",
+      "dims": "approx. W580 x D570 x H810 mm",
+      "materialsText": "Leather Upholstery, Solid Timber",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-254/foto1.webp",
+        "chair-254/foto2.webp",
+        "chair-254/foto3.webp",
+        "chair-254/foto4.webp",
+        "chair-254/foto5.webp",
+        "chair-254/foto6.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-255",
+      "legacyKey": "chair-255",
+      "code": "255",
+      "name": "Chair 255",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Decorative"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Warm taupe horizontally-ribbed winged leather dining armchair with matte black tapered legs.",
+      "dims": "approx. W550 x D560 x H830 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-255/foto1.webp",
+        "chair-255/foto2.webp",
+        "chair-255/foto3.webp",
+        "chair-255/foto4.webp",
+        "chair-255/foto5.webp",
+        "chair-255/foto6.webp",
+        "chair-255/foto7.webp",
+        "chair-255/foto8.webp",
+        "chair-255/foto9.webp",
+        "chair-255/foto10.webp"
       ],
       "captions": [],
       "published": true,
