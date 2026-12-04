@@ -6,7 +6,7 @@
 /* PACTFORM_DATA:BEGIN */
 window.PACTFORM_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T08:37:48.000Z",
+  "updatedAt": "2026-12-04T09:46:28.000Z",
   "categories": [
     {
       "slug": "commercial",
@@ -6442,6 +6442,1771 @@ window.PACTFORM_DATA = {
         "chair-128/foto8.webp",
         "chair-128/foto9.webp",
         "chair-128/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-129",
+      "legacyKey": "chair-129",
+      "code": "129",
+      "name": "Chair 129",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Charcoal-gray and tobacco-brown stitched curved dining chair with black tapered steel legs.",
+      "dims": "approx. W540 x D560 x H820 mm",
+      "materialsText": "Fabric Upholstery, Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace, Bar & Lounge",
+      "images": [
+        "chair-129/foto1.webp",
+        "chair-129/foto2.webp",
+        "chair-129/foto3.webp",
+        "chair-129/foto4.webp",
+        "chair-129/foto5.webp",
+        "chair-129/foto6.webp",
+        "chair-129/foto7.webp",
+        "chair-129/foto8.webp",
+        "chair-129/foto9.webp",
+        "chair-129/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-130",
+      "legacyKey": "chair-130",
+      "code": "130",
+      "name": "Chair 130",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Two-tone ivory and cognac arched dining chair on black tapered legs with brass tips.",
+      "dims": "approx. W520 x D550 x H820 mm",
+      "materialsText": "Fabric Upholstery, Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace, Bar & Lounge",
+      "images": [
+        "chair-130/foto1.webp",
+        "chair-130/foto2.webp",
+        "chair-130/foto3.webp",
+        "chair-130/foto4.webp",
+        "chair-130/foto5.webp",
+        "chair-130/foto6.webp",
+        "chair-130/foto7.webp",
+        "chair-130/foto8.webp",
+        "chair-130/foto9.webp",
+        "chair-130/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-131",
+      "legacyKey": "chair-131",
+      "code": "131",
+      "name": "Chair 131",
+      "categories": [
+        "dining-chairs",
+        "lounge-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Cream and cognac wrap-around tub dining chair with tailored lumbar cushion and black metal legs.",
+      "dims": "approx. W580 x D560 x H790 mm",
+      "materialsText": "Fabric Upholstery, Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-131/foto1.webp",
+        "chair-131/foto2.webp",
+        "chair-131/foto3.webp",
+        "chair-131/foto4.webp",
+        "chair-131/foto5.webp",
+        "chair-131/foto6.webp",
+        "chair-131/foto7.webp",
+        "chair-131/foto8.webp",
+        "chair-131/foto9.webp",
+        "chair-131/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-132",
+      "legacyKey": "chair-132",
+      "code": "132",
+      "name": "Chair 132",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Decorative"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Deep forest-green channel-tufted velvet tub dining chair with brass-tipped black tapered legs.",
+      "dims": "approx. W550 x D560 x H800 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-132/foto1.webp",
+        "chair-132/foto2.webp",
+        "chair-132/foto3.webp",
+        "chair-132/foto4.webp",
+        "chair-132/foto5.webp",
+        "chair-132/foto6.webp",
+        "chair-132/foto7.webp",
+        "chair-132/foto8.webp",
+        "chair-132/foto9.webp",
+        "chair-132/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-133",
+      "legacyKey": "chair-133",
+      "code": "133",
+      "name": "Chair 133",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Two-tone light gray and petrol-blue arched dining chair on black tapered legs with brass tips.",
+      "dims": "approx. W510 x D540 x H810 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-133/foto1.webp",
+        "chair-133/foto2.webp",
+        "chair-133/foto3.webp",
+        "chair-133/foto4.webp",
+        "chair-133/foto5.webp",
+        "chair-133/foto6.webp",
+        "chair-133/foto7.webp",
+        "chair-133/foto8.webp",
+        "chair-133/foto9.webp",
+        "chair-133/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-134",
+      "legacyKey": "chair-134",
+      "code": "134",
+      "name": "Chair 134",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Sage-green upholstered curved-arm dining chair on a brushed brass-finished steel frame.",
+      "dims": "approx. W560 x D540 x H770 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace, Bar & Lounge",
+      "images": [
+        "chair-134/foto1.webp",
+        "chair-134/foto2.webp",
+        "chair-134/foto3.webp",
+        "chair-134/foto4.webp",
+        "chair-134/foto5.webp",
+        "chair-134/foto6.webp",
+        "chair-134/foto7.webp",
+        "chair-134/foto8.webp",
+        "chair-134/foto9.webp",
+        "chair-134/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-135",
+      "legacyKey": "chair-135",
+      "code": "135",
+      "name": "Chair 135",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Steel",
+        "Leather Upholstery"
+      ],
+      "styles": [
+        "Industrial",
+        "Lightweight",
+        "Mid-century Inspired"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Industrial black tubular steel café chair with distressed brown upholstered seat and curved metal back.",
+      "dims": "approx. W520 x D510 x H780 mm",
+      "materialsText": "Steel, Leather Upholstery",
+      "goodFor": "Restaurant & Café, Bar & Lounge",
+      "images": [
+        "chair-135/foto1.webp",
+        "chair-135/foto2.webp",
+        "chair-135/foto3.webp",
+        "chair-135/foto4.webp",
+        "chair-135/foto5.webp",
+        "chair-135/foto6.webp",
+        "chair-135/foto7.webp",
+        "chair-135/foto8.webp",
+        "chair-135/foto9.webp",
+        "chair-135/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-136",
+      "legacyKey": "chair-136",
+      "code": "136",
+      "name": "Chair 136",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Steel",
+        "Fabric Upholstery"
+      ],
+      "styles": [
+        "Sculptural",
+        "Warm Contemporary",
+        "Decorative"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Sculptural two-tone red and slate-blue upholstered dining chair with curved red steel back frame.",
+      "dims": "approx. W520 x D540 x H800 mm",
+      "materialsText": "Steel, Fabric Upholstery",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-136/foto1.webp",
+        "chair-136/foto2.webp",
+        "chair-136/foto3.webp",
+        "chair-136/foto4.webp",
+        "chair-136/foto5.webp",
+        "chair-136/foto6.webp",
+        "chair-136/foto7.webp",
+        "chair-136/foto8.webp",
+        "chair-136/foto9.webp",
+        "chair-136/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-137",
+      "legacyKey": "chair-137",
+      "code": "137",
+      "name": "Chair 137",
+      "categories": [
+        "meeting-chairs",
+        "dining-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Meeting Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Tailored",
+        "Industrial"
+      ],
+      "settings": [
+        "Workplace",
+        "Restaurant & Café",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Matte black leather-upholstered meeting and dining armchair with slim steel frame.",
+      "dims": "approx. W570 x D550 x H780 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Workplace, Restaurant & Café, Hotel & Resort",
+      "images": [
+        "chair-137/foto1.webp",
+        "chair-137/foto2.webp",
+        "chair-137/foto3.webp",
+        "chair-137/foto4.webp",
+        "chair-137/foto5.webp",
+        "chair-137/foto6.webp",
+        "chair-137/foto7.webp",
+        "chair-137/foto8.webp",
+        "chair-137/foto9.webp",
+        "chair-137/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-138",
+      "legacyKey": "chair-138",
+      "code": "138",
+      "name": "Chair 138",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Charcoal-gray textured arched-back dining chair with slender tapered metal legs.",
+      "dims": "approx. W500 x D540 x H830 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-138/foto1.webp",
+        "chair-138/foto2.webp",
+        "chair-138/foto3.webp",
+        "chair-138/foto4.webp",
+        "chair-138/foto5.webp",
+        "chair-138/foto6.webp",
+        "chair-138/foto7.webp",
+        "chair-138/foto8.webp",
+        "chair-138/foto9.webp",
+        "chair-138/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-139",
+      "legacyKey": "chair-139",
+      "code": "139",
+      "name": "Chair 139",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Minimal",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Smooth dove-gray arched upholstered dining chair with black legs and brass foot tips.",
+      "dims": "approx. W500 x D540 x H820 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-139/foto1.webp",
+        "chair-139/foto2.webp",
+        "chair-139/foto3.webp",
+        "chair-139/foto4.webp",
+        "chair-139/foto5.webp",
+        "chair-139/foto6.webp",
+        "chair-139/foto7.webp",
+        "chair-139/foto8.webp",
+        "chair-139/foto9.webp",
+        "chair-139/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-140",
+      "legacyKey": "chair-140",
+      "code": "140",
+      "name": "Chair 140",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Decorative",
+        "Soft & Rounded",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Cream scalloped shell-back upholstered dining chair on brushed brass tapered legs.",
+      "dims": "approx. W540 x D550 x H810 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-140/foto1.webp",
+        "chair-140/foto2.webp",
+        "chair-140/foto3.webp",
+        "chair-140/foto4.webp",
+        "chair-140/foto5.webp",
+        "chair-140/foto6.webp",
+        "chair-140/foto7.webp",
+        "chair-140/foto8.webp",
+        "chair-140/foto9.webp",
+        "chair-140/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-141",
+      "legacyKey": "chair-141",
+      "code": "141",
+      "name": "Chair 141",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Two-tone teal and light-gray cut-out arched dining chair with brass-tipped black legs.",
+      "dims": "approx. W520 x D540 x H800 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-141/foto1.webp",
+        "chair-141/foto2.webp",
+        "chair-141/foto3.webp",
+        "chair-141/foto4.webp",
+        "chair-141/foto5.webp",
+        "chair-141/foto6.webp",
+        "chair-141/foto7.webp",
+        "chair-141/foto8.webp",
+        "chair-141/foto9.webp",
+        "chair-141/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-142",
+      "legacyKey": "chair-142",
+      "code": "142",
+      "name": "Chair 142",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm taupe vertically-channelled high-back dining chair with black tapered steel legs.",
+      "dims": "approx. W490 x D550 x H840 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-142/foto1.webp",
+        "chair-142/foto2.webp",
+        "chair-142/foto3.webp",
+        "chair-142/foto4.webp",
+        "chair-142/foto5.webp",
+        "chair-142/foto6.webp",
+        "chair-142/foto7.webp",
+        "chair-142/foto8.webp",
+        "chair-142/foto9.webp",
+        "chair-142/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-143",
+      "legacyKey": "chair-143",
+      "code": "143",
+      "name": "Chair 143",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Tailored",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Light-gray panelled upholstered dining chair with clean tailored lines and black metal legs.",
+      "dims": "approx. W500 x D540 x H820 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-143/foto1.webp",
+        "chair-143/foto2.webp",
+        "chair-143/foto3.webp",
+        "chair-143/foto4.webp",
+        "chair-143/foto5.webp",
+        "chair-143/foto6.webp",
+        "chair-143/foto7.webp",
+        "chair-143/foto8.webp",
+        "chair-143/foto9.webp",
+        "chair-143/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-144",
+      "legacyKey": "chair-144",
+      "code": "144",
+      "name": "Chair 144",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Sculptural"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Terracotta-orange quilted curved-shell dining chair on black tapered metal legs.",
+      "dims": "approx. W540 x D550 x H790 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-144/foto1.webp",
+        "chair-144/foto2.webp",
+        "chair-144/foto3.webp",
+        "chair-144/foto4.webp",
+        "chair-144/foto5.webp",
+        "chair-144/foto6.webp",
+        "chair-144/foto7.webp",
+        "chair-144/foto8.webp",
+        "chair-144/foto9.webp",
+        "chair-144/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-145",
+      "legacyKey": "chair-145",
+      "code": "145",
+      "name": "Chair 145",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Tailored",
+        "Minimal",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Cognac leather-wrapped architectural dining armchair with slim integrated armrests.",
+      "dims": "approx. W550 x D540 x H800 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-145/foto1.webp",
+        "chair-145/foto2.webp",
+        "chair-145/foto3.webp",
+        "chair-145/foto4.webp",
+        "chair-145/foto5.webp",
+        "chair-145/foto6.webp",
+        "chair-145/foto7.webp",
+        "chair-145/foto8.webp",
+        "chair-145/foto9.webp",
+        "chair-145/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-146",
+      "legacyKey": "chair-146",
+      "code": "146",
+      "name": "Chair 146",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Tailored",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Slim cognac saddle-leather armless dining chair with clean monochrome legs.",
+      "dims": "approx. W470 x D530 x H820 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-146/foto1.webp",
+        "chair-146/foto2.webp",
+        "chair-146/foto3.webp",
+        "chair-146/foto4.webp",
+        "chair-146/foto5.webp",
+        "chair-146/foto6.webp",
+        "chair-146/foto7.webp",
+        "chair-146/foto8.webp",
+        "chair-146/foto9.webp",
+        "chair-146/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-147",
+      "legacyKey": "chair-147",
+      "code": "147",
+      "name": "Chair 147",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Sculptural",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Charcoal-gray sculpted winged-back leather dining chair with monochrome tapered legs.",
+      "dims": "approx. W520 x D540 x H820 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-147/foto1.webp",
+        "chair-147/foto2.webp",
+        "chair-147/foto3.webp",
+        "chair-147/foto4.webp",
+        "chair-147/foto5.webp",
+        "chair-147/foto6.webp",
+        "chair-147/foto7.webp",
+        "chair-147/foto8.webp",
+        "chair-147/foto9.webp",
+        "chair-147/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-148",
+      "legacyKey": "chair-148",
+      "code": "148",
+      "name": "Chair 148",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Two-tone burnt-orange and charcoal curved-back leather dining armchair.",
+      "dims": "approx. W540 x D540 x H790 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-148/foto1.webp",
+        "chair-148/foto2.webp",
+        "chair-148/foto3.webp",
+        "chair-148/foto4.webp",
+        "chair-148/foto5.webp",
+        "chair-148/foto6.webp",
+        "chair-148/foto7.webp",
+        "chair-148/foto8.webp",
+        "chair-148/foto9.webp",
+        "chair-148/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-149",
+      "legacyKey": "chair-149",
+      "code": "149",
+      "name": "Chair 149",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Tailored",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Warm taupe smooth leather dining chair on a crisp matte black steel frame.",
+      "dims": "approx. W490 x D540 x H820 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-149/foto1.webp",
+        "chair-149/foto2.webp",
+        "chair-149/foto3.webp",
+        "chair-149/foto4.webp",
+        "chair-149/foto5.webp",
+        "chair-149/foto6.webp",
+        "chair-149/foto7.webp",
+        "chair-149/foto8.webp",
+        "chair-149/foto9.webp",
+        "chair-149/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-150",
+      "legacyKey": "chair-150",
+      "code": "150",
+      "name": "Chair 150",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Minimal",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Medium-gray tapered-back upholstered dining chair on brushed brass tapered legs.",
+      "dims": "approx. W500 x D550 x H840 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-150/foto1.webp",
+        "chair-150/foto2.webp",
+        "chair-150/foto3.webp",
+        "chair-150/foto4.webp",
+        "chair-150/foto5.webp",
+        "chair-150/foto6.webp",
+        "chair-150/foto7.webp",
+        "chair-150/foto8.webp",
+        "chair-150/foto9.webp",
+        "chair-150/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-151",
+      "legacyKey": "chair-151",
+      "code": "151",
+      "name": "Chair 151",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Light-gray softly curved upholstered dining chair on brushed brass metal legs.",
+      "dims": "approx. W510 x D540 x H810 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-151/foto1.webp",
+        "chair-151/foto2.webp",
+        "chair-151/foto3.webp",
+        "chair-151/foto4.webp",
+        "chair-151/foto5.webp",
+        "chair-151/foto6.webp",
+        "chair-151/foto7.webp",
+        "chair-151/foto8.webp",
+        "chair-151/foto9.webp",
+        "chair-151/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-152",
+      "legacyKey": "chair-152",
+      "code": "152",
+      "name": "Chair 152",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Decorative",
+        "Warm Contemporary",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Terracotta-orange pleated velvet dining chair with flared backrest and black tapered legs.",
+      "dims": "approx. W530 x D550 x H810 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-152/foto1.webp",
+        "chair-152/foto2.webp",
+        "chair-152/foto3.webp",
+        "chair-152/foto4.webp",
+        "chair-152/foto5.webp",
+        "chair-152/foto6.webp",
+        "chair-152/foto7.webp",
+        "chair-152/foto8.webp",
+        "chair-152/foto9.webp",
+        "chair-152/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-153",
+      "legacyKey": "chair-153",
+      "code": "153",
+      "name": "Chair 153",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Burnt-orange rounded-back upholstered dining chair on black legs with brass foot tips.",
+      "dims": "approx. W530 x D540 x H790 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-153/foto1.webp",
+        "chair-153/foto2.webp",
+        "chair-153/foto3.webp",
+        "chair-153/foto4.webp",
+        "chair-153/foto5.webp",
+        "chair-153/foto6.webp",
+        "chair-153/foto7.webp",
+        "chair-153/foto8.webp",
+        "chair-153/foto9.webp",
+        "chair-153/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-154",
+      "legacyKey": "chair-154",
+      "code": "154",
+      "name": "Chair 154",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Mid-century Inspired",
+        "Warm Contemporary",
+        "Lightweight"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Cognac leather open-back curved dining armchair with black tapered steel legs.",
+      "dims": "approx. W550 x D530 x H780 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Bar & Lounge",
+      "images": [
+        "chair-154/foto1.webp",
+        "chair-154/foto2.webp",
+        "chair-154/foto3.webp",
+        "chair-154/foto4.webp",
+        "chair-154/foto5.webp",
+        "chair-154/foto6.webp",
+        "chair-154/foto7.webp",
+        "chair-154/foto8.webp",
+        "chair-154/foto9.webp",
+        "chair-154/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-155",
+      "legacyKey": "chair-155",
+      "code": "155",
+      "name": "Chair 155",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Soft & Rounded",
+        "Sculptural"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Two-tone coral-orange and light-gray arched cut-out dining chair with brass-tipped black legs.",
+      "dims": "approx. W540 x D550 x H810 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-155/foto1.webp",
+        "chair-155/foto2.webp",
+        "chair-155/foto3.webp",
+        "chair-155/foto4.webp",
+        "chair-155/foto5.webp",
+        "chair-155/foto6.webp",
+        "chair-155/foto7.webp",
+        "chair-155/foto8.webp",
+        "chair-155/foto9.webp",
+        "chair-155/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-156",
+      "legacyKey": "chair-156",
+      "code": "156",
+      "name": "Chair 156",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Leather Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Cognac-brown winged-back upholstered dining chair with black tapered legs.",
+      "dims": "approx. W540 x D550 x H810 mm",
+      "materialsText": "Leather Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-156/foto1.webp",
+        "chair-156/foto2.webp",
+        "chair-156/foto3.webp",
+        "chair-156/foto4.webp",
+        "chair-156/foto5.webp",
+        "chair-156/foto6.webp",
+        "chair-156/foto7.webp",
+        "chair-156/foto8.webp",
+        "chair-156/foto9.webp",
+        "chair-156/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-157",
+      "legacyKey": "chair-157",
+      "code": "157",
+      "name": "Chair 157",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Soft & Rounded"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Two-tone ivory and taupe winged upholstered dining armchair with black tapered legs.",
+      "dims": "approx. W550 x D550 x H810 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-157/foto1.webp",
+        "chair-157/foto2.webp",
+        "chair-157/foto3.webp",
+        "chair-157/foto4.webp",
+        "chair-157/foto5.webp",
+        "chair-157/foto6.webp",
+        "chair-157/foto7.webp",
+        "chair-157/foto8.webp",
+        "chair-157/foto9.webp",
+        "chair-157/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-158",
+      "legacyKey": "chair-158",
+      "code": "158",
+      "name": "Chair 158",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Minimal",
+        "Tailored"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Charcoal-gray curved-back dining armchair with lower cut-out and black tapered steel legs.",
+      "dims": "approx. W540 x D540 x H800 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-158/foto1.webp",
+        "chair-158/foto2.webp",
+        "chair-158/foto3.webp",
+        "chair-158/foto4.webp",
+        "chair-158/foto5.webp",
+        "chair-158/foto6.webp",
+        "chair-158/foto7.webp",
+        "chair-158/foto8.webp",
+        "chair-158/foto9.webp",
+        "chair-158/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-159",
+      "legacyKey": "chair-159",
+      "code": "159",
+      "name": "Chair 159",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Minimal",
+        "Tailored",
+        "Lightweight"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Workplace",
+        "Hotel & Resort"
+      ],
+      "features": [],
+      "desc": "Minimalist charcoal-black upholstered dining chair with slender black metal legs.",
+      "dims": "approx. W480 x D530 x H810 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Workplace, Hotel & Resort",
+      "images": [
+        "chair-159/foto1.webp",
+        "chair-159/foto2.webp",
+        "chair-159/foto3.webp",
+        "chair-159/foto4.webp",
+        "chair-159/foto5.webp",
+        "chair-159/foto6.webp",
+        "chair-159/foto7.webp",
+        "chair-159/foto8.webp",
+        "chair-159/foto9.webp",
+        "chair-159/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-160",
+      "legacyKey": "chair-160",
+      "code": "160",
+      "name": "Chair 160",
+      "categories": [
+        "dining-chairs",
+        "meeting-chairs",
+        "commercial",
+        "office"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Sculptural"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Workplace"
+      ],
+      "features": [],
+      "desc": "Warm beige segmented channel-back upholstered dining chair with flared shoulders and black legs.",
+      "dims": "approx. W540 x D560 x H820 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Workplace",
+      "images": [
+        "chair-160/foto1.webp",
+        "chair-160/foto2.webp",
+        "chair-160/foto3.webp",
+        "chair-160/foto4.webp",
+        "chair-160/foto5.webp",
+        "chair-160/foto6.webp",
+        "chair-160/foto7.webp",
+        "chair-160/foto8.webp",
+        "chair-160/foto9.webp",
+        "chair-160/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-161",
+      "legacyKey": "chair-161",
+      "code": "161",
+      "name": "Chair 161",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Minimal"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Terracotta-rose and charcoal-accented high-back dining chair with black tapered legs.",
+      "dims": "approx. W500 x D550 x H830 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-161/foto1.webp",
+        "chair-161/foto2.webp",
+        "chair-161/foto3.webp",
+        "chair-161/foto4.webp",
+        "chair-161/foto5.webp",
+        "chair-161/foto6.webp",
+        "chair-161/foto7.webp",
+        "chair-161/foto8.webp",
+        "chair-161/foto9.webp",
+        "chair-161/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-162",
+      "legacyKey": "chair-162",
+      "code": "162",
+      "name": "Chair 162",
+      "categories": [
+        "dining-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Warm Contemporary",
+        "Tailored",
+        "Decorative"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Warm greige diamond-quilted high-back dining chair on black legs with brass foot tips.",
+      "dims": "approx. W500 x D550 x H840 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-162/foto1.webp",
+        "chair-162/foto2.webp",
+        "chair-162/foto3.webp",
+        "chair-162/foto4.webp",
+        "chair-162/foto5.webp",
+        "chair-162/foto6.webp",
+        "chair-162/foto7.webp",
+        "chair-162/foto8.webp",
+        "chair-162/foto9.webp",
+        "chair-162/foto10.webp"
+      ],
+      "captions": [],
+      "published": true,
+      "hasPhotos": true,
+      "flags": [
+        "visually-verified"
+      ]
+    },
+    {
+      "id": "chair-163",
+      "legacyKey": "chair-163",
+      "code": "163",
+      "name": "Chair 163",
+      "categories": [
+        "dining-chairs",
+        "lounge-chairs",
+        "commercial"
+      ],
+      "productType": "Dining Chairs",
+      "location": "Indoor",
+      "materials": [
+        "Fabric Upholstery",
+        "Steel"
+      ],
+      "styles": [
+        "Decorative",
+        "Classic",
+        "Warm Contemporary"
+      ],
+      "settings": [
+        "Restaurant & Café",
+        "Hotel & Resort",
+        "Bar & Lounge"
+      ],
+      "features": [],
+      "desc": "Deep emerald-green button-tufted velvet armchair with ochre outer trim and brass-tipped black legs.",
+      "dims": "approx. W570 x D580 x H830 mm",
+      "materialsText": "Fabric Upholstery, Steel",
+      "goodFor": "Restaurant & Café, Hotel & Resort, Bar & Lounge",
+      "images": [
+        "chair-163/foto1.webp",
+        "chair-163/foto2.webp",
+        "chair-163/foto3.webp",
+        "chair-163/foto4.webp",
+        "chair-163/foto5.webp",
+        "chair-163/foto6.webp",
+        "chair-163/foto7.webp",
+        "chair-163/foto8.webp",
+        "chair-163/foto9.webp",
+        "chair-163/foto10.webp"
       ],
       "captions": [],
       "published": true,
