@@ -6,7 +6,7 @@
 /* PACTFORM_DATA:BEGIN */
 window.PACTFORM_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T10:11:14.000Z",
+  "updatedAt": "2026-12-07T05:22:38.000Z",
   "categories": [
     {
       "slug": "commercial",
@@ -11924,7 +11924,8 @@ window.PACTFORM_DATA = {
         "chair-238/foto6.webp",
         "chair-238/foto7.webp",
         "chair-238/foto8.webp",
-        "chair-238/foto9.webp"
+        "chair-238/foto9.webp",
+        "chair-238/foto10.webp"
       ],
       "captions": [],
       "published": true,
