@@ -132,7 +132,7 @@
         function appendLoader() {
             if (document.querySelector('script[src*="site-content-loader.js"]')) return;
             var l = document.createElement('script');
-            l.src = '/site-content-loader.js';
+            l.src = '/site-content-loader.js?v=2';
             document.body.appendChild(l);
         }
         if (window.PACTFORM_SITE_CONTENT || document.querySelector('script[src*="site-content.js"]')) {
