@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://pactform.store/projects/">
+    <title>Pactform - Projects</title>
+    <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="/projects.css?v=2.0">
+    <link rel="stylesheet" href="/preloader.css?v=3.0">
+    <link rel="stylesheet" href="/scroll-reveal.css">
+</head>
+<body>
+
+
+    <div class="site-preloader" id="site-preloader">
+        <div class="preloader-logo-wrap">
+            <img class="preloader-logo-full" src="/Logo Pactform.png" alt="Pactform">
+        </div>
+    </div>
+    <script src="/preloader.js"></script>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><a href="/"><img src="/Logo Pactform.png" alt="Pactform" class="logo-img"></a></div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="/about/">about</a></li>
+                    <li><a href="/collection/">collections</a></li>
+                    <li><a href="/custom/">custom</a></li>
+                    <li><a href="/shipping/">shipping</a></li>
+                    <li><a href="/projects/" class="active-link">projects</a></li>
+                    <li class="nav-list-item"><button class="btn btn-primary" id="toggle-list-btn-mobile">Your list</button></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary" id="toggle-list-btn">Your list</button>
+            </div>
+        </div>
+    </header>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="nav-overlay hidden" id="nav-overlay"></div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navToggle = document.getElementById('nav-toggle');
+            const mainNav = document.getElementById('main-nav');
+            const navOverlay = document.getElementById('nav-overlay');
+            if (!navToggle || !mainNav || !navOverlay) return;
+            function openNav() {
+                mainNav.classList.add('open');
+                navToggle.classList.add('open');
+                navToggle.setAttribute('aria-expanded', 'true');
+                navOverlay.classList.remove('hidden');
+                requestAnimationFrame(() => navOverlay.classList.add('visible'));
+            }
+            window.__pactformCloseNav = null;
+            function closeNav() {
+                mainNav.classList.remove('open');
+                navToggle.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+                navOverlay.classList.remove('visible');
+                setTimeout(() => navOverlay.classList.add('hidden'), 300);
+            }
+            window.__pactformCloseNav = closeNav;
+            navToggle.addEventListener('click', () => mainNav.classList.contains('open') ? closeNav() : openNav());
+            navOverlay.addEventListener('click', closeNav);
+            mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+            window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeNav(); });
+        });
+    </script>
+
+
+<main class="projects-main">
+        <!-- 1. Full-Width Full-Height Hero (Matches Home Page Hero Scale) -->
+        <section class="projects-hero">
+            <div class="projects-hero-media">
+                <img src="/project.jpg" alt="Expansive view of a completed, premium commercial hospitality space" class="projects-hero-bg" decoding="async">
+            </div>
+
+            <div class="container projects-hero-inner">
+                <div class="projects-hero-top">
+                    <div class="projects-hero-title-col">
+                        <p class="subtext">PROJECT ENQUIRIES</p>
+                        <h1>START A<br><span class="hero-accent">PROJECT</span></h1>
+                    </div>
+
+                    <div class="projects-hero-desc-col">
+                        <p class="hero-desc">Share your furniture requirements, quantities, destination and project schedule. We’ll review the brief, identify the appropriate collection or custom solution and outline the next steps.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Project Furniture: 2-Column Split with Open Hairline Numbered Rows (01 - 03) -->
+        <section class="projects-designed-section container">
+            <div class="designed-split-grid">
+                <div class="designed-intro-col">
+                    <span class="eyebrow">PROJECT FURNITURE</span>
+                    <h2>DEVELOPED AROUND THE PROJECT</h2>
+                    <p class="heading-desc">From individual pieces to multi-product furniture schedules, we coordinate selection, specification, custom development and production around the space, quantities and project requirements.</p>
+                </div>
+
+                <div class="project-pillars-list">
+                    <div class="pillar-row is-active" tabindex="0">
+                        <span class="pillar-num">01</span>
+                        <div class="pillar-body">
+                            <h4>SPECIFIED FOR THE SETTING</h4>
+                            <p>Materials, finishes and construction details are considered around the furniture’s intended setting, function and expected use.</p>
+                        </div>
+                    </div>
+
+                    <div class="pillar-row" tabindex="0">
+                        <span class="pillar-num">02</span>
+                        <div class="pillar-body">
+                            <h4>ONE APPROVED STANDARD</h4>
+                            <p>Approved drawings, samples and finish references establish the standard used to guide production and quality control.</p>
+                        </div>
+                    </div>
+
+                    <div class="pillar-row" tabindex="0">
+                        <span class="pillar-num">03</span>
+                        <div class="pillar-body">
+                            <h4>PLANNED AROUND THE PROJECT</h4>
+                            <p>Production and delivery estimates are coordinated around approvals, quantities, destination and the required project schedule.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Commercial Furniture Enquiry: Full-Bleed Warm-Alabaster Split Band -->
+        <section class="upload-project-band" id="upload-modal">
+            <div class="container">
+                <div class="upload-split-grid">
+                    <div class="upload-title-col">
+                        <span class="eyebrow">COMMERCIAL FURNITURE ENQUIRY</span>
+                        <h2>Submit Your Furniture Schedule &amp; BOQ</h2>
+                    </div>
+
+                    <div class="upload-action-col">
+                        <p>Send your furniture requirements, quantities, specifications, project destination and required delivery timeline. Drawings, a Bill of Quantities and material references can be attached where available.</p>
+                        <a href="#upload-modal" class="project-action-bar project-action-primary">
+                            <span>REQUEST A PROJECT REVIEW</span>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="9 7 17 7 17 15"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Custom Contract Furniture + Clean 2-Column Material Matrix -->
+        <section class="projects-custom-section container">
+            <div class="custom-split-grid">
+                <div class="custom-hero-content">
+                    <span class="eyebrow-light">CUSTOM CONTRACT FURNITURE</span>
+                    <h1>Sometimes the perfect piece doesn't exist yet.</h1>
+                    <p>Adapt a Pactform design or develop an original piece around your space, quantities and project requirements.</p>
+                    <a href="/custom/" class="project-action-bar project-action-outline">
+                        <span>EXPLORE CUSTOM FURNITURE</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="9 7 17 7 17 15"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="custom-hero-materials">
+                    <h5>What we tailor:</h5>
+                    <ul class="tailor-grid">
+                        <li>Upholstery fabrics</li>
+                        <li>Genuine leather</li>
+                        <li>Performance textiles</li>
+                        <li>Timber species</li>
+                        <li>Wood stains</li>
+                        <li>Powder-coated metal finishes</li>
+                        <li>Stone tops</li>
+                        <li>High-pressure laminates</li>
+                        <li>Exact dimensions</li>
+                        <li>Custom branding</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const pillarRows = Array.from(document.querySelectorAll('.pillar-row'));
+                pillarRows.forEach((row, idx) => {
+                    const activate = () => pillarRows.forEach((el, j) => el.classList.toggle('is-active', j === idx));
+                    row.addEventListener('mouseenter', activate);
+                    row.addEventListener('click', activate);
+                    row.addEventListener('focus', activate);
+                });
+            });
+        </script>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <img loading="lazy" decoding="async" src="/Logo Pactform.png" alt="Pactform" class="logo-img footer-logo-img">
+                <p>International contract furniture for restaurants, hotels, workplaces and commercial interiors.</p>
+                <p class="footer-sub">Produced through selected international manufacturing partners under our specifications and quality controls.</p>
+            </div>
+
+            <div class="footer-col">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/collection/">Collections</a></li>
+                    <li><a href="/custom/">Custom</a></li>
+                    <li><a href="/shipping/">Shipping</a></li>
+                    <li><a href="/projects/" class="footer-active-link">Projects</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-col footer-contact">
+                <h5>Get in touch</h5>
+                <p class="footer-sub">Whether you're collecting ideas or ready to order, we'd like to hear about your project.</p>
+                <a href="#" class="btn btn-primary">Contact Sales</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Pactform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="updates-sticky" aria-label="Get Product Updates">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span>Get Product Updates</span>
+    </a>
+
+    <a href="https://wa.me/62xxxxxxxxxx" class="whatsapp-sticky" aria-label="Chat on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="34" height="34" fill="currentColor">
+            <path d="M476.9 161.1C435 119.1 379.2 96 319.9 96C197.5 96 97.9 195.6 97.9 318C97.9 357.1 108.1 395.3 127.5 429L96 544L213.7 513.1C246.1 530.8 282.6 540.1 319.8 540.1L319.9 540.1C442.2 540.1 544 440.5 544 318.1C544 258.8 518.8 203.1 476.9 161.1zM319.9 502.7C286.7 502.7 254.2 493.8 225.9 477L219.2 473L149.4 491.3L168 423.2L163.6 416.2C145.1 386.8 135.4 352.9 135.4 318C135.4 216.3 218.2 133.5 320 133.5C369.3 133.5 415.6 152.7 450.4 187.6C485.2 222.5 506.6 268.8 506.5 318.1C506.5 419.9 421.6 502.7 319.9 502.7zM421.1 364.5C415.6 361.7 388.3 348.3 383.2 346.5C378.1 344.6 374.4 343.7 370.7 349.3C367 354.9 356.4 367.3 353.1 371.1C349.9 374.8 346.6 375.3 341.1 372.5C308.5 356.2 287.1 343.4 265.6 306.5C259.9 296.7 271.3 297.4 281.9 276.2C283.7 272.5 282.8 269.3 281.4 266.5C280 263.7 268.9 236.4 264.3 225.3C259.8 214.5 255.2 216 251.8 215.8C248.6 215.6 244.9 215.6 241.2 215.6C237.5 215.6 231.5 217 226.4 222.5C221.3 228.1 207 241.5 207 268.8C207 296.1 226.9 322.5 229.6 326.2C232.4 329.9 268.7 385.9 324.4 410C359.6 425.2 373.4 426.5 391 423.9C401.7 422.3 423.8 410.5 428.4 397.5C433 384.5 433 373.4 431.6 371.1C430.3 368.6 426.6 367.2 421.1 364.5z"/>
+        </svg>
+    </a>
+
+    <div class="drawer-overlay hidden" id="drawer-overlay"></div>
+    <div class="your-list-modal hidden" id="list-modal">
+        <div class="modal-header">
+            <h3>Your list</h3>
+            <button class="close-btn" id="close-modal-btn" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="list-items" id="list-items"></div>
+        </div>
+        <div class="modal-actions">
+            <a href="#" class="btn btn-primary">Send to WhatsApp</a>
+            <button class="btn btn-secondary">Download PDF</button>
+            <button class="btn btn-secondary" id="copy-link-btn">Copy share link</button>
+        </div>
+    </div>
+
+    <script src="/catalog-content.js"></script>
+    <script src="/catalog-data.js"></script>
+    <script src="/your-list.js"></script>
+    <script src="/scroll-reveal.js"></script>
+</body>
+</html>

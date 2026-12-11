@@ -66,6 +66,13 @@
     }
     if (!source || typeof source !== 'object') source = { categories: [], products: [] };
 
+    function resolveAssetPath(raw) {
+        const s = str(raw).trim();
+        if (!s || isAdminStudio) return s;
+        if (/^(?:https?:|data:|blob:|\/)/i.test(s)) return s;
+        return '/' + s.replace(/^\.\/+/, '');
+    }
+
     function normalizeCategory(c) {
         const slug = str(c.slug).trim().toLowerCase();
         let group = str(c.group).trim();
@@ -74,7 +81,7 @@
             slug: slug,
             name: str(c.name) || slug,
             group: group,
-            image: str(c.image),
+            image: resolveAssetPath(c.image),
             subtext: str(c.subtext),
             intro: str(c.intro),
             aliases: toArray(c.aliases).map(a => a.toLowerCase()),
@@ -85,7 +92,7 @@
     }
 
     function normalizeProduct(p) {
-        const images = toArray(p.images);
+        const images = toArray(p.images).map(resolveAssetPath);
         const captions = Array.isArray(p.captions) ? p.captions.map(c => (c && typeof c === 'object') ? str(c.caption) : str(c)) : [];
         return {
             id: str(p.id).trim(),
@@ -341,7 +348,7 @@
     }
 
     if (!isAdminStudio && !previewing && typeof fetch === 'function' && global.location && /^https?:$/i.test(global.location.protocol || '')) {
-        fetch('catalog-content.js?_=' + Date.now(), { cache: 'no-store' })
+        fetch('/catalog-content.js?_=' + Date.now(), { cache: 'no-store' })
             .then(res => (res.ok ? res.text() : ''))
             .then(text => {
                 if (!text) return;

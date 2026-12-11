@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://pactform.store/category/">
+    <title>Pactform - Collection</title>
+    <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="/category.css">
+    <link rel="stylesheet" href="/preloader.css?v=3.0">
+    <link rel="stylesheet" href="/scroll-reveal.css">
+</head>
+<body class="category-listing-page">
+
+    <div class="site-preloader" id="site-preloader">
+        <div class="preloader-logo-wrap">
+            <img class="preloader-logo-full" src="/Logo Pactform.png" alt="Pactform">
+        </div>
+    </div>
+    <script src="/preloader.js"></script>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><a href="/"><img src="/Logo Pactform.png" alt="Pactform" class="logo-img"></a></div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="/about/">about</a></li>
+                    <li><a href="/collection/" class="active-link">collections</a></li>
+                    <li><a href="/custom/">custom</a></li>
+                    <li><a href="/shipping/">shipping</a></li>
+                    <li><a href="/projects/">projects</a></li>
+                    <li class="nav-list-item"><button class="btn btn-primary" id="toggle-list-btn-mobile">Your list</button></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary" id="toggle-list-btn">Your list</button>
+            </div>
+        </div>
+    </header>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="nav-overlay hidden" id="nav-overlay"></div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navToggle = document.getElementById('nav-toggle');
+            const mainNav = document.getElementById('main-nav');
+            const navOverlay = document.getElementById('nav-overlay');
+            if (!navToggle || !mainNav || !navOverlay) return;
+            function openNav() {
+                mainNav.classList.add('open');
+                navToggle.classList.add('open');
+                navToggle.setAttribute('aria-expanded', 'true');
+                navOverlay.classList.remove('hidden');
+                requestAnimationFrame(() => navOverlay.classList.add('visible'));
+            }
+            window.__pactformCloseNav = null;
+            function closeNav() {
+                mainNav.classList.remove('open');
+                navToggle.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+                navOverlay.classList.remove('visible');
+                setTimeout(() => navOverlay.classList.add('hidden'), 300);
+            }
+            window.__pactformCloseNav = closeNav;
+            navToggle.addEventListener('click', () => mainNav.classList.contains('open') ? closeNav() : openNav());
+            navOverlay.addEventListener('click', closeNav);
+            mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+            window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeNav(); });
+        });
+    </script>
+
+    <main>
+        <!-- Category Header + Breadcrumb -->
+        <section class="cat-header-band">
+            <div class="container">
+                <nav class="cat-breadcrumb" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <span class="cat-breadcrumb-sep" aria-hidden="true">/</span>
+                    <a href="/collection/">Collections</a>
+                    <span class="cat-breadcrumb-sep" aria-hidden="true">/</span>
+                    <span class="cat-breadcrumb-current" id="breadcrumb-category">Collection</span>
+                </nav>
+
+                <div class="cat-title-row">
+                    <h1 class="cat-heading" id="category-heading">Collection</h1>
+                    <div class="cat-desc-wrap" id="category-desc-wrap">
+                        <p class="cat-subtext" id="category-subtext"></p>
+                        <p class="cat-intro" id="category-intro"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Minimal Category Switcher -->
+            <div class="cat-switcher-wrap">
+                <div class="container">
+                    <nav class="cat-switcher-scroll" id="category-switcher" aria-label="Switch furniture category"></nav>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catalogue Controls + Dynamic Grid -->
+        <section class="cat-catalog-band">
+            <div class="container">
+                <div class="cat-toolbar" id="cat-toolbar">
+                    <div class="cat-toolbar-left">
+                        <span class="cat-results-count" id="results-count" aria-live="polite"></span>
+                        <button type="button" class="cat-filter-toggle hidden" id="filter-toggle-btn" aria-expanded="false" aria-controls="filter-panel">
+                            <span>Filters</span>
+                            <span class="cat-filter-badge hidden" id="filter-badge">0</span>
+                        </button>
+                        <button type="button" class="cat-clear-inline hidden" id="clear-all-btn">Clear all</button>
+                    </div>
+                    <div class="cat-search-wrap">
+                        <input type="search" class="cat-search-input" id="category-search" placeholder="Search pieces, materials..." aria-label="Search pieces in this category">
+                        <button type="button" class="cat-search-clear hidden" id="search-clear-btn" aria-label="Clear search">&times;</button>
+                    </div>
+                </div>
+
+                <!-- Dynamic Category-Aware Filter Panel -->
+                <div class="cat-filter-panel hidden" id="filter-panel" role="region" aria-label="Filter options">
+                    <div class="cat-filter-groups" id="filter-groups"></div>
+                </div>
+
+                <!-- Active Filter Pills -->
+                <div class="cat-active-strip hidden" id="active-filter-strip"></div>
+
+                <!-- Product Grid -->
+                <div class="cat-product-grid" id="product-grid"></div>
+
+                <!-- Load More Pagination -->
+                <div class="cat-load-more-wrap hidden" id="load-more-wrap">
+                    <p class="cat-load-more-status" id="load-more-status"></p>
+                    <button type="button" class="btn btn-secondary" id="load-more-btn">Load more pieces</button>
+                </div>
+
+                <!-- Honest Empty State (0 items in category or 0 filter matches) -->
+                <div class="cat-empty-state hidden" id="empty-state">
+                    <span class="cat-empty-eyebrow" id="empty-eyebrow">Catalogue</span>
+                    <h2 class="cat-empty-title" id="empty-title"></h2>
+                    <p class="cat-empty-body" id="empty-body"></p>
+                    <div class="cat-empty-actions" id="empty-actions"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Work CTA: preserved existing copywriting -->
+        <section class="cat-custom-band" aria-labelledby="cat-custom-heading">
+            <div class="container">
+                <div class="cat-custom-grid">
+                    <h2 class="cat-custom-heading" id="cat-custom-heading">Sometimes the perfect piece doesn't exist yet</h2>
+                    <div>
+                        <p class="cat-custom-body">Found a chair online? Saved an Instagram post? Spotted a hotel lobby while travelling? Take a screenshot and send it over.</p>
+                        <div class="cat-custom-actions">
+                            <a href="/custom/" class="btn btn-primary">Show me custom work</a>
+                            <a href="/projects/" class="btn btn-secondary">Start a project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <img loading="lazy" decoding="async" src="/Logo Pactform.png" alt="Pactform" class="logo-img footer-logo-img">
+                <p>International contract furniture for restaurants, hotels, workplaces and commercial interiors.</p>
+                <p class="footer-sub">Produced through selected international manufacturing partners under our specifications and quality controls.</p>
+            </div>
+
+            <div class="footer-col">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/collection/">Collections</a></li>
+                    <li><a href="/custom/">Custom</a></li>
+                    <li><a href="/shipping/">Shipping</a></li>
+                    <li><a href="/projects/">Projects</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-col footer-contact">
+                <h5>Get in touch</h5>
+                <p class="footer-sub">Whether you're collecting ideas or ready to order, we'd like to hear about your project.</p>
+                <a href="#" class="btn btn-primary">Contact Sales</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Pactform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="updates-sticky" aria-label="Get Product Updates">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span>Get Product Updates</span>
+    </a>
+
+    <a href="https://wa.me/62xxxxxxxxxx" class="whatsapp-sticky" aria-label="Chat on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="34" height="34" fill="currentColor">
+            <path d="M476.9 161.1C435 119.1 379.2 96 319.9 96C197.5 96 97.9 195.6 97.9 318C97.9 357.1 108.1 395.3 127.5 429L96 544L213.7 513.1C246.1 530.8 282.6 540.1 319.8 540.1L319.9 540.1C442.2 540.1 544 440.5 544 318.1C544 258.8 518.8 203.1 476.9 161.1zM319.9 502.7C286.7 502.7 254.2 493.8 225.9 477L219.2 473L149.4 491.3L168 423.2L163.6 416.2C145.1 386.8 135.4 352.9 135.4 318C135.4 216.3 218.2 133.5 320 133.5C369.3 133.5 415.6 152.7 450.4 187.6C485.2 222.5 506.6 268.8 506.5 318.1C506.5 419.9 421.6 502.7 319.9 502.7zM421.1 364.5C415.6 361.7 388.3 348.3 383.2 346.5C378.1 344.6 374.4 343.7 370.7 349.3C367 354.9 356.4 367.3 353.1 371.1C349.9 374.8 346.6 375.3 341.1 372.5C308.5 356.2 287.1 343.4 265.6 306.5C259.9 296.7 271.3 297.4 281.9 276.2C283.7 272.5 282.8 269.3 281.4 266.5C280 263.7 268.9 236.4 264.3 225.3C259.8 214.5 255.2 216 251.8 215.8C248.6 215.6 244.9 215.6 241.2 215.6C237.5 215.6 231.5 217 226.4 222.5C221.3 228.1 207 241.5 207 268.8C207 296.1 226.9 322.5 229.6 326.2C232.4 329.9 268.7 385.9 324.4 410C359.6 425.2 373.4 426.5 391 423.9C401.7 422.3 423.8 410.5 428.4 397.5C433 384.5 433 373.4 431.6 371.1C430.3 368.6 426.6 367.2 421.1 364.5z"/>
+        </svg>
+    </a>
+
+    <div class="drawer-overlay hidden" id="drawer-overlay"></div>
+    <div class="your-list-modal hidden" id="list-modal">
+        <div class="modal-header">
+            <h3>Your list</h3>
+            <button class="close-btn" id="close-modal-btn" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="list-items" id="list-items"></div>
+        </div>
+        <div class="modal-actions">
+            <a href="#" class="btn btn-primary">Send to WhatsApp</a>
+            <button class="btn btn-secondary">Download PDF</button>
+            <button class="btn btn-secondary" id="copy-link-btn">Copy share link</button>
+        </div>
+    </div>
+
+    <script src="/catalog-content.js"></script>
+    <script src="/catalog-data.js"></script>
+    <script src="/your-list.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const catalog = window.PactformCatalog;
+            const listApi = window.PactformList;
+            if (!catalog) return;
+
+            const STATE_KEY = 'pactform-category-state-v1';
+            const RESTORE_FLAG = 'pactform-restore-category';
+            const PAGE_SIZE = 16;
+
+            // --- Route resolution & legacy product link backwards compatibility ---
+            const urlParams = new URLSearchParams(window.location.search);
+            const rawType = urlParams.get('type') || urlParams.get('category') || '';
+            const explicitProduct = urlParams.get('product');
+
+            // If someone hits a legacy product URL (e.g. ?category=commercial-8 or ?product=oslo-dining-chair),
+            // route seamlessly to product.html so old links never break.
+            if (explicitProduct) {
+                const prod = catalog.getProduct(explicitProduct);
+                if (prod) {
+                    const resolvedCat = catalog.resolveCategorySlug(rawType);
+                    const fromParam = resolvedCat ? '&from=' + encodeURIComponent(resolvedCat) : '';
+                    window.location.replace('/product/?id=' + encodeURIComponent(prod.id) + fromParam);
+                    return;
+                }
+            }
+            if (rawType && !catalog.resolveCategorySlug(rawType)) {
+                const legacyProd = catalog.getProduct(rawType);
+                if (legacyProd) {
+                    window.location.replace('/product/?id=' + encodeURIComponent(legacyProd.id));
+                    return;
+                }
+            }
+
+            const FALLBACK_SLUG = (catalog.getCategories()[0] || {}).slug || '';
+            let currentSlug = catalog.resolveCategorySlug(rawType) || FALLBACK_SLUG;
+            let searchQuery = '';
+            const activeFilters = {};
+            catalog.getFilters().forEach(f => { activeFilters[f.key] = new Set(); });
+            let visibleCount = PAGE_SIZE;
+            let filterPanelOpen = false;
+            let clickedProductId = null;
+
+            // DOM refs
+            const breadcrumbEl = document.getElementById('breadcrumb-category');
+            const headingEl = document.getElementById('category-heading');
+            const descWrapEl = document.getElementById('category-desc-wrap');
+            const subtextEl = document.getElementById('category-subtext');
+            const introEl = document.getElementById('category-intro');
+            const switcherEl = document.getElementById('category-switcher');
+            const toolbarEl = document.getElementById('cat-toolbar');
+            const resultsCountEl = document.getElementById('results-count');
+            const filterToggleBtn = document.getElementById('filter-toggle-btn');
+            const filterBadgeEl = document.getElementById('filter-badge');
+            const clearAllBtn = document.getElementById('clear-all-btn');
+            const searchInput = document.getElementById('category-search');
+            const searchClearBtn = document.getElementById('search-clear-btn');
+            const filterPanelEl = document.getElementById('filter-panel');
+            const filterGroupsEl = document.getElementById('filter-groups');
+            const activeStripEl = document.getElementById('active-filter-strip');
+            const gridEl = document.getElementById('product-grid');
+            const loadMoreWrap = document.getElementById('load-more-wrap');
+            const loadMoreStatus = document.getElementById('load-more-status');
+            const loadMoreBtn = document.getElementById('load-more-btn');
+            const emptyStateEl = document.getElementById('empty-state');
+            const emptyEyebrow = document.getElementById('empty-eyebrow');
+            const emptyTitle = document.getElementById('empty-title');
+            const emptyBody = document.getElementById('empty-body');
+            const emptyActions = document.getElementById('empty-actions');
+
+            function escapeHtml(str) {
+                return String(str || '')
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;');
+            }
+
+            function countActiveFilters() {
+                return Object.values(activeFilters).reduce((sum, set) => sum + set.size, 0);
+            }
+
+            function resetFilterState() {
+                searchQuery = '';
+                if (searchInput) searchInput.value = '';
+                Object.keys(activeFilters).forEach(k => activeFilters[k].clear());
+                visibleCount = PAGE_SIZE;
+            }
+
+            function serializeFilters() {
+                const out = {};
+                Object.keys(activeFilters).forEach(k => {
+                    if (activeFilters[k].size > 0) out[k] = Array.from(activeFilters[k]);
+                });
+                return out;
+            }
+
+            function restoreFiltersObj(obj) {
+                Object.keys(activeFilters).forEach(k => {
+                    activeFilters[k].clear();
+                    if (obj && Array.isArray(obj[k])) {
+                        obj[k].forEach(v => activeFilters[k].add(v));
+                    }
+                });
+            }
+
+            function saveBrowseState(anchorCard) {
+                try {
+                    const card = anchorCard || Array.from(gridEl.querySelectorAll('.cat-product-card')).find(c => c.getBoundingClientRect().bottom > 0);
+                    const state = {
+                        category: currentSlug,
+                        query: searchQuery,
+                        filters: serializeFilters(),
+                        visibleCount: visibleCount,
+                        scrollY: window.scrollY,
+                        anchorId: card ? card.dataset.productId : null,
+                        anchorTop: card ? card.getBoundingClientRect().top : null
+                    };
+                    sessionStorage.setItem(STATE_KEY, JSON.stringify(state));
+                } catch (e) {}
+            }
+
+            // Build minimal category switcher bar
+            function renderSwitcher() {
+                let html = '';
+                let renderedGroups = 0;
+                catalog.getGroups().forEach(g => {
+                    const cats = catalog.getCategories(g.key);
+                    if (!cats.length) return;
+                    if (renderedGroups > 0) html += '<span class="cat-switch-divider" aria-hidden="true"></span>';
+                    renderedGroups++;
+                    cats.forEach(c => {
+                        html += '<a href="/category/?type=' + encodeURIComponent(c.slug) + '" class="cat-switch-tab' + (c.slug === currentSlug ? ' is-active' : '') + '" data-slug="' + escapeHtml(c.slug) + '">' + escapeHtml(c.name) + '</a>';
+                    });
+                });
+
+                switcherEl.innerHTML = html;
+
+                // Ensure active tab is scrolled neatly into view without shifting window scroll or clipping edge tabs
+                const activeTab = switcherEl.querySelector('.cat-switch-tab.is-active');
+                if (activeTab && switcherEl.scrollWidth > switcherEl.clientWidth + 2) {
+                    const tabRect = activeTab.getBoundingClientRect();
+                    const wrapRect = switcherEl.getBoundingClientRect();
+                    const relLeft = switcherEl.scrollLeft + (tabRect.left - wrapRect.left);
+                    const targetLeft = relLeft - (wrapRect.width / 2) + (tabRect.width / 2);
+                    const maxScroll = switcherEl.scrollWidth - switcherEl.clientWidth;
+                    switcherEl.scrollLeft = Math.max(0, Math.min(maxScroll, targetLeft));
+                } else {
+                    switcherEl.scrollLeft = 0;
+                }
+            }
+
+            function renderCategoryHeader(cat) {
+                document.title = 'Pactform - ' + cat.name;
+                breadcrumbEl.textContent = cat.name;
+                headingEl.textContent = cat.name;
+
+                if (cat.subtext || cat.intro) {
+                    descWrapEl.classList.remove('hidden');
+                    subtextEl.textContent = cat.subtext || '';
+                    subtextEl.classList.toggle('hidden', !cat.subtext);
+                    introEl.textContent = cat.intro || '';
+                    introEl.classList.toggle('hidden', !cat.intro);
+                } else {
+                    descWrapEl.classList.add('hidden');
+                }
+                searchInput.placeholder = 'Search in ' + cat.name + '...';
+            }
+
+            function renderFilterPanel(categoryProducts) {
+                const groups = catalog.getAvailableFilters(categoryProducts, currentSlug);
+
+                if (groups.length === 0) {
+                    filterToggleBtn.classList.add('hidden');
+                    filterPanelEl.classList.add('hidden');
+                    filterPanelOpen = false;
+                    filterToggleBtn.setAttribute('aria-expanded', 'false');
+                    filterGroupsEl.innerHTML = '';
+                    return;
+                }
+
+                filterToggleBtn.classList.remove('hidden');
+                const activeCount = countActiveFilters();
+                filterToggleBtn.classList.toggle('has-active', activeCount > 0);
+                filterBadgeEl.textContent = String(activeCount);
+                filterBadgeEl.classList.toggle('hidden', activeCount === 0);
+
+                filterGroupsEl.innerHTML = groups.map(group => {
+                    const chips = group.options.map(opt => {
+                        const isActive = activeFilters[group.key] && activeFilters[group.key].has(opt.value);
+                        return '<button type="button" class="cat-filter-chip' + (isActive ? ' is-active' : '') + '" data-filter-key="' + escapeHtml(group.key) + '" data-filter-val="' + escapeHtml(opt.value) + '" aria-pressed="' + (isActive ? 'true' : 'false') + '">' +
+                            '<span>' + escapeHtml(opt.value) + '</span>' +
+                            '<span class="cat-filter-chip-count">' + opt.count + '</span>' +
+                        '</button>';
+                    }).join('');
+                    return '<div class="cat-filter-group">' +
+                        '<h3 class="cat-filter-group-label">' + escapeHtml(group.label) + '</h3>' +
+                        '<div class="cat-filter-options">' + chips + '</div>' +
+                    '</div>';
+                }).join('');
+            }
+
+            function renderActivePills() {
+                const pills = [];
+                Object.keys(activeFilters).forEach(key => {
+                    activeFilters[key].forEach(val => {
+                        pills.push({ key, val });
+                    });
+                });
+
+                if (pills.length === 0) {
+                    activeStripEl.classList.add('hidden');
+                    activeStripEl.innerHTML = '';
+                    return;
+                }
+
+                activeStripEl.classList.remove('hidden');
+                activeStripEl.innerHTML = pills.map(p =>
+                    '<button type="button" class="cat-active-pill" data-remove-key="' + escapeHtml(p.key) + '" data-remove-val="' + escapeHtml(p.val) + '" aria-label="Remove filter ' + escapeHtml(p.val) + '">' +
+                        '<span>' + escapeHtml(p.val) + '</span>' +
+                        '<span aria-hidden="true">&times;</span>' +
+                    '</button>'
+                ).join('');
+            }
+
+            function syncListButtons() {
+                if (!listApi) return;
+                gridEl.querySelectorAll('.cat-list-btn').forEach(btn => {
+                    const id = btn.dataset.productId;
+                    const saved = listApi.hasItem(id);
+                    btn.classList.toggle('is-saved', saved);
+                    btn.textContent = saved ? 'In list \u2713' : '+ List';
+                    btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+                });
+            }
+
+            function renderProducts(cat) {
+                const categoryProducts = catalog.getProductsForCategory(currentSlug);
+                const totalInCategory = categoryProducts.length;
+
+                // Category has 0 products in catalog data -> honest, calm empty state
+                if (totalInCategory === 0) {
+                    toolbarEl.classList.add('hidden');
+                    filterPanelEl.classList.add('hidden');
+                    activeStripEl.classList.add('hidden');
+                    gridEl.innerHTML = '';
+                    gridEl.classList.add('hidden');
+                    loadMoreWrap.classList.add('hidden');
+
+                    emptyStateEl.classList.remove('hidden');
+                    emptyEyebrow.textContent = cat.name;
+                    emptyTitle.textContent = 'Catalogue pieces for ' + cat.name + ' are being prepared.';
+                    emptyBody.textContent = 'We do not have individual ' + cat.name.toLowerCase() + ' listed online yet. Explore our other categories or share your project brief and we will recommend or develop pieces to specification.';
+                    emptyActions.innerHTML =
+                        '<a href="/collection/" class="btn btn-secondary">All collections</a>' +
+                        '<a href="/custom/" class="btn btn-primary">Explore custom work</a>' +
+                        '<a href="/projects/" class="btn btn-secondary">Start a project</a>';
+                    return;
+                }
+
+                toolbarEl.classList.remove('hidden');
+                gridEl.classList.remove('hidden');
+                renderFilterPanel(categoryProducts);
+                renderActivePills();
+
+                const filtered = catalog.filterProducts(categoryProducts, {
+                    query: searchQuery,
+                    filters: activeFilters
+                });
+
+                const hasCriteria = countActiveFilters() > 0 || searchQuery.trim().length > 0;
+                clearAllBtn.classList.toggle('hidden', !hasCriteria);
+                searchClearBtn.classList.toggle('hidden', searchQuery.length === 0);
+
+                if (hasCriteria) {
+                    resultsCountEl.textContent = filtered.length + ' of ' + totalInCategory + (totalInCategory === 1 ? ' piece' : ' pieces');
+                } else {
+                    resultsCountEl.textContent = totalInCategory + (totalInCategory === 1 ? ' piece' : ' pieces');
+                }
+
+                if (filtered.length === 0) {
+                    gridEl.innerHTML = '';
+                    loadMoreWrap.classList.add('hidden');
+                    emptyStateEl.classList.remove('hidden');
+                    emptyEyebrow.textContent = 'No matches';
+                    emptyTitle.textContent = 'No pieces match your current selection.';
+                    emptyBody.textContent = 'Try clearing one or more filters or adjusting your search keywords to see all available pieces in ' + cat.name + '.';
+                    emptyActions.innerHTML = '<button type="button" class="btn btn-primary" id="empty-reset-btn">Clear filters &amp; search</button>';
+                    const resetBtn = document.getElementById('empty-reset-btn');
+                    if (resetBtn) {
+                        resetBtn.addEventListener('click', () => {
+                            resetFilterState();
+                            renderProducts(cat);
+                        });
+                    }
+                    return;
+                }
+
+                emptyStateEl.classList.add('hidden');
+
+                const slice = filtered.slice(0, visibleCount);
+                const frag = document.createDocumentFragment();
+
+                slice.forEach((p, idx) => {
+                    const card = document.createElement('article');
+                    card.className = 'cat-product-card';
+                    card.dataset.productId = p.id;
+
+                    const href = '/product/?id=' + encodeURIComponent(p.id) + '&from=' + encodeURIComponent(currentSlug);
+                    const primaryImg = p.images && p.images[0] ? p.images[0] : '';
+                    const altImg = p.images && p.images[1] ? p.images[1] : '';
+                    const isSaved = listApi && listApi.hasItem(p.id);
+                    const metaParts = [];
+                    if (p.location) metaParts.push(p.location);
+                    if (p.materials && p.materials.length) metaParts.push(p.materials[0]);
+                    const metaLine = metaParts.join(' \u00B7 ');
+
+                    let mediaHtml = '';
+                    if (primaryImg) {
+                        mediaHtml =
+                            '<img class="cat-product-img cat-product-img-primary" src="' + escapeHtml(primaryImg) + '" alt="' + escapeHtml(p.name) + '" loading="' + (idx < 4 ? 'eager' : 'lazy') + '" decoding="async">' +
+                            (altImg ? '<img class="cat-product-img cat-product-img-alt" data-hover-src="' + escapeHtml(altImg) + '" alt="" aria-hidden="true" decoding="async">' : '');
+                    } else {
+                        mediaHtml = '<div class="cat-photo-placeholder">Photo coming soon</div>';
+                    }
+
+                    card.innerHTML =
+                        '<a href="' + href + '" class="cat-product-link">' +
+                            '<div class="cat-product-media">' + mediaHtml + '</div>' +
+                        '</a>' +
+                        '<div class="cat-product-footer">' +
+                            '<div class="cat-product-info">' +
+                                '<a href="' + href + '" class="cat-product-link">' +
+                                    '<h2 class="cat-product-name">' + escapeHtml(p.name) + '</h2>' +
+                                    (metaLine ? '<p class="cat-product-meta">' + escapeHtml(metaLine) + '</p>' : '') +
+                                '</a>' +
+                            '</div>' +
+                            '<button type="button" class="cat-list-btn' + (isSaved ? ' is-saved' : '') + '" data-product-id="' + escapeHtml(p.id) + '" aria-pressed="' + (isSaved ? 'true' : 'false') + '">' +
+                                (isSaved ? 'In list \u2713' : '+ List') +
+                            '</button>' +
+                        '</div>';
+
+                    // Lazy-load secondary hover angle only when hovered or focused
+                    if (altImg) {
+                        const hydrateAlt = () => {
+                            const altEl = card.querySelector('.cat-product-img-alt');
+                            if (!altEl || altEl.dataset.loaded) return;
+                            altEl.dataset.loaded = '1';
+                            altEl.addEventListener('load', () => card.classList.add('has-alt-loaded'), { once: true });
+                            altEl.src = altEl.dataset.hoverSrc;
+                        };
+                        card.addEventListener('pointerenter', hydrateAlt, { once: true });
+                        card.addEventListener('focusin', hydrateAlt, { once: true });
+                    }
+
+                    // Handle unexpected missing image cleanly
+                    const primEl = card.querySelector('.cat-product-img-primary');
+                    if (primEl) {
+                        primEl.addEventListener('error', () => {
+                            const mediaBox = card.querySelector('.cat-product-media');
+                            if (mediaBox) mediaBox.innerHTML = '<div class="cat-photo-placeholder">Photo coming soon</div>';
+                        }, { once: true });
+                    }
+
+                    frag.appendChild(card);
+                });
+
+                gridEl.innerHTML = '';
+                gridEl.appendChild(frag);
+
+                // Progressive Load More
+                const remaining = filtered.length - slice.length;
+                if (remaining > 0) {
+                    loadMoreWrap.classList.remove('hidden');
+                    loadMoreStatus.textContent = 'Showing ' + slice.length + ' of ' + filtered.length + ' pieces';
+                    loadMoreBtn.textContent = 'Load more pieces (' + remaining + ' remaining)';
+                } else {
+                    loadMoreWrap.classList.add('hidden');
+                }
+            }
+
+            function loadCategory(slug, opts) {
+                const cat = catalog.getCategory(slug) || catalog.getCategory(FALLBACK_SLUG);
+                if (!cat) return;
+                currentSlug = cat.slug;
+                if (!opts || !opts.keepFilters) {
+                    resetFilterState();
+                }
+                if (!opts || !opts.skipHistory) {
+                    const hash = (opts && opts.pushHistory) ? '' : (window.location.hash || '');
+                    const nextUrl = '/category/?type=' + encodeURIComponent(currentSlug) + hash;
+                    if (opts && opts.pushHistory) {
+                        history.pushState({ category: currentSlug }, '', nextUrl);
+                    } else {
+                        history.replaceState({ category: currentSlug }, '', nextUrl);
+                    }
+                }
+                renderSwitcher();
+                renderCategoryHeader(cat);
+                renderProducts(cat);
+            }
+
+            // --- Event Wiring ---
+            switcherEl.addEventListener('click', (e) => {
+                const tab = e.target.closest('.cat-switch-tab');
+                if (!tab) return;
+                e.preventDefault();
+                const nextSlug = tab.dataset.slug;
+                if (nextSlug === currentSlug) return;
+                loadCategory(nextSlug, { pushHistory: true });
+            });
+
+            window.addEventListener('popstate', () => {
+                const p = new URLSearchParams(window.location.search);
+                const s = catalog.resolveCategorySlug(p.get('type') || p.get('category')) || FALLBACK_SLUG;
+                loadCategory(s, { skipHistory: true });
+            });
+
+            filterToggleBtn.addEventListener('click', () => {
+                filterPanelOpen = !filterPanelOpen;
+                filterPanelEl.classList.toggle('hidden', !filterPanelOpen);
+                filterToggleBtn.setAttribute('aria-expanded', filterPanelOpen ? 'true' : 'false');
+            });
+
+            filterGroupsEl.addEventListener('click', (e) => {
+                const chip = e.target.closest('.cat-filter-chip');
+                if (!chip) return;
+                const key = chip.dataset.filterKey;
+                const val = chip.dataset.filterVal;
+                if (!activeFilters[key]) return;
+                if (activeFilters[key].has(val)) activeFilters[key].delete(val);
+                else activeFilters[key].add(val);
+                visibleCount = PAGE_SIZE;
+                renderProducts(catalog.getCategory(currentSlug));
+            });
+
+            activeStripEl.addEventListener('click', (e) => {
+                const pill = e.target.closest('.cat-active-pill');
+                if (!pill) return;
+                const key = pill.dataset.removeKey;
+                const val = pill.dataset.removeVal;
+                if (activeFilters[key]) activeFilters[key].delete(val);
+                visibleCount = PAGE_SIZE;
+                renderProducts(catalog.getCategory(currentSlug));
+            });
+
+            clearAllBtn.addEventListener('click', () => {
+                resetFilterState();
+                renderProducts(catalog.getCategory(currentSlug));
+            });
+
+            searchInput.addEventListener('input', () => {
+                searchQuery = searchInput.value;
+                visibleCount = PAGE_SIZE;
+                renderProducts(catalog.getCategory(currentSlug));
+            });
+
+            searchClearBtn.addEventListener('click', () => {
+                searchQuery = '';
+                searchInput.value = '';
+                visibleCount = PAGE_SIZE;
+                renderProducts(catalog.getCategory(currentSlug));
+                searchInput.focus();
+            });
+
+            loadMoreBtn.addEventListener('click', () => {
+                visibleCount += PAGE_SIZE;
+                renderProducts(catalog.getCategory(currentSlug));
+            });
+
+            // Save browse state before opening a Product Detail Page; handle Add to List inline
+            gridEl.addEventListener('click', (e) => {
+                const listBtn = e.target.closest('.cat-list-btn');
+                if (listBtn) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    const p = catalog.getProduct(listBtn.dataset.productId);
+                    if (p && listApi) {
+                        const added = listApi.toggleItem({
+                            id: p.id,
+                            name: p.name,
+                            meta: p.materialsText || p.goodFor || '',
+                            href: '/product/?id=' + encodeURIComponent(p.id) + '&from=' + encodeURIComponent(currentSlug)
+                        });
+                        if (added) {
+                            listBtn.textContent = 'In list \u2713';
+                            listBtn.classList.add('is-saved');
+                        }
+                    }
+                    return;
+                }
+
+                const link = e.target.closest('.cat-product-link');
+                if (link) {
+                    const card = link.closest('.cat-product-card');
+                    clickedProductId = card ? card.dataset.productId : null;
+                    saveBrowseState(card);
+                }
+            });
+
+            if (listApi) {
+                listApi.subscribe(syncListButtons);
+            }
+
+            window.addEventListener('pagehide', () => {
+                const card = clickedProductId ? gridEl.querySelector('.cat-product-card[data-product-id="' + CSS.escape(clickedProductId) + '"]') : null;
+                saveBrowseState(card);
+            });
+
+            // --- Initial Load + Back Navigation State & Scroll Restoration ---
+            let shouldRestore = false;
+            try {
+                const navEntry = performance.getEntriesByType('navigation')[0];
+                shouldRestore = sessionStorage.getItem(RESTORE_FLAG) === '1' || (navEntry && navEntry.type === 'back_forward');
+                sessionStorage.removeItem(RESTORE_FLAG);
+            } catch (e) {}
+
+            let savedState = null;
+            if (shouldRestore) {
+                try { savedState = JSON.parse(sessionStorage.getItem(STATE_KEY)); } catch (e) {}
+            }
+
+            if (savedState && savedState.category === currentSlug) {
+                searchQuery = savedState.query || '';
+                searchInput.value = searchQuery;
+                restoreFiltersObj(savedState.filters);
+                visibleCount = Math.max(PAGE_SIZE, Number(savedState.visibleCount) || PAGE_SIZE);
+                loadCategory(currentSlug, { keepFilters: true, skipHistory: false });
+
+                if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+                const computeTargetY = () => {
+                    if (savedState.anchorId && typeof savedState.anchorTop === 'number') {
+                        const anchorEl = gridEl.querySelector('.cat-product-card[data-product-id="' + CSS.escape(savedState.anchorId) + '"]');
+                        if (anchorEl) {
+                            return Math.max(0, anchorEl.getBoundingClientRect().top + window.scrollY - savedState.anchorTop);
+                        }
+                    }
+                    return Number(savedState.scrollY) || 0;
+                };
+
+                let restoring = true;
+                const stopRestore = () => {
+                    restoring = false;
+                    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(ev => window.removeEventListener(ev, stopRestore));
+                };
+                ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(ev => window.addEventListener(ev, stopRestore, { passive: true }));
+
+                const startTs = performance.now();
+                const restoreLoop = () => {
+                    if (!restoring) return;
+                    const y = computeTargetY();
+                    if (Math.abs(window.scrollY - y) > 1) {
+                        window.scrollTo({ top: y, left: 0, behavior: 'instant' });
+                    }
+                    if (performance.now() - startTs > 2500) stopRestore();
+                    else requestAnimationFrame(restoreLoop);
+                };
+                restoreLoop();
+            } else {
+                loadCategory(currentSlug, { keepFilters: false, skipHistory: false });
+            }
+        });
+    </script>
+    <script src="/scroll-reveal.js"></script>
+</body>
+</html>

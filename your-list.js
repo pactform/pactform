@@ -16,14 +16,30 @@
         return Math.min(9999, n);
     }
 
+    function normalizeAssetPath(raw) {
+        const s = String(raw || '').trim();
+        if (!s) return '';
+        if (/^(?:https?:|data:|blob:|\/)/i.test(s)) return s;
+        return '/' + s.replace(/^\.\/+/, '');
+    }
+
+    function normalizeProductHref(raw, id) {
+        const s = String(raw || '').trim();
+        if (!s) return id ? '/product/?id=' + encodeURIComponent(id) : '';
+        if (/^product\.html(\?.*)?$/i.test(s)) {
+            return '/product/' + s.slice('product.html'.length);
+        }
+        return s;
+    }
+
     function normalizeItem(it) {
         if (!it || !it.name) return null;
         return {
             id: String(it.id || it.name),
             name: String(it.name),
             meta: String(it.meta || ''),
-            href: String(it.href || (it.id ? 'product.html?id=' + encodeURIComponent(it.id) : '')),
-            image: String(it.image || ''),
+            href: normalizeProductHref(it.href, it.id),
+            image: normalizeAssetPath(it.image || ''),
             code: String(it.code || ''),
             dims: String(it.dims || ''),
             qty: clampQty(it.qty || 1)
@@ -179,7 +195,7 @@
 
     function buildShareUrl() {
         try {
-            const url = new URL('collection.html', global.location.href);
+            const url = new URL('/collection/', global.location.origin);
             if (items.length) {
                 const encoded = items.map(it => encodeURIComponent(it.id) + ':' + clampQty(it.qty)).join(',');
                 url.searchParams.set('list', encoded);
@@ -211,7 +227,7 @@
                         id: prod.id,
                         name: prod.name,
                         meta: prod.materialsText || prod.goodFor || '',
-                        href: 'product.html?id=' + encodeURIComponent(prod.id),
+                        href: '/product/?id=' + encodeURIComponent(prod.id),
                         image: (prod.images && prod.images[0]) || '',
                         code: prod.code || '',
                         dims: prod.dims || '',
@@ -231,7 +247,7 @@
 
     function buildPrintablePdfHtml() {
         const enriched = items.map(enrichItem);
-        const logoUrl = resolveAbsUrl('Logo Pactform.png');
+        const logoUrl = resolveAbsUrl('/Logo Pactform.png');
         const dateStr = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
         const totalModels = enriched.length;
         const totalPcs = getTotalUnits();
@@ -377,7 +393,7 @@
             listItemsEl.innerHTML =
                 '<div class="list-empty-wrap">' +
                     '<p class="list-empty">Your list is empty.</p>' +
-                    '<a href="collection.html" class="list-empty-link">Browse Collections &rarr;</a>' +
+                    '<a href="/collection/" class="list-empty-link">Browse Collections &rarr;</a>' +
                 '</div>';
         } else {
             const enriched = items.map(enrichItem);

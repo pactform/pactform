@@ -248,7 +248,7 @@
 
                 const link = document.createElement('a');
                 link.className = 'fc-item';
-                link.href = 'category.html?type=' + encodeURIComponent(item.category);
+                link.href = '/category/?type=' + encodeURIComponent(item.category);
                 link.dataset.depth = item.depth;
                 link.setAttribute('draggable', 'false');
 
@@ -257,7 +257,7 @@
 
                 if (item.src) {
                     const img = document.createElement('img');
-                    img.src = item.src;
+                    img.src = /^(?:https?:|data:|blob:|\/)/i.test(item.src) ? item.src : '/' + item.src.replace(/^\.\/+/, '');
                     img.alt = item.title;
                     img.decoding = 'async';
                     img.loading = 'eager';

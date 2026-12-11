@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://pactform.store/shipping/">
+    <title>Pactform - Shipping</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/global.css">
+    <link rel="stylesheet" href="/shipping.css">
+    <link rel="stylesheet" href="/preloader.css?v=3.0">
+    <link rel="stylesheet" href="/scroll-reveal.css">
+</head>
+<body>
+
+    <!-- Site Preloader: icon appears first, then the wordmark letters reveal -->
+    <div class="site-preloader" id="site-preloader">
+        <div class="preloader-logo-wrap">
+            <img class="preloader-logo-full" src="/Logo Pactform.png" alt="Pactform">
+        </div>
+    </div>
+    <script src="/preloader.js"></script>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><a href="/"><img src="/Logo Pactform.png" alt="Pactform" class="logo-img"></a></div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="/about/">about</a></li>
+                    <li><a href="/collection/">collections</a></li>
+                    <li><a href="/custom/">custom</a></li>
+                    <li><a href="/shipping/" class="active-link">shipping</a></li>
+                    <li><a href="/projects/">projects</a></li>
+                                    <li class="nav-list-item"><button class="btn btn-primary" id="toggle-list-btn-mobile">Your list</button></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary" id="toggle-list-btn">Your list</button>
+            </div>
+        </div>
+    </header>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="nav-overlay hidden" id="nav-overlay"></div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navToggle = document.getElementById('nav-toggle');
+            const mainNav = document.getElementById('main-nav');
+            const navOverlay = document.getElementById('nav-overlay');
+            if (!navToggle || !mainNav || !navOverlay) return;
+            function openNav() {
+                mainNav.classList.add('open');
+                navToggle.classList.add('open');
+                navToggle.setAttribute('aria-expanded', 'true');
+                navOverlay.classList.remove('hidden');
+                requestAnimationFrame(() => navOverlay.classList.add('visible'));
+            }
+            window.__pactformCloseNav = null;
+            function closeNav() {
+                mainNav.classList.remove('open');
+                navToggle.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+                navOverlay.classList.remove('visible');
+                setTimeout(() => navOverlay.classList.add('hidden'), 300);
+            }
+            window.__pactformCloseNav = closeNav;
+            navToggle.addEventListener('click', () => mainNav.classList.contains('open') ? closeNav() : openNav());
+            navOverlay.addEventListener('click', closeNav);
+            mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+            window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeNav(); });
+        });
+    </script>
+
+
+<main class="shipping-main">
+        <!-- 1. Editorial Hero + Interactive Vertical Delivery Scope Rail Card -->
+        <section class="shipping-hero-section container">
+            <div class="shipping-hero-grid">
+                <div class="shipping-hero-copy">
+                    <p class="subtext">INTERNATIONAL FURNITURE DELIVERY</p>
+                    <h1>
+                        <span class="hero-kicker">CONTRACT FURNITURES :</span>
+                        <span class="hero-display">FROM APPROVAL<br>TO <span class="hero-accent">ARRIVAL</span></span>
+                    </h1>
+                    <p class="hero-desc">We coordinate packing, documentation and international freight for Pactform furniture around your destination, project schedule and agreed delivery scope.</p>
+                </div>
+
+                <!-- Warm-Alabaster Vertical Rail Scope Card (Interactive jump to stages 01-04) -->
+                <div class="scope-rail-card" id="scope-rail-card" aria-hidden="true">
+                    <div class="scope-rail-list">
+                        <div class="scope-rail-track" aria-hidden="true">
+                            <span class="scope-rail-progress" id="scope-rail-progress"></span>
+                        </div>
+
+                        <button type="button" class="scope-rail-item is-active" data-stage="0">
+                            <span class="scope-node"></span>
+                            <span class="scope-label">Export-Grade Packing</span>
+                            <svg class="scope-arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="9 7 17 7 17 15"></polyline>
+                            </svg>
+                        </button>
+
+                        <button type="button" class="scope-rail-item" data-stage="1">
+                            <span class="scope-node"></span>
+                            <span class="scope-label">Full Documentation</span>
+                            <svg class="scope-arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="9 7 17 7 17 15"></polyline>
+                            </svg>
+                        </button>
+
+                        <button type="button" class="scope-rail-item" data-stage="2">
+                            <span class="scope-node"></span>
+                            <span class="scope-label">Flexible Freight Modes</span>
+                            <svg class="scope-arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="9 7 17 7 17 15"></polyline>
+                            </svg>
+                        </button>
+
+                        <button type="button" class="scope-rail-item" data-stage="3">
+                            <span class="scope-node"></span>
+                            <span class="scope-label">Site-Direct Delivery</span>
+                            <svg class="scope-arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="9 7 17 7 17 15"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. What We Coordinate: Interactive 2x2 Architectural Stage Explorer + Stepper -->
+        <section class="shipping-section shipping-coordinate-section container" id="delivery-scope">
+            <div class="coordinate-header">
+                <div class="coordinate-title-col">
+                    <span class="eyebrow">DELIVERY SCOPE</span>
+                    <h2>WHAT WE COORDINATE</h2>
+                </div>
+                <p class="heading-desc">Pactform coordinates export packing, shipping documentation, international freight and destination delivery according to your project requirements and agreed scope.</p>
+            </div>
+
+            <div class="coordinate-explorer" id="coordinate-explorer">
+                <div class="manifest-grid">
+                    <div class="manifest-card is-active" data-stage="0" tabindex="0">
+                        <div class="manifest-card-top">
+                            <span class="logistics-num">01</span>
+                        </div>
+                        <div class="logistics-content">
+                            <h4>PACKING : PROTECTED FOR TRANSIT</h4>
+                            <p>Pactform furniture is packed according to its materials, construction, shipping route and freight requirements.</p>
+                        </div>
+                    </div>
+
+                    <div class="manifest-card" data-stage="1" tabindex="0">
+                        <div class="manifest-card-top">
+                            <span class="logistics-num">02</span>
+                        </div>
+                        <div class="logistics-content">
+                            <h4>DOCUMENTATION : PREPARED FOR SHIPMENT</h4>
+                            <p>We prepare commercial invoices, packing lists and applicable export documents for each agreed shipment.</p>
+                        </div>
+                    </div>
+
+                    <div class="manifest-card" data-stage="2" tabindex="0">
+                        <div class="manifest-card-top">
+                            <span class="logistics-num">03</span>
+                        </div>
+                        <div class="logistics-content">
+                            <h4>FREIGHT : MATCHED TO THE ORDER</h4>
+                            <p>Sea freight typically serves commercial furniture orders, while air freight may be used for samples, replacements and urgent smaller shipments.</p>
+                        </div>
+                    </div>
+
+                    <div class="manifest-card" data-stage="3" tabindex="0">
+                        <div class="manifest-card-top">
+                            <span class="logistics-num">04</span>
+                        </div>
+                        <div class="logistics-content">
+                            <h4>DESTINATION : COORDINATED TO THE AGREED POINT</h4>
+                            <p>Customs support and final-mile delivery can be coordinated where available and included in the project quotation.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reference-Style Bottom Progress Track & Prev/Next Stepper -->
+                <div class="coordinate-footer-bar">
+                    <div class="coordinate-progress-track" aria-hidden="true">
+                        <span class="coordinate-progress-fill" id="coordinate-progress-fill"></span>
+                    </div>
+                    <div class="coordinate-stepper">
+                        <button type="button" class="stepper-btn" id="stage-prev-btn" aria-label="Previous delivery stage">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true">
+                                <line x1="19" y1="12" x2="5" y2="12"></line>
+                                <polyline points="11 6 5 12 11 18"></polyline>
+                            </svg>
+                        </button>
+                        <button type="button" class="stepper-btn" id="stage-next-btn" aria-label="Next delivery stage">
+                            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="13 6 19 12 13 18"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Production Lead Times: Full-Bleed Warm-Alabaster Sheet with Proportional Range Bars -->
+        <section class="shipping-section shipping-leadtimes-band" id="production-lead-times">
+            <div class="container">
+                <div class="leadtimes-layout">
+                    <div class="leadtimes-intro">
+                        <span class="eyebrow">ESTIMATED TIMELINES</span>
+                        <h2>PRODUCTION LEAD TIMES</h2>
+                        <p class="leadtimes-primary">Timelines vary by design, quantity, materials and customisation. Your project quotation will confirm the estimated production period and indicate international transit separately.</p>
+                        <div class="leadtimes-divider" aria-hidden="true"></div>
+                        <p class="leadtimes-disclaimer">Production periods are estimates and exclude international transit, customs clearance and final-mile delivery unless stated otherwise in the project quotation.</p>
+                    </div>
+
+                    <div class="leadtimes-list">
+                        <div class="leadtime-row is-active" tabindex="0">
+                            <div class="time-label">IN-COLLECTION PIECES</div>
+                            <div class="time-value"><span class="time-figure">6 &ndash; 10</span> <span class="time-unit">Weeks</span></div>
+                            <div class="range-track" aria-hidden="true">
+                                <span class="range-tick tick-start"></span>
+                                <span class="range-tick tick-mid"></span>
+                                <span class="range-tick tick-end"></span>
+                                <span class="range-segment range-collection"></span>
+                            </div>
+                            <div class="time-note">Estimated from deposit and final specification approval</div>
+                        </div>
+
+                        <div class="leadtime-row" tabindex="0">
+                            <div class="time-label">CUSTOM FURNITURE</div>
+                            <div class="time-value"><span class="time-figure">8 &ndash; 14</span> <span class="time-unit">Weeks</span></div>
+                            <div class="range-track" aria-hidden="true">
+                                <span class="range-tick tick-start"></span>
+                                <span class="range-tick tick-mid"></span>
+                                <span class="range-tick tick-end"></span>
+                                <span class="range-segment range-custom"></span>
+                            </div>
+                            <div class="time-note">Estimated from deposit, drawing approval and sample approval, where required</div>
+                        </div>
+
+                        <div class="leadtime-row" tabindex="0">
+                            <div class="time-label">LARGE OR MULTI-PRODUCT PROJECTS</div>
+                            <div class="time-value time-value-text">Scoped Individually</div>
+                            <div class="time-note">Planned around quantities, approvals and the project schedule</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Logistics Support CTA: Clean Architectural Split with Directional Action Bars -->
+        <section class="shipping-cta container">
+            <div class="cta-editorial-split">
+                <div class="cta-copy-col">
+                    <span class="eyebrow">Logistics Support</span>
+                    <h2>QUESTIONS ABOUT A SPECIFIC ORDER?</h2>
+                    <p>Send us your site location and target handover date on WhatsApp, and we'll provide a dedicated shipping estimate alongside your quote.</p>
+                </div>
+
+                <div class="cta-action-stack">
+                    <a href="#" class="cta-action-bar cta-action-primary">
+                        <span>Message us on WhatsApp</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="9 7 17 7 17 15"></polyline>
+                        </svg>
+                    </a>
+                    <a href="/projects/" class="cta-action-bar cta-action-secondary">
+                        <span>Start a project</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="9 7 17 7 17 15"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                /* Synchronize Hero Vertical Scope Rail + Section 2 Delivery Stage Explorer */
+                const scopeItems = Array.from(document.querySelectorAll('.scope-rail-item'));
+                const scopeProgress = document.getElementById('scope-rail-progress');
+                const stageCards = Array.from(document.querySelectorAll('.manifest-card'));
+                const stageProgressFill = document.getElementById('coordinate-progress-fill');
+                const prevBtn = document.getElementById('stage-prev-btn');
+                const nextBtn = document.getElementById('stage-next-btn');
+                const deliverySection = document.getElementById('delivery-scope');
+
+                let activeStage = 0;
+
+                function setStage(idx) {
+                    activeStage = (idx + 4) % 4;
+                    scopeItems.forEach((item, i) => {
+                        item.classList.toggle('is-active', i === activeStage);
+                        item.classList.toggle('is-passed', i < activeStage);
+                    });
+                    stageCards.forEach((card, i) => {
+                        card.classList.toggle('is-active', i === activeStage);
+                    });
+                    if (scopeProgress) {
+                        scopeProgress.style.height = ((activeStage / 3) * 100) + '%';
+                    }
+                    if (stageProgressFill) {
+                        stageProgressFill.style.width = (((activeStage + 1) / 4) * 100) + '%';
+                    }
+                }
+
+                scopeItems.forEach((item, idx) => {
+                    item.addEventListener('mouseenter', () => setStage(idx));
+                    item.addEventListener('click', () => {
+                        setStage(idx);
+                        if (deliverySection) {
+                            deliverySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }
+                    });
+                });
+
+                stageCards.forEach((card, idx) => {
+                    card.addEventListener('click', () => setStage(idx));
+                    card.addEventListener('mouseenter', () => setStage(idx));
+                    card.addEventListener('focus', () => setStage(idx));
+                    card.addEventListener('keydown', (e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            setStage(idx);
+                        }
+                    });
+                });
+
+                if (prevBtn) prevBtn.addEventListener('click', () => setStage(activeStage - 1));
+                if (nextBtn) nextBtn.addEventListener('click', () => setStage(activeStage + 1));
+
+                setStage(0);
+
+                /* Interactive focus highlight on Production Lead Times rows */
+                const leadRows = Array.from(document.querySelectorAll('.leadtime-row'));
+                leadRows.forEach((row, idx) => {
+                    const activate = () => leadRows.forEach((el, j) => el.classList.toggle('is-active', j === idx));
+                    row.addEventListener('mouseenter', activate);
+                    row.addEventListener('click', activate);
+                    row.addEventListener('focus', activate);
+                });
+            });
+        </script>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <img loading="lazy" decoding="async" src="/Logo Pactform.png" alt="Pactform" class="logo-img footer-logo-img">
+                <p>International contract furniture for restaurants, hotels, workplaces and commercial interiors.</p>
+                <p class="footer-sub">Produced through selected international manufacturing partners under our specifications and quality controls.</p>
+            </div>
+
+            <div class="footer-col">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/collection/">Collections</a></li>
+                    <li><a href="/custom/">Custom</a></li>
+                    <li><a href="/shipping/" class="footer-active-link">Shipping</a></li>
+                    <li><a href="/projects/">Projects</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-col footer-contact">
+                <h5>Get in touch</h5>
+                <p class="footer-sub">Whether you're collecting ideas or ready to order, we'd like to hear about your project.</p>
+                <a href="#" class="btn btn-primary">Contact Sales</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Pactform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp: persistent on every page -->
+    <!-- Sticky Get Product Updates -->
+    <a href="#" class="updates-sticky" aria-label="Get Product Updates">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span>Get Product Updates</span>
+    </a>
+
+    <a href="https://wa.me/62xxxxxxxxxx" class="whatsapp-sticky" aria-label="Chat on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="34" height="34" fill="currentColor">
+            <!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+            <path d="M476.9 161.1C435 119.1 379.2 96 319.9 96C197.5 96 97.9 195.6 97.9 318C97.9 357.1 108.1 395.3 127.5 429L96 544L213.7 513.1C246.1 530.8 282.6 540.1 319.8 540.1L319.9 540.1C442.2 540.1 544 440.5 544 318.1C544 258.8 518.8 203.1 476.9 161.1zM319.9 502.7C286.7 502.7 254.2 493.8 225.9 477L219.2 473L149.4 491.3L168 423.2L163.6 416.2C145.1 386.8 135.4 352.9 135.4 318C135.4 216.3 218.2 133.5 320 133.5C369.3 133.5 415.6 152.7 450.4 187.6C485.2 222.5 506.6 268.8 506.5 318.1C506.5 419.9 421.6 502.7 319.9 502.7zM421.1 364.5C415.6 361.7 388.3 348.3 383.2 346.5C378.1 344.6 374.4 343.7 370.7 349.3C367 354.9 356.4 367.3 353.1 371.1C349.9 374.8 346.6 375.3 341.1 372.5C308.5 356.2 287.1 343.4 265.6 306.5C259.9 296.7 271.3 297.4 281.9 276.2C283.7 272.5 282.8 269.3 281.4 266.5C280 263.7 268.9 236.4 264.3 225.3C259.8 214.5 255.2 216 251.8 215.8C248.6 215.6 244.9 215.6 241.2 215.6C237.5 215.6 231.5 217 226.4 222.5C221.3 228.1 207 241.5 207 268.8C207 296.1 226.9 322.5 229.6 326.2C232.4 329.9 268.7 385.9 324.4 410C359.6 425.2 373.4 426.5 391 423.9C401.7 422.3 423.8 410.5 428.4 397.5C433 384.5 433 373.4 431.6 371.1C430.3 368.6 426.6 367.2 421.1 364.5z"/>
+        </svg>
+    </a>
+
+    <!-- Your list drawer -->
+    <div class="drawer-overlay hidden" id="drawer-overlay"></div>
+    <div class="your-list-modal hidden" id="list-modal">
+        <div class="modal-header">
+            <h3>Your list</h3>
+            <button class="close-btn" id="close-modal-btn" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="list-items" id="list-items"></div>
+        </div>
+        <div class="modal-actions">
+            <a href="#" class="btn btn-primary">Send to WhatsApp</a>
+            <button class="btn btn-secondary">Download PDF</button>
+            <button class="btn btn-secondary" id="copy-link-btn">Copy share link</button>
+        </div>
+    </div>
+
+    <script src="/catalog-content.js"></script>
+    <script src="/catalog-data.js"></script>
+    <script src="/your-list.js"></script>
+    <script src="/scroll-reveal.js"></script>
+
+    <!-- Shipping page motion: reveals + scroll-linked transit progress rail -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            // Fade/rise in headings, manifest rows, and the CTA ticket as they enter view
+            const revealEls = document.querySelectorAll('.reveal, .reveal-scale');
+            if ('IntersectionObserver' in window && !prefersReducedMotion) {
+                const revealObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            revealObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+                revealEls.forEach(el => revealObserver.observe(el));
+            } else {
+                revealEls.forEach(el => el.classList.add('is-visible'));
+            }
+
+            // Highlight the active lead-time row as it crosses the middle of the viewport
+            const timeRows = document.querySelectorAll('.time-row');
+            if ('IntersectionObserver' in window) {
+                const rowObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        entry.target.classList.toggle('is-active', entry.isIntersecting);
+                    });
+                }, { threshold: 0.6 });
+                timeRows.forEach(row => rowObserver.observe(row));
+            }
+
+            // Scroll-linked transit rail: fill + travelling dot track progress through the block
+            const transitTrack = document.querySelector('.transit-track');
+            const trackFill = document.getElementById('trackFill');
+            const trackDot = document.getElementById('trackDot');
+            if (transitTrack && trackFill && trackDot && !prefersReducedMotion) {
+                let ticking = false;
+                function updateRail() {
+                    const rect = transitTrack.getBoundingClientRect();
+                    const viewportH = window.innerHeight;
+                    const total = rect.height - viewportH * 0.5;
+                    const traveled = (viewportH * 0.65) - rect.top;
+                    let progress = total > 0 ? traveled / total : 0;
+                    progress = Math.max(0, Math.min(1, progress));
+                    trackFill.style.height = (progress * 100) + '%';
+                    trackDot.style.top = (progress * 100) + '%';
+                    ticking = false;
+                }
+                window.addEventListener('scroll', () => {
+                    if (!ticking) {
+                        window.requestAnimationFrame(updateRail);
+                        ticking = true;
+                    }
+                }, { passive: true });
+                window.addEventListener('resize', updateRail);
+                updateRail();
+            } else if (trackFill && trackDot) {
+                trackFill.style.height = '100%';
+                trackDot.style.top = '100%';
+            }
+        });
+    </script>
+</body>
+</html>

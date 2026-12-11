@@ -21,9 +21,9 @@
             image: 'Slide 1.png',
             mobilePos: '62% 55%',
             btn1Text: 'Explore collections',
-            btn1Link: 'collection.html',
+            btn1Link: '/collection/',
             btn2Text: 'Start a project',
-            btn2Link: 'projects.html'
+            btn2Link: '/projects/'
         },
         {
             title: 'Short-Lead-Time Furniture for Restaurants',
@@ -33,9 +33,9 @@
             image: 'Slide 2.png',
             mobilePos: 'center center',
             btn1Text: 'Explore restaurant furniture',
-            btn1Link: 'collection.html',
+            btn1Link: '/collection/',
             btn2Text: 'Start a project',
-            btn2Link: 'projects.html'
+            btn2Link: '/projects/'
         },
         {
             title: 'Indonesian Rattan, Shaped by Skilled Hands',
@@ -45,9 +45,9 @@
             image: 'Slide 3.png',
             mobilePos: 'center center',
             btn1Text: 'Discover rattan',
-            btn1Link: 'collection.html',
+            btn1Link: '/collection/',
             btn2Text: 'Start a project',
-            btn2Link: 'projects.html'
+            btn2Link: '/projects/'
         },
         {
             title: "When the Right Piece Doesn't Exist Yet",
@@ -57,9 +57,9 @@
             image: 'Slide 4.png',
             mobilePos: 'center center',
             btn1Text: 'Start a custom piece',
-            btn1Link: 'custom.html',
+            btn1Link: '/custom/',
             btn2Text: 'Start a project',
-            btn2Link: 'projects.html'
+            btn2Link: '/projects/'
         },
         {
             title: 'Distinctive Contract Furniture Beyond Standard Catalogues',
@@ -69,9 +69,9 @@
             image: 'Slide 5.png',
             mobilePos: 'center center',
             btn1Text: 'See what sets us apart',
-            btn1Link: 'collection.html',
+            btn1Link: '/collection/',
             btn2Text: 'Start a project',
-            btn2Link: 'projects.html'
+            btn2Link: '/projects/'
         }
     ];
 
@@ -1758,7 +1758,7 @@
         function openSitePreview() {
             saveDraft(true);
             try { localStorage.setItem(PREVIEW_KEY, '1'); } catch (e) {}
-            window.open('index.html', '_blank', 'noopener');
+            window.open('/', '_blank', 'noopener');
             toast('Draft preview enabled — opened Homepage in new tab');
         }
         document.getElementById('btn-preview-site').addEventListener('click', openSitePreview);
@@ -1935,9 +1935,9 @@
                 image: 'Slide 1.png',
                 mobilePos: 'center center',
                 btn1Text: 'Explore collections',
-                btn1Link: 'collection.html',
+                btn1Link: '/collection/',
                 btn2Text: 'Start a project',
-                btn2Link: 'projects.html'
+                btn2Link: '/projects/'
             });
             saveDraft();
             renderSlidesView();

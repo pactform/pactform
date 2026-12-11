@@ -16,7 +16,7 @@
     const PAGE_SCHEMA = {
         index: {
             label: 'Homepage',
-            file: 'index.html',
+            file: '/',
             fields: [
                 { key: 'banner_h1', label: 'Orange Banner — Headline', selector: '.contract-hero-text h1', type: 'textarea', htmlBreaks: true },
                 { key: 'banner_sub', label: 'Orange Banner — Subtitle', selector: '.contract-hero-text .hero-subtitle', type: 'textarea' },
@@ -47,7 +47,7 @@
         },
         about: {
             label: 'About Page',
-            file: 'about.html',
+            file: '/about/',
             fields: [
                 { key: 'hero_sub', label: 'Hero — Eyebrow', selector: '.about-hero-text .subtext', type: 'text' },
                 { key: 'hero_h1', label: 'Hero — Headline', selector: '.about-hero-text h1', type: 'text' },
@@ -66,7 +66,7 @@
         },
         collection: {
             label: 'Collections Directory',
-            file: 'collection.html',
+            file: '/collection/',
             fields: [
                 { key: 'intro_h1', label: 'Page Title', selector: '.col-intro-title', type: 'text' },
                 { key: 'space_eyebrow', label: 'Section 01 — Eyebrow', selector: '#browse-by-space .col-section-eyebrow', type: 'text' },
@@ -83,7 +83,7 @@
         },
         custom: {
             label: 'Custom Page',
-            file: 'custom.html',
+            file: '/custom/',
             fields: [
                 { key: 'hero_sub', label: 'Hero — Eyebrow', selector: '.custom-hero-copy .subtext', type: 'text' },
                 { key: 'hero_h1', label: 'Hero — Headline', selector: '.custom-hero-copy h1', type: 'text' },
@@ -95,7 +95,7 @@
         },
         shipping: {
             label: 'Shipping Page',
-            file: 'shipping.html',
+            file: '/shipping/',
             fields: [
                 { key: 'hero_sub', label: 'Hero — Eyebrow', selector: '.shipping-hero-copy .subtext', type: 'text' },
                 { key: 'hero_kicker', label: 'Hero — Kicker', selector: '.shipping-hero-copy .hero-kicker', type: 'text' },
@@ -105,7 +105,7 @@
         },
         projects: {
             label: 'Projects Page',
-            file: 'projects.html',
+            file: '/projects/',
             fields: [
                 { key: 'hero_sub', label: 'Hero — Eyebrow', selector: '.projects-hero-title-col .subtext', type: 'text' },
                 { key: 'hero_desc', label: 'Hero — Description', selector: '.projects-hero-desc-col .hero-desc', type: 'textarea' },
@@ -138,14 +138,21 @@
         return { content, previewing };
     }
 
+    function resolveAssetPath(raw) {
+        const s = String(raw || '').trim();
+        if (!s) return '';
+        if (/^(?:https?:|data:|blob:|\/)/i.test(s)) return s;
+        return '/' + s.replace(/^\.\/+/, '');
+    }
+
     function detectPageKey() {
-        const path = (global.location.pathname || '').toLowerCase();
+        const path = (global.location.pathname || '').toLowerCase().replace(/\/+$/, '');
         if (path.endsWith('/about.html') || path.endsWith('/about')) return 'about';
         if (path.endsWith('/collection.html') || path.endsWith('/collection')) return 'collection';
         if (path.endsWith('/custom.html') || path.endsWith('/custom')) return 'custom';
         if (path.endsWith('/shipping.html') || path.endsWith('/shipping')) return 'shipping';
         if (path.endsWith('/projects.html') || path.endsWith('/projects')) return 'projects';
-        if (path.endsWith('/index.html') || path.endsWith('/') || path === '') return 'index';
+        if (path.endsWith('/index.html') || path === '') return 'index';
         if (document.getElementById('hero-carousel')) return 'index';
         return null;
     }
@@ -213,9 +220,11 @@
             if (!stagedMap.size) return;
             const applyImg = (img) => {
                 const rawSrc = img.getAttribute('src');
-                if (rawSrc && stagedMap.has(rawSrc)) {
+                const normalizedKey = rawSrc ? rawSrc.replace(/^\/+/, '') : '';
+                const matched = rawSrc && (stagedMap.has(rawSrc) ? stagedMap.get(rawSrc) : (stagedMap.has(normalizedKey) ? stagedMap.get(normalizedKey) : null));
+                if (matched) {
                     img.dataset.pfOrigSrc = rawSrc;
-                    img.src = stagedMap.get(rawSrc);
+                    img.src = matched;
                 }
             };
             const scan = (root) => {
@@ -297,7 +306,7 @@
                 const el = document.querySelector(f.selector);
                 if (!el) return;
                 if (f.type === 'image') {
-                    el.src = val.trim();
+                    el.src = resolveAssetPath(val);
                 } else if (f.htmlBreaks) {
                     el.innerHTML = val
                         .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -347,7 +356,7 @@
 
     // Background freshness check for site-content.js (bypasses 10-min GitHub Pages JS cache)
     if (!isAdminStudio && !previewing && typeof fetch === 'function' && global.location && /^https?:$/i.test(global.location.protocol || '')) {
-        fetch('site-content.js?_=' + Date.now(), { cache: 'no-store' })
+        fetch('/site-content.js?_=' + Date.now(), { cache: 'no-store' })
             .then(res => (res.ok ? res.text() : ''))
             .then(text => {
                 const m = text && text.match(/\/\*\s*PACTFORM_SITE:BEGIN\s*\*\/([\s\S]*?)\/\*\s*PACTFORM_SITE:END\s*\*\//);

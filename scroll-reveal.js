@@ -122,7 +122,7 @@
         if (!document.querySelector('.updates-sticky')) return;
         if (document.querySelector('script[src*="product-updates.js"]')) return;
         var s = document.createElement('script');
-        s.src = 'product-updates.js';
+        s.src = '/product-updates.js';
         s.defer = true;
         document.body.appendChild(s);
     }
@@ -132,14 +132,14 @@
         function appendLoader() {
             if (document.querySelector('script[src*="site-content-loader.js"]')) return;
             var l = document.createElement('script');
-            l.src = 'site-content-loader.js';
+            l.src = '/site-content-loader.js';
             document.body.appendChild(l);
         }
         if (window.PACTFORM_SITE_CONTENT || document.querySelector('script[src*="site-content.js"]')) {
             appendLoader();
         } else {
             var sc = document.createElement('script');
-            sc.src = 'site-content.js';
+            sc.src = '/site-content.js';
             sc.onload = appendLoader;
             sc.onerror = appendLoader;
             document.body.appendChild(sc);
@@ -150,7 +150,7 @@
         if (window.__pactformEnquiryLoaded) return;
         if (document.querySelector('script[src*="project-enquiry.js"]')) return;
         var s = document.createElement('script');
-        s.src = 'project-enquiry.js';
+        s.src = '/project-enquiry.js';
         s.defer = true;
         document.body.appendChild(s);
     }
