@@ -64,11 +64,11 @@ body {
    ========================================================================== */
 .about-hero-bleed {
     position: relative;
-    width: 100vw;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
+    width: 100%;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
     margin-top: -60px;
     min-height: clamp(480px, 76vh, 690px);
     display: flex;
@@ -249,12 +249,12 @@ body {
    4. FULL-WIDTH NUMBERED EDITORIAL HIGHLIGHT ROWS (01 - 04)
    ========================================================================== */
 .editorial-rows-wrap {
-    width: 100vw;
+    width: 100%;
     position: relative;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
     border-top: 1px solid var(--grey-mid);
 }
 
@@ -425,7 +425,7 @@ body {
     scrollbar-width: none;
     -ms-overflow-style: none;
     cursor: grab;
-    padding-left: max(20px, calc((100vw - 1200px) / 2 + 40px));
+    padding-left: max(20px, calc((100% - 1200px) / 2 + 40px));
     padding-right: 40px;
 }
 

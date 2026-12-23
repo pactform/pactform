@@ -30,11 +30,11 @@
    ========================================================================== */
 .projects-hero {
     position: relative;
-    width: 100vw;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
+    width: 100%;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
     margin-top: -60px; /* Flush right beneath sticky navbar, matching index.css */
     height: 90vh;
     min-height: 560px;
@@ -239,11 +239,11 @@
    ========================================================================== */
 .upload-project-band {
     position: relative;
-    width: 100vw;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
+    width: 100%;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
     padding: 96px 0;
     margin-bottom: 112px;
     background-color: var(--proj-paper);

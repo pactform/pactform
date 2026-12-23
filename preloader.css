@@ -8,14 +8,14 @@ html.preloader-active body {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100vw;
+    width: 100%;
     height: 100vh;
     background-color: #ffffff;
     z-index: 99999;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: opacity 0.4s ease, visibility 0.4s ease;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
 .site-preloader.is-hiding,
@@ -55,7 +55,7 @@ html.preloader-active body {
     height: auto;
     opacity: 0;
     clip-path: inset(0 100% 0 0);
-    animation: preloader-text-reveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
+    animation: preloader-text-reveal 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
 }
 
 @keyframes preloader-icon-in {

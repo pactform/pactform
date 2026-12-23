@@ -18,6 +18,11 @@
     padding: 0;
 }
 
+html,
+body {
+    overflow-x: clip;
+}
+
 body {
     font-family: var(--font-family);
     color: var(--black);
@@ -238,6 +243,14 @@ footer { border-top: 1px solid var(--border-color); padding-top: 60px; margin-to
 .list-empty { text-align: center; font-size: 0.9rem; color: var(--grey-dark); padding: 24px 0; }
 .modal-actions { display: flex; flex-direction: column; gap: 8px; padding: 20px 24px; border-top: 1px solid var(--border-color); flex: 0 0 auto; }
 .modal-actions .btn { width: 100%; }
+.modal-actions .btn:disabled,
+.modal-actions .btn.is-disabled {
+    opacity: 0.42;
+    cursor: not-allowed;
+    pointer-events: none;
+    transform: none;
+    box-shadow: none;
+}
 
 /* Floating Utility Stack — Compact Right-Edge Placement so Left CTAs & Text Are Never Blocked */
 .whatsapp-sticky {
@@ -817,11 +830,13 @@ body.updates-modal-open .updates-sticky {
 }
 
 .enquiry-dropzone strong {
+    display: block;
     font-size: 0.84rem;
     color: var(--black);
 }
 
 .enquiry-dropzone span {
+    display: block;
     font-size: 0.75rem;
     color: #6b655e;
 }

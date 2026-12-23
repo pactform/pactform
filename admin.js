@@ -18,7 +18,7 @@
             mobileTitle: 'Furniture for hospitality & commercial spaces.',
             text: 'Pactform provides curated furniture collections and project furnishing solutions for restaurants, hotels and commercial interiors worldwide.',
             mobileText: 'Curated collections and project furnishing for hotels, restaurants, and commercial interiors worldwide.',
-            image: 'Slide 1.png',
+            image: 'Slide 1.webp',
             mobilePos: '62% 55%',
             btn1Text: 'Explore collections',
             btn1Link: '/collection/',
@@ -30,7 +30,7 @@
             mobileTitle: 'Short-lead-time furniture for restaurants.',
             text: 'Dining chairs, tables, bar stools and custom restaurant furniture coordinated around clear production and delivery schedules for openings, renovations and rollouts.',
             mobileText: '',
-            image: 'Slide 2.png',
+            image: 'Slide 2.webp',
             mobilePos: 'center center',
             btn1Text: 'Explore restaurant furniture',
             btn1Link: '/collection/',
@@ -42,7 +42,7 @@
             mobileTitle: 'Indonesian rattan, shaped by skilled hands.',
             text: 'We work with selected artisans to create distinctive rattan furniture under our specifications and quality controls.',
             mobileText: '',
-            image: 'Slide 3.png',
+            image: 'Slide 3.webp',
             mobilePos: 'center center',
             btn1Text: 'Discover rattan',
             btn1Link: '/collection/',
@@ -54,7 +54,7 @@
             mobileTitle: "When the right piece doesn't exist yet.",
             text: 'Bring us a drawing, reference or idea. We can adapt the dimensions, materials and finishes, or develop a piece around your brief.',
             mobileText: '',
-            image: 'Slide 4.png',
+            image: 'Slide 4.webp',
             mobilePos: 'center center',
             btn1Text: 'Start a custom piece',
             btn1Link: '/custom/',
@@ -66,7 +66,7 @@
             mobileTitle: 'Distinctive contract furniture beyond catalogues.',
             text: 'Furniture should do more than survive the room. It should help define it, through an unexpected line, a tactile material or a detail people remember. We uphold consistency in production quality across every project to ensure this impression is always conveyed to our customers and end-users.',
             mobileText: 'Furniture should do more than survive the room. It should help define it, through an unexpected line, a tactile material or a detail people remember.',
-            image: 'Slide 5.png',
+            image: 'Slide 5.webp',
             mobilePos: 'center center',
             btn1Text: 'See what sets us apart',
             btn1Link: '/collection/',
@@ -1249,7 +1249,7 @@
                 '<div class="adm-slide-body">' +
                     '<div>' +
                         '<img class="adm-slide-preview" src="' + esc(resolvePreviewImg(s.image)) + '" alt="">' +
-                        '<input type="text" class="adm-input" data-sfield="image" value="' + esc(s.image) + '" placeholder="Slide 1.png" style="width:100%;margin-bottom:8px;">' +
+                        '<input type="text" class="adm-input" data-sfield="image" value="' + esc(s.image) + '" placeholder="Slide 1.webp" style="width:100%;margin-bottom:8px;">' +
                         '<label class="adm-btn adm-btn-dark adm-btn-sm" style="width:100%;cursor:pointer;">Upload Slide Photo<input type="file" data-supload="' + i + '" accept="image/*" style="display:none;"></label>' +
                     '</div>' +
                     '<div class="adm-form-grid">' +
@@ -1932,7 +1932,7 @@
                 mobileTitle: '',
                 text: 'Describe your new highlight here.',
                 mobileText: '',
-                image: 'Slide 1.png',
+                image: 'Slide 1.webp',
                 mobilePos: 'center center',
                 btn1Text: 'Explore collections',
                 btn1Link: '/collection/',

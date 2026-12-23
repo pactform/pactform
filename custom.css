@@ -69,11 +69,11 @@ html {
    ========================================================================== */
 .custom-hero-section {
     position: relative;
-    width: 100vw;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
+    width: 100%;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
     margin-top: -60px; /* Flush right beneath sticky navbar, matching index.css */
     height: 90vh;
     min-height: 560px;
@@ -300,11 +300,11 @@ html {
    ========================================================================== */
 .results-section {
     position: relative;
-    width: 100vw;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
+    width: 100%;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
     padding: 96px 0 100px;
     margin-bottom: 104px;
     background-color: #f6f5f3;
@@ -362,7 +362,7 @@ html {
     scrollbar-width: none;
     -ms-overflow-style: none;
     cursor: grab;
-    padding-left: max(20px, calc((100vw - 1200px) / 2 + 40px));
+    padding-left: max(20px, calc((100% - 1200px) / 2 + 40px));
     padding-right: 40px;
     padding-bottom: 4px;
 }
@@ -405,16 +405,16 @@ html {
     display: none !important;
 }
 
-.result-item:nth-child(1) .result-photo  { background-image: url('restaurant interior.jpg'); }
-.result-item:nth-child(2) .result-photo  { background-image: url('bar.jpg'); }
-.result-item:nth-child(3) .result-photo  { background-image: url('hotel interior.jpg'); }
-.result-item:nth-child(4) .result-photo  { background-image: url('outdoor.jpg'); }
-.result-item:nth-child(5) .result-photo  { background-image: url('dining-tables.jpg'); }
-.result-item:nth-child(6) .result-photo  { background-image: url('Slide 2.png'); background-position: left bottom; }
-.result-item:nth-child(7) .result-photo  { background-image: url('custom page.jpg'); background-position: left center; }
-.result-item:nth-child(8) .result-photo  { background-image: url('outdoor-tables.jpg'); }
-.result-item:nth-child(9) .result-photo  { background-image: url('meeting.jpg'); }
-.result-item:nth-child(10) .result-photo { background-image: url('Slide 1.png'); }
+.result-item:nth-child(1) .result-photo  { background-image: url('restaurant interior.webp'); }
+.result-item:nth-child(2) .result-photo  { background-image: url('bar.webp'); }
+.result-item:nth-child(3) .result-photo  { background-image: url('hotel interior.webp'); }
+.result-item:nth-child(4) .result-photo  { background-image: url('outdoor.webp'); }
+.result-item:nth-child(5) .result-photo  { background-image: url('dining-tables.webp'); }
+.result-item:nth-child(6) .result-photo  { background-image: url('Slide 2.webp'); background-position: left bottom; }
+.result-item:nth-child(7) .result-photo  { background-image: url('custom page.webp'); background-position: left center; }
+.result-item:nth-child(8) .result-photo  { background-image: url('outdoor-tables.webp'); }
+.result-item:nth-child(9) .result-photo  { background-image: url('meeting.webp'); }
+.result-item:nth-child(10) .result-photo { background-image: url('Slide 1.webp'); }
 
 .result-photo.placeholder .img-label {
     position: absolute;

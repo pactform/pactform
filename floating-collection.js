@@ -10,7 +10,7 @@
         {
             title: 'COMMERCIAL',
             category: 'commercial',
-            src: 'commercial interior.jpg',
+            src: 'commercial interior.webp',
             tone: 'photo',
             depth: 'near',
             ratio: 1.48
@@ -18,7 +18,7 @@
         {
             title: 'OFFICE',
             category: 'office',
-            src: 'office.jpg',
+            src: 'office.webp',
             tone: 'photo',
             depth: 'near',
             ratio: 1.45
@@ -26,7 +26,7 @@
         {
             title: 'OUTDOOR',
             category: 'outdoor',
-            src: 'outdoor.jpg',
+            src: 'outdoor.webp',
             tone: 'photo',
             depth: 'near',
             ratio: 1.72
@@ -34,7 +34,7 @@
         {
             title: 'DINING CHAIRS',
             category: 'dining-chairs',
-            src: 'dining.jpg',
+            src: 'dining.webp',
             tone: 'photo',
             depth: 'near',
             ratio: 1.56
@@ -42,7 +42,7 @@
         {
             title: 'BAR STOOLS',
             category: 'bar-stools',
-            src: 'bar.jpg',
+            src: 'bar.webp',
             tone: 'photo',
             depth: 'mid',
             ratio: 1.56
@@ -50,7 +50,7 @@
         {
             title: 'BOOTH SEATING',
             category: 'booth-seating',
-            src: 'booth.jpg',
+            src: 'booth.webp',
             tone: 'photo',
             depth: 'mid',
             ratio: 1.56
@@ -58,7 +58,7 @@
         {
             title: 'LOUNGE CHAIRS',
             category: 'lounge-chairs',
-            src: 'lounge.jpg',
+            src: 'lounge.webp',
             tone: 'photo',
             depth: 'mid',
             ratio: 1.56
@@ -66,7 +66,7 @@
         {
             title: 'MEETING CHAIRS',
             category: 'meeting-chairs',
-            src: 'meeting.jpg',
+            src: 'meeting.webp',
             tone: 'photo',
             depth: 'mid',
             ratio: 1.56
@@ -74,7 +74,7 @@
         {
             title: 'STORAGE',
             category: 'storage',
-            src: 'storage.jpg',
+            src: 'storage.webp',
             tone: 'photo',
             depth: 'far',
             ratio: 1.56
@@ -82,7 +82,7 @@
         {
             title: 'Dining Tables',
             category: 'dining-tables',
-            src: 'dining-tables.jpg',
+            src: 'dining-tables.webp',
             tone: 'photo',
             depth: 'mid',
             ratio: 1.56
@@ -90,7 +90,7 @@
         {
             title: 'Coffee Tables',
             category: 'coffee-tables',
-            src: 'coffee-tables.jpg',
+            src: 'coffee-tables.webp',
             tone: 'photo',
             depth: 'far',
             ratio: 1.56
@@ -98,7 +98,7 @@
         {
             title: 'Side Tables',
             category: 'side-tables',
-            src: 'side-tables.jpg',
+            src: 'side-tables.webp',
             tone: 'photo',
             depth: 'far',
             ratio: 1.56
@@ -106,23 +106,23 @@
         {
             title: 'Outdoor Tables',
             category: 'outdoor-tables',
-            src: 'outdoor-tables.jpg',
+            src: 'outdoor-tables.webp',
             tone: 'photo',
             depth: 'far',
             ratio: 1.56
         }
     ];
 
-    function getCollectionCategories() {
+        function getCollectionCategories() {
         if (window.PactformCatalog && typeof window.PactformCatalog.getCategories === 'function') {
-            const cats = window.PactformCatalog.getCategories().filter(c => c.showOnHome !== false);
+            const cats = window.PactformCatalog.getCategories().filter(c => c && c.slug && c.showOnHome !== false);
             if (cats.length) {
                 const depths = ['near', 'near', 'near', 'near', 'mid', 'mid', 'mid', 'mid', 'far', 'mid', 'far', 'far', 'far'];
                 return cats.map((c, idx) => ({
                     title: c.homeTitle || c.name.toUpperCase(),
                     category: c.slug,
                     src: c.image || null,
-                    tone: c.image ? 'photo' : 'dark',
+                    tone: c.image ? 'photo' : 'slate-dark',
                     depth: depths[idx % depths.length],
                     ratio: c.slug === 'outdoor' ? 1.72 : (c.group === 'space' ? 1.48 : 1.56)
                 }));
@@ -293,18 +293,20 @@
                 let x = -padX + (col + 0.5) * cellW + jitterX;
                 let y = -padY + (row + 0.5) * cellH + jitterY;
 
-                // Keep initial viewport center slightly clear so THE COLLECTION greets cleanly
+                // Keep initial viewport center, topbar & bottom hint clear so THE COLLECTION greets cleanly
                 const centerX = vw * 0.5;
                 const centerY = vh * 0.5;
                 const dxCenter = x - centerX;
                 const dyCenter = y - centerY;
                 const distCenter = Math.hypot(dxCenter, dyCenter);
-                const clearRadius = vw <= 768 ? 170 : 255;
+                const clearRadius = vw <= 768 ? 200 : 310;
                 if (distCenter < clearRadius) {
                     const anglePush = distCenter > 1 ? Math.atan2(dyCenter, dxCenter) : rand() * Math.PI * 2;
-                    x = centerX + Math.cos(anglePush) * (clearRadius + 30 + rand() * 45);
-                    y = centerY + Math.sin(anglePush) * (clearRadius + 25 + rand() * 40);
+                    x = centerX + Math.cos(anglePush) * (clearRadius + 40 + rand() * 55);
+                    y = centerY + Math.sin(anglePush) * (clearRadius + 30 + rand() * 45);
                 }
+                if (y > 0 && y < 140) y = 155 + rand() * 30;
+                if (y > vh - 120 && y < vh + 40) y = vh - 140 - rand() * 30;
 
                 // Organic multi-directional drift (independent angle & gentle wander per card)
                 const baseAngle = rand() * Math.PI * 2;
@@ -393,6 +395,21 @@
                 // Seamless infinite toroidal wrap around the expanded world
                 t.x = wrapCoord(t.x, minX, worldW);
                 t.y = wrapCoord(t.y, minY, worldH);
+
+                // Soft repulsion from center lockup so drifting cards never obscure THE COLLECTION / See More
+                const cx = vw * 0.5;
+                const cy = vh * 0.5;
+                const rx = (vw <= 768 ? 150 : 250) + t.w * 0.45;
+                const ry = (vw <= 768 ? 95 : 135) + t.h * 0.45;
+                const nx = (t.x - cx) / rx;
+                const ny = (t.y - cy) / ry;
+                const ellipDist = Math.hypot(nx, ny);
+                if (!isDragging && ellipDist < 1) {
+                    const pushAngle = ellipDist > 0.001 ? Math.atan2(ny, nx) : t.angle;
+                    const pushAmt = (1 - ellipDist) * 140 * dt;
+                    t.x += Math.cos(pushAngle) * pushAmt;
+                    t.y += Math.sin(pushAngle) * pushAmt;
+                }
 
                 // Subtle organic floating bob + mouse parallax
                 const bobX = reduced ? 0 : Math.sin(timeSec * t.bobFreqX + t.bobPhaseX) * t.bobAmpX;

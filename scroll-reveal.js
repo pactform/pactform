@@ -47,22 +47,27 @@
             return;
         }
 
-        var observer = new IntersectionObserver(function (entries) {
+        var observer = new IntersectionObserver(function (entries, obs) {
             entries.forEach(function (entry) {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('is-visible');
-                } else {
-                    // Class dilepas lagi supaya animasi berulang saat
-                    // discroll ke atas maupun ke bawah.
-                    entry.target.classList.remove('is-visible');
+                    obs.unobserve(entry.target);
                 }
             });
         }, {
-            threshold: 0.15,
-            rootMargin: '0px 0px -8% 0px'
+            threshold: 0.01,
+            rootMargin: '0px 0px 80px 0px'
         });
 
-        targets.forEach(function (el) { observer.observe(el); });
+        var vh = window.innerHeight || document.documentElement.clientHeight || 900;
+        targets.forEach(function (el) {
+            var rect = el.getBoundingClientRect();
+            if (rect.top < vh + 60) {
+                el.classList.add('is-visible');
+            } else {
+                observer.observe(el);
+            }
+        });
     }
 
     function initSmartFloatingActions() {
@@ -150,7 +155,7 @@
         if (window.__pactformEnquiryLoaded) return;
         if (document.querySelector('script[src*="project-enquiry.js"]')) return;
         var s = document.createElement('script');
-        s.src = '/project-enquiry.js';
+        s.src = '/project-enquiry.js?v=3';
         s.defer = true;
         document.body.appendChild(s);
     }

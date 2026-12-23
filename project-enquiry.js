@@ -87,7 +87,7 @@
                             '<div class="enquiry-field full">' +
                                 '<label>Attach Drawings, Spec Sheet or BOQ <span class="updates-opt">(optional)</span></label>' +
                                 '<label class="enquiry-dropzone" id="enq-dropzone">' +
-                                    '<strong>Drop files here or click to browse</strong>' +
+                                    '<strong>Drop files here or click to browse</strong> ' +
                                     '<span>Supports PDF, DWG, XLSX, ZIP, JPG, PNG</span>' +
                                     '<input type="file" id="enq-files" multiple accept=".pdf,.dwg,.dxf,.xls,.xlsx,.csv,.zip,.png,.jpg,.jpeg,.webp" style="display:none;">' +
                                 '</label>' +
@@ -415,9 +415,30 @@
         // 1. Homepage BOQ dropzone & Browse Files button
         const homeDropzone = document.querySelector('.boq-upload-section .boq-dropzone');
         const homeBrowseBtn = document.querySelector('.boq-upload-section .btn-primary');
+        const homeFormTrigger = document.querySelector('.boq-upload-section [data-open-project-form]');
+        let homeFileInput = document.getElementById('home-boq-file-input');
+        if ((homeDropzone || homeBrowseBtn) && !homeFileInput) {
+            homeFileInput = document.createElement('input');
+            homeFileInput.type = 'file';
+            homeFileInput.id = 'home-boq-file-input';
+            homeFileInput.multiple = true;
+            homeFileInput.accept = '.pdf,.dwg,.dxf,.xls,.xlsx,.csv,.zip,.png,.jpg,.jpeg,.webp';
+            homeFileInput.style.display = 'none';
+            document.body.appendChild(homeFileInput);
+            homeFileInput.addEventListener('change', (e) => {
+                const picked = e.target.files ? Array.from(e.target.files) : [];
+                e.target.value = '';
+                if (picked.length) {
+                    openModal({ mode: 'project', files: picked });
+                }
+            });
+        }
         if (homeDropzone) {
             homeDropzone.style.cursor = 'pointer';
-            homeDropzone.addEventListener('click', () => openModal({ mode: 'project' }));
+            homeDropzone.addEventListener('click', () => {
+                if (homeFileInput) homeFileInput.click();
+                else openModal({ mode: 'project' });
+            });
             ['dragenter', 'dragover'].forEach(ev => {
                 homeDropzone.addEventListener(ev, (e) => { e.preventDefault(); homeDropzone.classList.add('is-dragover'); });
             });
@@ -431,6 +452,13 @@
         }
         if (homeBrowseBtn) {
             homeBrowseBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                if (homeFileInput) homeFileInput.click();
+                else openModal({ mode: 'project' });
+            });
+        }
+        if (homeFormTrigger) {
+            homeFormTrigger.addEventListener('click', (e) => {
                 e.preventDefault();
                 openModal({ mode: 'project' });
             });

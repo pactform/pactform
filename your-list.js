@@ -423,12 +423,29 @@
             }).join('');
         }
 
+        const isEmpty = items.length === 0;
         const waBtn = document.querySelector('#list-modal .modal-actions a.btn-primary');
         if (waBtn) {
-            waBtn.href = buildWhatsAppHref();
-            waBtn.target = '_blank';
-            waBtn.rel = 'noopener noreferrer';
+            if (isEmpty) {
+                waBtn.removeAttribute('href');
+                waBtn.classList.add('is-disabled');
+                waBtn.setAttribute('aria-disabled', 'true');
+                waBtn.setAttribute('tabindex', '-1');
+            } else {
+                waBtn.href = buildWhatsAppHref();
+                waBtn.target = '_blank';
+                waBtn.rel = 'noopener noreferrer';
+                waBtn.classList.remove('is-disabled');
+                waBtn.setAttribute('aria-disabled', 'false');
+                waBtn.removeAttribute('tabindex');
+            }
         }
+
+        document.querySelectorAll('#list-modal .modal-actions button').forEach(btn => {
+            btn.disabled = isEmpty;
+            btn.setAttribute('aria-disabled', isEmpty ? 'true' : 'false');
+            btn.classList.toggle('is-disabled', isEmpty);
+        });
     }
 
     function renderAll() {

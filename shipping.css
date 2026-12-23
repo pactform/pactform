@@ -414,11 +414,11 @@ html {
    ========================================================================== */
 .shipping-leadtimes-band {
     position: relative;
-    width: 100vw;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
+    width: 100%;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
     padding: 96px 0;
     background-color: #1c1917;
     border-top: none;
