@@ -714,11 +714,11 @@ body.fc-lock-scroll {
 .boq-dropzone-sub { font-size: 0.85rem; color: var(--grey-dark); margin-bottom: 0; }
 
 .custom-furniture-block { position: relative; overflow: hidden; min-height: 460px; display: flex; align-items: center; margin-bottom: 80px; }
-.custom-furniture-inner { position: relative; z-index: 2; width: 100%; }
+.custom-furniture-inner { width: 100%; }
 
-/* Batasi lebar teks agar tidak pernah bertabrakan dengan kursi di kanan */
+/* INI YANG MEMBUAT TEKS MEMANJANG KE KANAN */
 .custom-furniture-text { 
-    max-width: min(560px, 54%);
+    max-width: 850px !important; 
 }
 
 .custom-furniture-text h2 { font-size: clamp(1.75rem, 3vw, 2.4rem); margin-bottom: 16px; }
@@ -726,14 +726,14 @@ body.fc-lock-scroll {
 .custom-furniture-text p { margin-bottom: 24px; }
 .custom-furniture-chair {
     position: absolute; 
-    right: 0;
-    top: 6%;
-    bottom: auto;
+    right: -8%;  /* Menggeser kursi lebih jauh ke kanan, mengikuti gaya CONTRACT FURNITURE hero */
+    top: 2%;      /* Memastikan bagian atas kursi selalu berada di dalam frame (tidak terpotong) */
+    bottom: auto; /* Menghapus patokan bawah agar kursi bebas memanjang ke bawah */
     transform: none;
-    height: 86%;
-    width: auto;
-    max-width: 42%;
-    object-fit: contain;
+    height: 80%; /* Efek zoom seperti pada contract-hero-chair */
+    width: auto; /* Biarkan proporsinya menyesuaikan tinggi otomatis */
+    max-width: 65%; /* Memberi ruang batas maksimal agar proporsional */
+    object-fit: contain; /* Memaksa gambar tampil utuh */
     z-index: 1;
     pointer-events: none; 
 }
@@ -819,29 +819,26 @@ body.fc-lock-scroll {
         z-index: 1;
     }
 
+/* PENGATURAN TABLET: Teks disamping, kursi disamping & terpotong (sama seperti contract-hero) */
     .custom-furniture-block { 
-        flex-direction: column;
-        align-items: stretch;
-        min-height: auto; 
-        padding: 20px 0 12px;
+        min-height: 480px; 
         margin-bottom: 56px; 
     }
     
     .custom-furniture-text { 
-        max-width: 100% !important; 
+        max-width: 60% !important; 
     }
     .custom-furniture-text h2 { font-size: 2rem; line-height: 1.15; }
     
     .custom-furniture-chair { 
-        position: relative; 
-        right: auto;
-        top: auto;
+        position: absolute; 
+        right: -30%;   /* Geser lebih ke kanan */
+        top: 20%;      /* Turunkan sedikit agar sejajar dengan chair contract-hero */
         bottom: auto;
-        height: auto;
-        width: min(280px, 72%);
-        max-width: 100%;
-        margin: 28px auto 0;
-        display: block;
+        height: 80%;  /* Perbesar (zoom in) */
+        width: auto; 
+        max-width: none; 
+        margin: 0; 
         transform: none; 
         z-index: 1; 
     }
@@ -890,23 +887,23 @@ body.fc-lock-scroll {
     .boq-upload-section { padding: 40px 20px; margin-bottom: 48px; }
     .boq-dropzone { padding: 28px 16px; }
     
-    .custom-furniture-block { min-height: auto; margin-bottom: 48px; }
+    .custom-furniture-block { min-height: 400px; margin-bottom: 40px; }
     
-    .custom-furniture-text { max-width: 100% !important; }
-    .custom-furniture-text h2 { font-size: 1.65rem; line-height: 1.15; margin-bottom: 12px; }
-    .custom-furniture-text p { font-size: 0.9rem; line-height: 1.55; margin-bottom: 20px; }
+    .custom-furniture-text { max-width: 65% !important; }
+    .custom-furniture-text h2 { font-size: 1.5rem; line-height: 1.15; margin-bottom: 8px; }
+    .custom-furniture-text p { font-size: 0.8rem; line-height: 1.4; margin-bottom: 12px; }
     
+    /* PENGATURAN KURSI KACA HP: Disamping teks & terpotong (sama seperti contract-hero) */
     .custom-furniture-chair { 
-        position: relative; 
-        right: auto;
-        top: auto;
+        position: absolute; 
+        right: -40%;
+        top: 22%;
         bottom: auto;
         transform: none;
-        height: auto;
-        width: min(240px, 70%);
-        max-width: 100%;
-        margin: 24px auto 0;
-        display: block;
+        height: 80%; 
+        width: auto;
+        max-width: none;
+        margin: 0;
         z-index: 1;
     }
 }
