@@ -145,37 +145,18 @@
     margin-bottom: 80px;
 }
 .contract-hero-inner { position: relative; z-index: 2; width: 100%; }
-.contract-hero-text { max-width: 580px; }
+.contract-hero-text { max-width: 600px; }
 .contract-hero-text h1 { max-width: 100%; margin-bottom: 24px; color: #ffffff; font-size: clamp(2.2rem, 4.5vw, 3.6rem); line-height: 1.15; letter-spacing: -0.02em; }
 .contract-hero-text .hero-subtitle { max-width: 100%; margin-bottom: 20px; color: #ffffff; font-size: clamp(1.1rem, 2vw, 1.35rem); font-weight: 500; line-height: 1.4; }
-.contract-hero-text .intro-text { max-width: 520px; margin-bottom: 28px; color: rgba(255, 255, 255, 0.9); font-size: 0.95rem; line-height: 1.6; }
-.contract-hero .btn-primary {
-    background-color: #ffffff;
-    color: var(--black);
-    border-color: #ffffff;
-}
-.contract-hero .btn-primary:hover {
-    background-color: var(--black);
-    color: #ffffff;
-    border-color: var(--black);
-}
-.contract-hero .btn-secondary {
-    background-color: transparent;
-    color: #ffffff;
-    border-color: rgba(255, 255, 255, 0.85);
-}
-.contract-hero .btn-secondary:hover {
-    background-color: rgba(255, 255, 255, 0.14);
-    border-color: #ffffff;
-}
+.contract-hero-text .intro-text { max-width: 520px; margin-bottom: 28px; color: rgba(255, 255, 255, 0.85); font-size: 0.95rem; line-height: 1.6; }
 .contract-hero-chair {
     position: absolute; 
-    right: -12%;
-    top: 2%;
-    bottom: auto;
-    height: 124%;
+    right: -15%;  /* Menggeser kursi lebih jauh ke kanan hingga melewati batas layar */
+    top: 2%;      /* Memastikan kepala kursi selalu berada di dalam frame (tidak terpotong) */
+    bottom: auto; /* Menghapus patokan bawah agar kursi bebas memanjang ke bawah */
+    height: 130%; /* Mempertahankan efek zoom */
     width: auto; 
-    max-width: 52%;
+    max-width: 65%; /* Memberi ruang batas maksimal agar proporsional */
     object-fit: contain; 
     z-index: 1; 
     pointer-events: none;
@@ -816,25 +797,25 @@ body.fc-lock-scroll {
     .why-grid { grid-template-columns: 1fr; }
 
     .contract-hero { 
-        flex-direction: column; 
-        align-items: stretch; 
-        min-height: auto; 
-        padding: 48px 0 36px; 
+        flex-direction: row; 
+        align-items: center; 
+        min-height: 480px; 
+        padding: 40px 0; 
         margin-bottom: 0; 
     }
     .contract-hero-inner { padding: 0 24px; position: relative; z-index: 2; }
-    .contract-hero-text { max-width: 100%; } 
+    /* Lebar teks sedikit dikurangi agar tidak menabrak kursi yang membesar */
+    .contract-hero-text { max-width: 60%; } 
     
-    /* Stack kursi bersih di bawah teks agar tidak pernah menimpa teks putih */
+    /* PENGATURAN TABLET: Zoom kursi dan potong bagian kaki */
     .contract-hero-chair { 
-        position: relative; 
-        right: auto;
-        top: auto;
-        height: auto;
-        width: min(300px, 76%);
-        max-width: 100%;
-        margin: 28px auto 0;
-        display: block;
+        position: absolute; 
+        right: -30%;  /* Geser lebih ke kanan */
+        top: 25%;     /* Turunkan posisi kursi agar kakinya terpotong di bawah */
+        height: 130%; /* Perbesar ukuran kursi (zoom in) */
+        width: auto; 
+        max-width: none; 
+        margin: 0;
         z-index: 1;
     }
 
@@ -872,8 +853,8 @@ body.fc-lock-scroll {
     .scroll-default-content h1 { font-size: 1.5rem; line-height: 1.15; margin-bottom: 8px; }
     .scroll-default-content .hero-subtitle { font-size: 0.85rem; margin-bottom: 8px; }
     .scroll-default-content .intro-text { font-size: 0.75rem; line-height: 1.4; margin-bottom: 12px; }
-    .hero-buttons { flex-direction: column; gap: 10px; width: 100%; }
-    .hero-buttons .btn { width: 100%; text-align: center; padding: 12px 16px; font-size: 0.82rem; }
+    .hero-buttons { flex-direction: column; gap: 6px; width: 100%; }
+    .hero-buttons .btn { width: 100%; text-align: center; padding: 8px 12px; font-size: 0.75rem; }
     
     .scroll-floating-chair { top: 55%; left: 50%; right: auto; transform: translateX(-50%); height: 35%; }
     .scroll-new-content { bottom: 4%; align-items: center; text-align: center; }
@@ -881,27 +862,26 @@ body.fc-lock-scroll {
     .scroll-chair-desc { padding: 10px 12px; font-size: 0.75rem; max-width: 100%; }
 
     .contract-hero { 
-        min-height: auto; 
-        padding: 40px 0 28px; 
+        min-height: 460px; 
+        padding: 40px 0; 
         display: flex;
-        flex-direction: column;
-        align-items: stretch;
+        flex-direction: row;
+        align-items: center;
     }
-    .contract-hero-inner { padding: 0 20px; position: relative; z-index: 2; }
-    .contract-hero-text { max-width: 100%; }
-    .contract-hero-text h1 { font-size: 1.75rem; line-height: 1.12; margin-bottom: 12px; }
-    .contract-hero-text .hero-subtitle { font-size: 0.96rem; margin-bottom: 10px; }
-    .contract-hero-text .intro-text { font-size: 0.88rem; line-height: 1.55; margin-bottom: 20px; }
+    .contract-hero-inner { padding: 0 24px; position: relative; z-index: 2; }
+    .contract-hero-text { max-width: 70%; }
+    .contract-hero-text h1 { font-size: 1.5rem; line-height: 1.15; margin-bottom: 8px; }
+    .contract-hero-text .hero-subtitle { font-size: 0.85rem; margin-bottom: 8px; }
+    .contract-hero-text .intro-text { font-size: 0.75rem; line-height: 1.4; margin-bottom: 12px; }
     
     .contract-hero-chair { 
-        position: relative;
-        right: auto;
-        top: auto;
-        height: auto;
-        width: min(260px, 74%);
-        max-width: 100%;
-        margin: 24px auto 0;
-        display: block;
+        position: absolute;
+        right: -40%;  
+        top: 5%;     
+        height: 130%; 
+        width: auto;
+        max-width: none;
+        margin: 0;
         z-index: 1; 
     }
 
