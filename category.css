@@ -124,13 +124,24 @@ body.category-listing-page .cat-catalog-band .scroll-reveal {
 .cat-switcher-scroll {
     position: relative;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 2px;
+    column-gap: 4px;
+    row-gap: 0;
     max-width: 100%;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-    padding: 0;
+    padding: 4px 0;
+}
+
+@media (max-width: 768px) {
+    .cat-switcher-scroll {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        padding: 0 28px 0 0;
+        -webkit-mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+        mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+    }
 }
 
 .cat-switcher-scroll::-webkit-scrollbar {

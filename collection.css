@@ -542,15 +542,19 @@ body.collections-directory-page .col-band .scroll-reveal {
     }
 
     .col-intro-nav {
-        gap: 6px;
+        gap: 5px;
         padding: 10px 0;
     }
 
     .col-jump-link {
-        padding: 7px 11px;
-        gap: 5px;
-        font-size: 0.7rem;
-        letter-spacing: 0.05em;
+        padding: 6px 8px;
+        gap: 4px;
+        font-size: 0.65rem;
+        letter-spacing: 0.03em;
+    }
+
+    .col-jump-count {
+        font-size: 0.62rem;
     }
 
     .col-band {

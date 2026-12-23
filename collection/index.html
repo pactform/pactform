@@ -62,7 +62,7 @@
     </script>
 
     <link rel="stylesheet" href="/global.css?v=3">
-    <link rel="stylesheet" href="/collection.css?v=4">
+    <link rel="stylesheet" href="/collection.css?v=5">
     <link rel="stylesheet" href="/preloader.css?v=3.1">
     <link rel="stylesheet" href="/scroll-reveal.css?v=3">
 </head>
@@ -82,7 +82,7 @@
             <nav id="main-nav">
                 <ul>
                     <li><a href="/about/">about</a></li>
-                    <li><a href="/collection/" class="active-link">collections</a></li>
+                    <li><a href="/collection/" class="active-link">collection</a></li>
                     <li><a href="/custom/">custom</a></li>
                     <li><a href="/shipping/">shipping</a></li>
                     <li><a href="/projects/">projects</a></li>
@@ -457,7 +457,7 @@
                 <h5>Company</h5>
                 <ul>
                     <li><a href="/about/">About</a></li>
-                    <li><a href="/collection/" class="footer-active-link">Collections</a></li>
+                    <li><a href="/collection/" class="footer-active-link">Collection</a></li>
                     <li><a href="/custom/">Custom</a></li>
                     <li><a href="/shipping/">Shipping</a></li>
                     <li><a href="/projects/">Projects</a></li>
@@ -538,9 +538,8 @@
 
             function formatCount(cat) {
                 const count = catalog.getCategoryCount(cat.slug);
-                return count > 0
-                    ? count + (count === 1 ? ' piece' : ' pieces')
-                    : 'Made to order \u00b7 Request specs';
+                if (count > 1) return count + ' pieces';
+                return 'Made to order \u00b7 Request specs';
             }
 
             function getCategoryDesc(cat) {

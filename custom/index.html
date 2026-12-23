@@ -26,7 +26,7 @@
             <nav id="main-nav">
                 <ul>
                     <li><a href="/about/">about</a></li>
-                    <li><a href="/collection/">collections</a></li>
+                    <li><a href="/collection/">collection</a></li>
                     <li><a href="/custom/" class="active-link">custom</a></li>
                     <li><a href="/shipping/">shipping</a></li>
                     <li><a href="/projects/">projects</a></li>
@@ -299,7 +299,7 @@
                 <h5>Company</h5>
                 <ul>
                     <li><a href="/about/">About</a></li>
-                    <li><a href="/collection/">Collections</a></li>
+                    <li><a href="/collection/">Collection</a></li>
                     <li><a href="/custom/" class="footer-active-link">Custom</a></li>
                     <li><a href="/shipping/">Shipping</a></li>
                     <li><a href="/projects/">Projects</a></li>
@@ -349,32 +349,32 @@
 
     <script src="/catalog-content.js"></script>
     <script src="/catalog-data.js?v=2"></script>
-    <script src="/your-list.js?v=2"></script>
+    <script src="/your-list.js?v=3"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // Results gallery
+            // Selected Custom Work gallery
             const results = [
-                "Banquette, 4.2m, client's own fabric",
-                "Bar stools x18, brushed brass frame",
-                "Reception desk, veneer-matched to lobby wall",
-                "Outdoor daybeds x6, weatherproof rattan",
-                "Private dining table, seats 14, live-edge top",
-                "Booth seating, quilted vinyl, fire-rated foam",
-                "Room-service trolleys x40, branded panels",
-                "Poolside loungers x24, stackable frame",
-                "Boardroom table, cable management built in",
-                "Custom bar front, reclaimed timber cladding"
+                { tag: 'RESTAURANT', caption: 'Dining seating & tables tailored to restaurant floorplan' },
+                { tag: 'BAR & LOUNGE', caption: 'Counter-height bar stools, custom timber & upholstery' },
+                { tag: 'HOTEL LOBBY', caption: 'Hospitality lounge seating matched to interior palette' },
+                { tag: 'OUTDOOR DINING', caption: 'Weather-resistant dining sets for coastal terrace venues' },
+                { tag: 'PRIVATE DINING', caption: 'Communal dining tables built to exact room dimensions' },
+                { tag: 'BESPOKE SEATING', caption: 'Custom-profile seating upholstered in commercial-grade fabric' },
+                { tag: 'HOSPITALITY', caption: 'Made-to-spec accent chairs with custom frame finishes' },
+                { tag: 'TERRACE', caption: 'Outdoor cafe tables engineered for all-weather durability' },
+                { tag: 'WORKPLACE', caption: 'Boardroom & meeting chairs tailored for daily commercial use' },
+                { tag: 'COMMERCIAL', caption: 'Coordinated multi-space furniture schedule for hospitality rollout' }
             ];
             const stripEl = document.getElementById('results-strip');
-            results.forEach((caption, i) => {
+            results.forEach((entry) => {
                 const item = document.createElement('div');
                 item.className = 'result-item';
-                item.innerHTML = '<div class="placeholder img-box result-photo"><span class="img-label">CUSTOM RESULT ' + (i + 1) + '</span></div>' +
-                    '<p class="result-caption">' + caption + '</p>';
+                item.innerHTML = '<div class="placeholder img-box result-photo"><span class="img-label">' + entry.tag + '</span></div>' +
+                    '<p class="result-caption">' + entry.caption + '</p>';
                 stripEl.appendChild(item);
             });
         });
     </script>
-    <script src="/scroll-reveal.js?v=2"></script>
+    <script src="/scroll-reveal.js?v=3"></script>
 </body>
 </html>

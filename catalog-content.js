@@ -173,8 +173,8 @@ window.PACTFORM_DATA = {
     {
       "id": "riva-stack-chair",
       "legacyKey": "commercial",
-      "code": "008 - 0070",
-      "name": "Chair 008 - 0070",
+      "code": "PF-001",
+      "name": "PF-001 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -238,8 +238,8 @@ window.PACTFORM_DATA = {
     {
       "id": "lagoon-lounge-chair",
       "legacyKey": "outdoor",
-      "code": "0071 - 0080",
-      "name": "Chair 0071 - 0080",
+      "code": "PF-002",
+      "name": "PF-002 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -301,8 +301,8 @@ window.PACTFORM_DATA = {
     {
       "id": "copenhagen-armchair",
       "legacyKey": "office",
-      "code": "0081 - 0090",
-      "name": "Chair 0081 - 0090",
+      "code": "PF-003",
+      "name": "PF-003 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -364,8 +364,8 @@ window.PACTFORM_DATA = {
     {
       "id": "oslo-dining-chair",
       "legacyKey": "dining-chairs",
-      "code": "0091 - 0100",
-      "name": "Chair 0091 - 0100",
+      "code": "PF-004",
+      "name": "PF-004 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -427,8 +427,8 @@ window.PACTFORM_DATA = {
     {
       "id": "anchor-bar-stool",
       "legacyKey": "bar-stools",
-      "code": "0101 - 0110",
-      "name": "Chair 0101 - 0110",
+      "code": "PF-005",
+      "name": "PF-005 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -489,8 +489,8 @@ window.PACTFORM_DATA = {
     {
       "id": "harbor-booth",
       "legacyKey": "booth-seating",
-      "code": "0111 - 0120",
-      "name": "Chair 0111 - 0120",
+      "code": "PF-006",
+      "name": "PF-006 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -551,8 +551,8 @@ window.PACTFORM_DATA = {
     {
       "id": "camber-dining-table",
       "legacyKey": "tables",
-      "code": "0121 - 0130",
-      "name": "Chair 0121 - 0130",
+      "code": "PF-007",
+      "name": "PF-007 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -613,8 +613,8 @@ window.PACTFORM_DATA = {
     {
       "id": "garden-stack-chair",
       "legacyKey": "commercial-8",
-      "code": "0131 - 0140",
-      "name": "Chair 0131 - 0140",
+      "code": "PF-008",
+      "name": "PF-008 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -675,8 +675,8 @@ window.PACTFORM_DATA = {
     {
       "id": "kursi-outdoor-chair",
       "legacyKey": "kursi",
-      "code": "0141 - 0150",
-      "name": "Chair 0141 - 0150",
+      "code": "PF-009",
+      "name": "PF-009 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -726,8 +726,8 @@ window.PACTFORM_DATA = {
     {
       "id": "meja-office-chair",
       "legacyKey": "meja",
-      "code": "0151 - 0160",
-      "name": "Chair 0151 - 0160",
+      "code": "PF-010",
+      "name": "PF-010 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -776,8 +776,8 @@ window.PACTFORM_DATA = {
     {
       "id": "sofa-dining-chair",
       "legacyKey": "sofa",
-      "code": "0161 - 0170",
-      "name": "Chair 0161 - 0170",
+      "code": "PF-011",
+      "name": "PF-011 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial"
@@ -826,8 +826,8 @@ window.PACTFORM_DATA = {
     {
       "id": "kayu-bar-stool",
       "legacyKey": "kayu",
-      "code": "0171 - 0180",
-      "name": "Chair 0171 - 0180",
+      "code": "PF-012",
+      "name": "PF-012 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -877,8 +877,8 @@ window.PACTFORM_DATA = {
     {
       "id": "besi-booth",
       "legacyKey": "besi",
-      "code": "0181 - 0190",
-      "name": "Chair 0181 - 0190",
+      "code": "PF-013",
+      "name": "PF-013 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -927,8 +927,8 @@ window.PACTFORM_DATA = {
     {
       "id": "rotan-dining-table",
       "legacyKey": "rotan",
-      "code": "0191 - 0200",
-      "name": "Chair 0191 - 0200",
+      "code": "PF-014",
+      "name": "PF-014 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial",
@@ -978,8 +978,8 @@ window.PACTFORM_DATA = {
     {
       "id": "hitam-commercial-chair",
       "legacyKey": "hitam",
-      "code": "0201 - 0210",
-      "name": "Chair 0201 - 0210",
+      "code": "PF-015",
+      "name": "PF-015 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1028,8 +1028,8 @@ window.PACTFORM_DATA = {
     {
       "id": "stainless-outdoor-chair",
       "legacyKey": "stainless",
-      "code": "0211 - 0220",
-      "name": "Chair 0211 - 0220",
+      "code": "PF-016",
+      "name": "PF-016 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1079,8 +1079,8 @@ window.PACTFORM_DATA = {
     {
       "id": "wood-office-chair",
       "legacyKey": "wood",
-      "code": "0221 - 0230",
-      "name": "Chair 0221 - 0230",
+      "code": "PF-017",
+      "name": "PF-017 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -1131,8 +1131,8 @@ window.PACTFORM_DATA = {
     {
       "id": "metal-dining-chair",
       "legacyKey": "metal",
-      "code": "0231 - 0240",
-      "name": "Chair 0231 - 0240",
+      "code": "PF-018",
+      "name": "PF-018 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -1182,8 +1182,8 @@ window.PACTFORM_DATA = {
     {
       "id": "fabric-bar-stool",
       "legacyKey": "fabric",
-      "code": "0241 - 0250",
-      "name": "Chair 0241 - 0250",
+      "code": "PF-019",
+      "name": "PF-019 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1235,8 +1235,8 @@ window.PACTFORM_DATA = {
     {
       "id": "rattan-booth",
       "legacyKey": "rattan",
-      "code": "0251 - 0260",
-      "name": "Chair 0251 - 0260",
+      "code": "PF-020",
+      "name": "PF-020 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1286,8 +1286,8 @@ window.PACTFORM_DATA = {
     {
       "id": "beach-dining-table",
       "legacyKey": "beach",
-      "code": "0261 - 0270",
-      "name": "Chair 0261 - 0270",
+      "code": "PF-021",
+      "name": "PF-021 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1337,8 +1337,8 @@ window.PACTFORM_DATA = {
     {
       "id": "pillow-commercial-chair",
       "legacyKey": "pillow",
-      "code": "0271 - 0280",
-      "name": "Chair 0271 - 0280",
+      "code": "PF-022",
+      "name": "PF-022 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1387,8 +1387,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-outdoor-lounge",
       "legacyKey": "chair",
-      "code": "0281 - 0290",
-      "name": "Chair 0281 - 0290",
+      "code": "PF-023",
+      "name": "PF-023 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial"
@@ -1437,8 +1437,8 @@ window.PACTFORM_DATA = {
     {
       "id": "stool-office-chair",
       "legacyKey": "stool",
-      "code": "0291 - 0300",
-      "name": "Chair 0291 - 0300",
+      "code": "PF-024",
+      "name": "PF-024 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1487,8 +1487,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bench-dining-chair",
       "legacyKey": "bench",
-      "code": "0301 - 0310",
-      "name": "Chair 0301 - 0310",
+      "code": "PF-025",
+      "name": "PF-025 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1537,8 +1537,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-stools-26-stool",
       "legacyKey": "bar-stools-26",
-      "code": "0311 - 0320",
-      "name": "Chair 0311 - 0320",
+      "code": "PF-026",
+      "name": "PF-026 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1591,8 +1591,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-seating-27-booth",
       "legacyKey": "booth-seating-27",
-      "code": "0321 - 0330",
-      "name": "Chair 0321 - 0330",
+      "code": "PF-027",
+      "name": "PF-027 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -1642,8 +1642,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-28-table",
       "legacyKey": "tables-28",
-      "code": "0331 - 0340",
-      "name": "Chair 0331 - 0340",
+      "code": "PF-028",
+      "name": "PF-028 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -1693,8 +1693,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-29-chair",
       "legacyKey": "commercial-29",
-      "code": "0341 - 0350",
-      "name": "Chair 0341 - 0350",
+      "code": "PF-029",
+      "name": "PF-029 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -1744,8 +1744,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-30-chair",
       "legacyKey": "outdoor-30",
-      "code": "0351 - 0360",
-      "name": "Chair 0351 - 0360",
+      "code": "PF-030",
+      "name": "PF-030 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -1795,8 +1795,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-31-chair",
       "legacyKey": "office-31",
-      "code": "0361 - 0370",
-      "name": "Chair 0361 - 0370",
+      "code": "PF-031",
+      "name": "PF-031 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial",
@@ -1846,8 +1846,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-chairs-32-chair",
       "legacyKey": "dining-chairs-32",
-      "code": "0371 - 0380",
-      "name": "Chair 0371 - 0380",
+      "code": "PF-032",
+      "name": "PF-032 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -1895,8 +1895,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-stools-33-stool",
       "legacyKey": "bar-stools-33",
-      "code": "0381 - 0390",
-      "name": "Chair 0381 - 0390",
+      "code": "PF-033",
+      "name": "PF-033 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -1948,8 +1948,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-seating-34-booth",
       "legacyKey": "booth-seating-34",
-      "code": "0391 - 0400",
-      "name": "Chair 0391 - 0400",
+      "code": "PF-034",
+      "name": "PF-034 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -1998,8 +1998,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-35-table",
       "legacyKey": "tables-35",
-      "code": "0401 - 0410",
-      "name": "Chair 0401 - 0410",
+      "code": "PF-035",
+      "name": "PF-035 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -2049,8 +2049,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-36-chair",
       "legacyKey": "commercial-36",
-      "code": "0411 - 0420",
-      "name": "Chair 0411 - 0420",
+      "code": "PF-036",
+      "name": "PF-036 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -2100,8 +2100,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-37-chair",
       "legacyKey": "outdoor-37",
-      "code": "0421 - 0430",
-      "name": "Chair 0421 - 0430",
+      "code": "PF-037",
+      "name": "PF-037 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -2151,8 +2151,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-38-chair",
       "legacyKey": "office-38",
-      "code": "0431 - 0440",
-      "name": "Chair 0431 - 0440",
+      "code": "PF-038",
+      "name": "PF-038 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial"
@@ -2200,8 +2200,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-chairs-39-chair",
       "legacyKey": "dining-chairs-39",
-      "code": "0441 - 0450",
-      "name": "Chair 0441 - 0450",
+      "code": "PF-039",
+      "name": "PF-039 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial"
@@ -2249,8 +2249,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-stools-40-stool",
       "legacyKey": "bar-stools-40",
-      "code": "0451 - 0460",
-      "name": "Chair 0451 - 0460",
+      "code": "PF-040",
+      "name": "PF-040 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -2300,8 +2300,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-seating-41-booth",
       "legacyKey": "booth-seating-41",
-      "code": "0461 - 0470",
-      "name": "Chair 0461 - 0470",
+      "code": "PF-041",
+      "name": "PF-041 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -2349,8 +2349,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-42-table",
       "legacyKey": "tables-42",
-      "code": "0471 - 0480",
-      "name": "Chair 0471 - 0480",
+      "code": "PF-042",
+      "name": "PF-042 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -2398,8 +2398,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-43-chair",
       "legacyKey": "commercial-43",
-      "code": "0481 - 0490",
-      "name": "Chair 0481 - 0490",
+      "code": "PF-043",
+      "name": "PF-043 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -2449,8 +2449,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-44-chair",
       "legacyKey": "outdoor-44",
-      "code": "0491 - 0500",
-      "name": "Chair 0491 - 0500",
+      "code": "PF-044",
+      "name": "PF-044 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -2500,8 +2500,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-45-chair",
       "legacyKey": "office-45",
-      "code": "0501 - 0510",
-      "name": "Chair 0501 - 0510",
+      "code": "PF-045",
+      "name": "PF-045 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -2551,8 +2551,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-46-chair",
       "legacyKey": "dining-46",
-      "code": "0511 - 0520",
-      "name": "Chair 0511 - 0520",
+      "code": "PF-046",
+      "name": "PF-046 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -2600,8 +2600,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-47-stool",
       "legacyKey": "bar-47",
-      "code": "0521 - 0530",
-      "name": "Chair 0521 - 0530",
+      "code": "PF-047",
+      "name": "PF-047 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -2652,8 +2652,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-48-booth",
       "legacyKey": "booth-48",
-      "code": "0531 - 0540",
-      "name": "Chair 0531 - 0540",
+      "code": "PF-048",
+      "name": "PF-048 Meeting Chair",
       "categories": [
         "meeting-chairs",
         "dining-chairs",
@@ -2703,8 +2703,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-49-table",
       "legacyKey": "tables-49",
-      "code": "0541 - 0550",
-      "name": "Chair 0541 - 0550",
+      "code": "PF-049",
+      "name": "PF-049 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -2754,8 +2754,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-50-chair",
       "legacyKey": "commercial-50",
-      "code": "0551 - 0560",
-      "name": "Chair 0551 - 0560",
+      "code": "PF-050",
+      "name": "PF-050 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -2805,8 +2805,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-51-chair",
       "legacyKey": "outdoor-51",
-      "code": "0561 - 0570",
-      "name": "Chair 0561 - 0570",
+      "code": "PF-051",
+      "name": "PF-051 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial"
@@ -2854,8 +2854,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-52-chair",
       "legacyKey": "office-52",
-      "code": "0571 - 0580",
-      "name": "Chair 0571 - 0580",
+      "code": "PF-052",
+      "name": "PF-052 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -2905,8 +2905,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-53-chair",
       "legacyKey": "dining-53",
-      "code": "0581 - 0590",
-      "name": "Chair 0581 - 0590",
+      "code": "PF-053",
+      "name": "PF-053 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial"
@@ -2955,8 +2955,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-54-chair",
       "legacyKey": "bar-54",
-      "code": "0591 - 0600",
-      "name": "Chair 0591 - 0600",
+      "code": "PF-054",
+      "name": "PF-054 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -3009,8 +3009,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-55-chair",
       "legacyKey": "booth-55",
-      "code": "0601 - 0610",
-      "name": "Chair 0601 - 0610",
+      "code": "PF-055",
+      "name": "PF-055 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial"
@@ -3060,8 +3060,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-56-chair",
       "legacyKey": "tables-56",
-      "code": "0611 - 0620",
-      "name": "Chair 0611 - 0620",
+      "code": "PF-056",
+      "name": "PF-056 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -3112,8 +3112,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-57-chair",
       "legacyKey": "commercial-57",
-      "code": "0621 - 0630",
-      "name": "Chair 0621 - 0630",
+      "code": "PF-057",
+      "name": "PF-057 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -3163,8 +3163,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-58-chair",
       "legacyKey": "outdoor-58",
-      "code": "0631 - 0640",
-      "name": "Chair 0631 - 0640",
+      "code": "PF-058",
+      "name": "PF-058 Meeting Chair",
       "categories": [
         "meeting-chairs",
         "dining-chairs",
@@ -3214,8 +3214,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-59-chair",
       "legacyKey": "office-59",
-      "code": "0641 - 0650",
-      "name": "Chair 0641 - 0650",
+      "code": "PF-059",
+      "name": "PF-059 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -3265,8 +3265,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-60-chair",
       "legacyKey": "dining-60",
-      "code": "0651 - 0660",
-      "name": "Chair 0651 - 0660",
+      "code": "PF-060",
+      "name": "PF-060 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -3315,8 +3315,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-61-chair",
       "legacyKey": "bar-61",
-      "code": "0661 - 0670",
-      "name": "Chair 0661 - 0670",
+      "code": "PF-061",
+      "name": "PF-061 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial",
@@ -3367,8 +3367,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-62-chair",
       "legacyKey": "booth-62",
-      "code": "0671 - 0680",
-      "name": "Chair 0671 - 0680",
+      "code": "PF-062",
+      "name": "PF-062 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -3418,8 +3418,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-63-chair",
       "legacyKey": "tables-63",
-      "code": "0681 - 0690",
-      "name": "Chair 0681 - 0690",
+      "code": "PF-063",
+      "name": "PF-063 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -3470,8 +3470,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-64-chair",
       "legacyKey": "commercial-64",
-      "code": "0691 - 0700",
-      "name": "Chair 0691 - 0700",
+      "code": "PF-064",
+      "name": "PF-064 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -3519,8 +3519,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-65-chair",
       "legacyKey": "outdoor-65",
-      "code": "0701 - 0710",
-      "name": "Chair 0701 - 0710",
+      "code": "PF-065",
+      "name": "PF-065 Meeting Chair",
       "categories": [
         "meeting-chairs",
         "dining-chairs",
@@ -3570,8 +3570,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-66-chair",
       "legacyKey": "office-66",
-      "code": "0711 - 0720",
-      "name": "Chair 0711 - 0720",
+      "code": "PF-066",
+      "name": "PF-066 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -3619,8 +3619,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-67-chair",
       "legacyKey": "dining-67",
-      "code": "0721 - 0730",
-      "name": "Chair 0721 - 0730",
+      "code": "PF-067",
+      "name": "PF-067 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -3669,8 +3669,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-68-chair",
       "legacyKey": "bar-68",
-      "code": "0731 - 0740",
-      "name": "Chair 0731 - 0740",
+      "code": "PF-068",
+      "name": "PF-068 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "dining-chairs",
@@ -3724,8 +3724,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-69-chair",
       "legacyKey": "booth-69",
-      "code": "0741 - 0750",
-      "name": "Chair 0741 - 0750",
+      "code": "PF-069",
+      "name": "PF-069 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -3777,8 +3777,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-70-chair",
       "legacyKey": "tables-70",
-      "code": "0751 - 0760",
-      "name": "Chair 0751 - 0760",
+      "code": "PF-070",
+      "name": "PF-070 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -3828,8 +3828,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-71-chair",
       "legacyKey": "commercial-71",
-      "code": "0761 - 0770",
-      "name": "Chair 0761 - 0770",
+      "code": "PF-071",
+      "name": "PF-071 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -3878,8 +3878,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-72-chair",
       "legacyKey": "outdoor-72",
-      "code": "0771 - 0780",
-      "name": "Chair 0771 - 0780",
+      "code": "PF-072",
+      "name": "PF-072 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -3928,8 +3928,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-73-chair",
       "legacyKey": "office-73",
-      "code": "0781 - 0790",
-      "name": "Chair 0781 - 0790",
+      "code": "PF-073",
+      "name": "PF-073 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -3978,8 +3978,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-74-chair",
       "legacyKey": "dining-74",
-      "code": "0791 - 0800",
-      "name": "Chair 0791 - 0800",
+      "code": "PF-074",
+      "name": "PF-074 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -4027,8 +4027,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-75-chair",
       "legacyKey": "bar-75",
-      "code": "0801 - 0810",
-      "name": "Chair 0801 - 0810",
+      "code": "PF-075",
+      "name": "PF-075 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -4078,8 +4078,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-76-chair",
       "legacyKey": "booth-76",
-      "code": "0811 - 0820",
-      "name": "Chair 0811 - 0820",
+      "code": "PF-076",
+      "name": "PF-076 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -4129,8 +4129,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-77-chair",
       "legacyKey": "tables-77",
-      "code": "0821 - 0830",
-      "name": "Chair 0821 - 0830",
+      "code": "PF-077",
+      "name": "PF-077 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -4180,8 +4180,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-78-chair",
       "legacyKey": "commercial-78",
-      "code": "0831 - 0840",
-      "name": "Chair 0831 - 0840",
+      "code": "PF-078",
+      "name": "PF-078 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -4231,8 +4231,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-79-chair",
       "legacyKey": "outdoor-79",
-      "code": "0841 - 0850",
-      "name": "Chair 0841 - 0850",
+      "code": "PF-079",
+      "name": "PF-079 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -4282,8 +4282,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-80-chair",
       "legacyKey": "office-80",
-      "code": "0851 - 0860",
-      "name": "Chair 0851 - 0860",
+      "code": "PF-080",
+      "name": "PF-080 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -4333,8 +4333,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-81-chair",
       "legacyKey": "dining-81",
-      "code": "0861 - 0870",
-      "name": "Chair 0861 - 0870",
+      "code": "PF-081",
+      "name": "PF-081 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -4383,8 +4383,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-82-chair",
       "legacyKey": "bar-82",
-      "code": "0871 - 0880",
-      "name": "Chair 0871 - 0880",
+      "code": "PF-082",
+      "name": "PF-082 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -4434,8 +4434,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-83-chair",
       "legacyKey": "booth-83",
-      "code": "0881 - 0890",
-      "name": "Chair 0881 - 0890",
+      "code": "PF-083",
+      "name": "PF-083 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -4485,8 +4485,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-84-chair",
       "legacyKey": "tables-84",
-      "code": "0891 - 0900",
-      "name": "Chair 0891 - 0900",
+      "code": "PF-084",
+      "name": "PF-084 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -4536,8 +4536,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-85-chair",
       "legacyKey": "commercial-85",
-      "code": "0901 - 0910",
-      "name": "Chair 0901 - 0910",
+      "code": "PF-085",
+      "name": "PF-085 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -4586,8 +4586,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-86-chair",
       "legacyKey": "outdoor-86",
-      "code": "0911 - 0920",
-      "name": "Chair 0911 - 0920",
+      "code": "PF-086",
+      "name": "PF-086 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -4637,8 +4637,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-87-chair",
       "legacyKey": "office-87",
-      "code": "0921 - 0930",
-      "name": "Chair 0921 - 0930",
+      "code": "PF-087",
+      "name": "PF-087 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -4688,8 +4688,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-88-chair",
       "legacyKey": "dining-88",
-      "code": "0931 - 0940",
-      "name": "Chair 0931 - 0940",
+      "code": "PF-088",
+      "name": "PF-088 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -4738,8 +4738,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-89-chair",
       "legacyKey": "bar-89",
-      "code": "0941 - 0950",
-      "name": "Chair 0941 - 0950",
+      "code": "PF-089",
+      "name": "PF-089 Meeting Chair",
       "categories": [
         "meeting-chairs",
         "dining-chairs",
@@ -4792,8 +4792,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-90-chair",
       "legacyKey": "booth-90",
-      "code": "0951 - 0960",
-      "name": "Chair 0951 - 0960",
+      "code": "PF-090",
+      "name": "PF-090 Booth Seating",
       "categories": [
         "booth-seating",
         "commercial",
@@ -4843,8 +4843,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-91-chair",
       "legacyKey": "tables-91",
-      "code": "0961 - 0970",
-      "name": "Chair 0961 - 0970",
+      "code": "PF-091",
+      "name": "PF-091 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -4893,8 +4893,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-92-chair",
       "legacyKey": "commercial-92",
-      "code": "0971 - 0980",
-      "name": "Chair 0971 - 0980",
+      "code": "PF-092",
+      "name": "PF-092 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -4943,8 +4943,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-93-chair",
       "legacyKey": "outdoor-93",
-      "code": "0981 - 0990",
-      "name": "Chair 0981 - 0990",
+      "code": "PF-093",
+      "name": "PF-093 Bar Stool",
       "categories": [
         "bar-stools",
         "dining-chairs",
@@ -4993,8 +4993,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-94-chair",
       "legacyKey": "office-94",
-      "code": "0991 - 1000",
-      "name": "Chair 0991 - 1000",
+      "code": "PF-094",
+      "name": "PF-094 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -5044,8 +5044,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-95-chair",
       "legacyKey": "dining-95",
-      "code": "1001 - 1010",
-      "name": "Chair 1001 - 1010",
+      "code": "PF-095",
+      "name": "PF-095 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -5093,8 +5093,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-96-chair",
       "legacyKey": "bar-96",
-      "code": "1011 - 1020",
-      "name": "Chair 1011 - 1020",
+      "code": "PF-096",
+      "name": "PF-096 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -5146,8 +5146,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-97-chair",
       "legacyKey": "booth-97",
-      "code": "1021 - 1030",
-      "name": "Chair 1021 - 1030",
+      "code": "PF-097",
+      "name": "PF-097 Meeting Chair",
       "categories": [
         "meeting-chairs",
         "dining-chairs",
@@ -5197,8 +5197,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-98-chair",
       "legacyKey": "tables-98",
-      "code": "1031 - 1040",
-      "name": "Chair 1031 - 1040",
+      "code": "PF-098",
+      "name": "PF-098 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -5248,8 +5248,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-99-chair",
       "legacyKey": "commercial-99",
-      "code": "1041 - 1050",
-      "name": "Chair 1041 - 1050",
+      "code": "PF-099",
+      "name": "PF-099 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -5298,8 +5298,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-100-chair",
       "legacyKey": "outdoor-100",
-      "code": "1051 - 1060",
-      "name": "Chair 1051 - 1060",
+      "code": "PF-100",
+      "name": "PF-100 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -5347,8 +5347,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-101-chair",
       "legacyKey": "office-101",
-      "code": "1061 - 1070",
-      "name": "Chair 1061 - 1070",
+      "code": "PF-101",
+      "name": "PF-101 Meeting Chair",
       "categories": [
         "meeting-chairs",
         "dining-chairs",
@@ -5399,8 +5399,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-102-chair",
       "legacyKey": "dining-102",
-      "code": "1071 - 1080",
-      "name": "Chair 1071 - 1080",
+      "code": "PF-102",
+      "name": "PF-102 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -5450,8 +5450,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-103-chair",
       "legacyKey": "bar-103",
-      "code": "1081 - 1090",
-      "name": "Chair 1081 - 1090",
+      "code": "PF-103",
+      "name": "PF-103 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -5501,8 +5501,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-104-chair",
       "legacyKey": "booth-104",
-      "code": "1091 - 1100",
-      "name": "Chair 1091 - 1100",
+      "code": "PF-104",
+      "name": "PF-104 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -5552,8 +5552,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-105-chair",
       "legacyKey": "tables-105",
-      "code": "1101 - 1110",
-      "name": "Chair 1101 - 1110",
+      "code": "PF-105",
+      "name": "PF-105 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -5604,8 +5604,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-106-chair",
       "legacyKey": "commercial-106",
-      "code": "1111 - 1120",
-      "name": "Chair 1111 - 1120",
+      "code": "PF-106",
+      "name": "PF-106 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -5654,8 +5654,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-107-chair",
       "legacyKey": "outdoor-107",
-      "code": "1121 - 1130",
-      "name": "Chair 1121 - 1130",
+      "code": "PF-107",
+      "name": "PF-107 Outdoor Chair",
       "categories": [],
       "productType": "Outdoor",
       "location": "Outdoor",
@@ -5686,8 +5686,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-108-chair",
       "legacyKey": "office-108",
-      "code": "1131 - 1140",
-      "name": "Chair 1131 - 1140",
+      "code": "PF-108",
+      "name": "PF-108 Office Chair",
       "categories": [],
       "productType": "Office",
       "location": "Indoor",
@@ -5718,8 +5718,8 @@ window.PACTFORM_DATA = {
     {
       "id": "dining-109-chair",
       "legacyKey": "dining-109",
-      "code": "1141 - 1150",
-      "name": "Chair 1141 - 1150",
+      "code": "PF-109",
+      "name": "PF-109 Dining Chair",
       "categories": [],
       "productType": "Dining Chairs",
       "location": "Covered Outdoor",
@@ -5753,8 +5753,8 @@ window.PACTFORM_DATA = {
     {
       "id": "bar-110-chair",
       "legacyKey": "bar-110",
-      "code": "1151 - 1160",
-      "name": "Chair 1151 - 1160",
+      "code": "PF-110",
+      "name": "PF-110 Bar Stool",
       "categories": [],
       "productType": "Bar Stools",
       "location": "Indoor",
@@ -5788,8 +5788,8 @@ window.PACTFORM_DATA = {
     {
       "id": "booth-111-chair",
       "legacyKey": "booth-111",
-      "code": "1161 - 1170",
-      "name": "Chair 1161 - 1170",
+      "code": "PF-111",
+      "name": "PF-111 Booth Seating",
       "categories": [],
       "productType": "Booth Seating",
       "location": "Covered Outdoor",
@@ -5821,8 +5821,8 @@ window.PACTFORM_DATA = {
     {
       "id": "tables-112-chair",
       "legacyKey": "tables-112",
-      "code": "1171 - 1180",
-      "name": "Chair 1171 - 1180",
+      "code": "PF-112",
+      "name": "PF-112 Contract Table",
       "categories": [],
       "productType": "Tables",
       "location": "Indoor",
@@ -5853,8 +5853,8 @@ window.PACTFORM_DATA = {
     {
       "id": "commercial-113-chair",
       "legacyKey": "commercial-113",
-      "code": "1181 - 1190",
-      "name": "Chair 1181 - 1190",
+      "code": "PF-113",
+      "name": "PF-113 Lounge Chair",
       "categories": [],
       "productType": "Lounge Chairs & Armchairs",
       "location": "Indoor",
@@ -5891,8 +5891,8 @@ window.PACTFORM_DATA = {
     {
       "id": "outdoor-114-chair",
       "legacyKey": "outdoor-114",
-      "code": "1191 - 1200",
-      "name": "Chair 1191 - 1200",
+      "code": "PF-114",
+      "name": "PF-114 Outdoor Chair",
       "categories": [],
       "productType": "Outdoor",
       "location": "Outdoor",
@@ -5923,8 +5923,8 @@ window.PACTFORM_DATA = {
     {
       "id": "office-115-chair",
       "legacyKey": "office-115",
-      "code": "1201 - 1210",
-      "name": "Chair 1201 - 1210",
+      "code": "PF-115",
+      "name": "PF-115 Office Chair",
       "categories": [],
       "productType": "Office",
       "location": "Indoor",
@@ -5955,8 +5955,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-119",
       "legacyKey": "chair-119",
-      "code": "119",
-      "name": "Chair 119",
+      "code": "PF-116",
+      "name": "PF-116 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6007,8 +6007,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-120",
       "legacyKey": "chair-120",
-      "code": "120",
-      "name": "Chair 120",
+      "code": "PF-117",
+      "name": "PF-117 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -6056,8 +6056,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-121",
       "legacyKey": "chair-121",
-      "code": "121",
-      "name": "Chair 121",
+      "code": "PF-118",
+      "name": "PF-118 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6107,8 +6107,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-122",
       "legacyKey": "chair-122",
-      "code": "122",
-      "name": "Chair 122",
+      "code": "PF-119",
+      "name": "PF-119 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6159,8 +6159,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-123",
       "legacyKey": "chair-123",
-      "code": "123",
-      "name": "Chair 123",
+      "code": "PF-120",
+      "name": "PF-120 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -6204,8 +6204,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-124",
       "legacyKey": "chair-124",
-      "code": "124",
-      "name": "Chair 124",
+      "code": "PF-121",
+      "name": "PF-121 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6255,8 +6255,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-125",
       "legacyKey": "chair-125",
-      "code": "125",
-      "name": "Chair 125",
+      "code": "PF-122",
+      "name": "PF-122 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -6306,8 +6306,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-126",
       "legacyKey": "chair-126",
-      "code": "126",
-      "name": "Chair 126",
+      "code": "PF-123",
+      "name": "PF-123 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -6355,8 +6355,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-127",
       "legacyKey": "chair-127",
-      "code": "127",
-      "name": "Chair 127",
+      "code": "PF-124",
+      "name": "PF-124 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -6404,8 +6404,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-128",
       "legacyKey": "chair-128",
-      "code": "128",
-      "name": "Chair 128",
+      "code": "PF-125",
+      "name": "PF-125 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -6453,8 +6453,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-129",
       "legacyKey": "chair-129",
-      "code": "129",
-      "name": "Chair 129",
+      "code": "PF-126",
+      "name": "PF-126 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6506,8 +6506,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-130",
       "legacyKey": "chair-130",
-      "code": "130",
-      "name": "Chair 130",
+      "code": "PF-127",
+      "name": "PF-127 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6558,8 +6558,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-131",
       "legacyKey": "chair-131",
-      "code": "131",
-      "name": "Chair 131",
+      "code": "PF-128",
+      "name": "PF-128 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -6610,8 +6610,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-132",
       "legacyKey": "chair-132",
-      "code": "132",
-      "name": "Chair 132",
+      "code": "PF-129",
+      "name": "PF-129 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -6659,8 +6659,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-133",
       "legacyKey": "chair-133",
-      "code": "133",
-      "name": "Chair 133",
+      "code": "PF-130",
+      "name": "PF-130 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6710,8 +6710,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-134",
       "legacyKey": "chair-134",
-      "code": "134",
-      "name": "Chair 134",
+      "code": "PF-131",
+      "name": "PF-131 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6762,8 +6762,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-135",
       "legacyKey": "chair-135",
-      "code": "135",
-      "name": "Chair 135",
+      "code": "PF-132",
+      "name": "PF-132 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -6810,8 +6810,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-136",
       "legacyKey": "chair-136",
-      "code": "136",
-      "name": "Chair 136",
+      "code": "PF-133",
+      "name": "PF-133 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -6859,8 +6859,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-137",
       "legacyKey": "chair-137",
-      "code": "137",
-      "name": "Chair 137",
+      "code": "PF-134",
+      "name": "PF-134 Meeting Chair",
       "categories": [
         "meeting-chairs",
         "dining-chairs",
@@ -6910,8 +6910,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-138",
       "legacyKey": "chair-138",
-      "code": "138",
-      "name": "Chair 138",
+      "code": "PF-135",
+      "name": "PF-135 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -6961,8 +6961,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-139",
       "legacyKey": "chair-139",
-      "code": "139",
-      "name": "Chair 139",
+      "code": "PF-136",
+      "name": "PF-136 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7012,8 +7012,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-140",
       "legacyKey": "chair-140",
-      "code": "140",
-      "name": "Chair 140",
+      "code": "PF-137",
+      "name": "PF-137 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -7061,8 +7061,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-141",
       "legacyKey": "chair-141",
-      "code": "141",
-      "name": "Chair 141",
+      "code": "PF-138",
+      "name": "PF-138 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -7110,8 +7110,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-142",
       "legacyKey": "chair-142",
-      "code": "142",
-      "name": "Chair 142",
+      "code": "PF-139",
+      "name": "PF-139 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7160,8 +7160,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-143",
       "legacyKey": "chair-143",
-      "code": "143",
-      "name": "Chair 143",
+      "code": "PF-140",
+      "name": "PF-140 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7211,8 +7211,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-144",
       "legacyKey": "chair-144",
-      "code": "144",
-      "name": "Chair 144",
+      "code": "PF-141",
+      "name": "PF-141 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -7260,8 +7260,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-145",
       "legacyKey": "chair-145",
-      "code": "145",
-      "name": "Chair 145",
+      "code": "PF-142",
+      "name": "PF-142 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7311,8 +7311,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-146",
       "legacyKey": "chair-146",
-      "code": "146",
-      "name": "Chair 146",
+      "code": "PF-143",
+      "name": "PF-143 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7362,8 +7362,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-147",
       "legacyKey": "chair-147",
-      "code": "147",
-      "name": "Chair 147",
+      "code": "PF-144",
+      "name": "PF-144 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7413,8 +7413,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-148",
       "legacyKey": "chair-148",
-      "code": "148",
-      "name": "Chair 148",
+      "code": "PF-145",
+      "name": "PF-145 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7464,8 +7464,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-149",
       "legacyKey": "chair-149",
-      "code": "149",
-      "name": "Chair 149",
+      "code": "PF-146",
+      "name": "PF-146 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7515,8 +7515,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-150",
       "legacyKey": "chair-150",
-      "code": "150",
-      "name": "Chair 150",
+      "code": "PF-147",
+      "name": "PF-147 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7566,8 +7566,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-151",
       "legacyKey": "chair-151",
-      "code": "151",
-      "name": "Chair 151",
+      "code": "PF-148",
+      "name": "PF-148 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7617,8 +7617,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-152",
       "legacyKey": "chair-152",
-      "code": "152",
-      "name": "Chair 152",
+      "code": "PF-149",
+      "name": "PF-149 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -7666,8 +7666,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-153",
       "legacyKey": "chair-153",
-      "code": "153",
-      "name": "Chair 153",
+      "code": "PF-150",
+      "name": "PF-150 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -7715,8 +7715,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-154",
       "legacyKey": "chair-154",
-      "code": "154",
-      "name": "Chair 154",
+      "code": "PF-151",
+      "name": "PF-151 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7766,8 +7766,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-155",
       "legacyKey": "chair-155",
-      "code": "155",
-      "name": "Chair 155",
+      "code": "PF-152",
+      "name": "PF-152 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -7815,8 +7815,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-156",
       "legacyKey": "chair-156",
-      "code": "156",
-      "name": "Chair 156",
+      "code": "PF-153",
+      "name": "PF-153 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7866,8 +7866,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-157",
       "legacyKey": "chair-157",
-      "code": "157",
-      "name": "Chair 157",
+      "code": "PF-154",
+      "name": "PF-154 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7917,8 +7917,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-158",
       "legacyKey": "chair-158",
-      "code": "158",
-      "name": "Chair 158",
+      "code": "PF-155",
+      "name": "PF-155 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -7968,8 +7968,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-159",
       "legacyKey": "chair-159",
-      "code": "159",
-      "name": "Chair 159",
+      "code": "PF-156",
+      "name": "PF-156 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -8019,8 +8019,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-160",
       "legacyKey": "chair-160",
-      "code": "160",
-      "name": "Chair 160",
+      "code": "PF-157",
+      "name": "PF-157 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -8070,8 +8070,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-161",
       "legacyKey": "chair-161",
-      "code": "161",
-      "name": "Chair 161",
+      "code": "PF-158",
+      "name": "PF-158 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8119,8 +8119,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-162",
       "legacyKey": "chair-162",
-      "code": "162",
-      "name": "Chair 162",
+      "code": "PF-159",
+      "name": "PF-159 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8168,8 +8168,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-163",
       "legacyKey": "chair-163",
-      "code": "163",
-      "name": "Chair 163",
+      "code": "PF-160",
+      "name": "PF-160 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -8218,8 +8218,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-164",
       "legacyKey": "chair-164",
-      "code": "164",
-      "name": "Chair 164",
+      "code": "PF-161",
+      "name": "PF-161 Lounge Chair",
       "categories": [
         "lounge-chairs",
         "commercial",
@@ -8267,8 +8267,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-165",
       "legacyKey": "chair-165",
-      "code": "165",
-      "name": "Chair 165",
+      "code": "PF-162",
+      "name": "PF-162 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8315,8 +8315,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-166",
       "legacyKey": "chair-166",
-      "code": "166",
-      "name": "Chair 166",
+      "code": "PF-163",
+      "name": "PF-163 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8363,8 +8363,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-167",
       "legacyKey": "chair-167",
-      "code": "167",
-      "name": "Chair 167",
+      "code": "PF-164",
+      "name": "PF-164 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8413,8 +8413,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-168",
       "legacyKey": "chair-168",
-      "code": "168",
-      "name": "Chair 168",
+      "code": "PF-165",
+      "name": "PF-165 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8462,8 +8462,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-169",
       "legacyKey": "chair-169",
-      "code": "169",
-      "name": "Chair 169",
+      "code": "PF-166",
+      "name": "PF-166 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -8510,8 +8510,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-170",
       "legacyKey": "chair-170",
-      "code": "170",
-      "name": "Chair 170",
+      "code": "PF-167",
+      "name": "PF-167 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -8559,8 +8559,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-171",
       "legacyKey": "chair-171",
-      "code": "171",
-      "name": "Chair 171",
+      "code": "PF-168",
+      "name": "PF-168 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -8607,8 +8607,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-172",
       "legacyKey": "chair-172",
-      "code": "172",
-      "name": "Chair 172",
+      "code": "PF-169",
+      "name": "PF-169 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -8656,8 +8656,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-173",
       "legacyKey": "chair-173",
-      "code": "173",
-      "name": "Chair 173",
+      "code": "PF-170",
+      "name": "PF-170 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -8705,8 +8705,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-174",
       "legacyKey": "chair-174",
-      "code": "174",
-      "name": "Chair 174",
+      "code": "PF-171",
+      "name": "PF-171 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -8750,8 +8750,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-175",
       "legacyKey": "chair-175",
-      "code": "175",
-      "name": "Chair 175",
+      "code": "PF-172",
+      "name": "PF-172 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -8799,8 +8799,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-176",
       "legacyKey": "chair-176",
-      "code": "176",
-      "name": "Chair 176",
+      "code": "PF-173",
+      "name": "PF-173 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -8849,8 +8849,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-177",
       "legacyKey": "chair-177",
-      "code": "177",
-      "name": "Chair 177",
+      "code": "PF-174",
+      "name": "PF-174 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8898,8 +8898,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-178",
       "legacyKey": "chair-178",
-      "code": "178",
-      "name": "Chair 178",
+      "code": "PF-175",
+      "name": "PF-175 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8946,8 +8946,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-179",
       "legacyKey": "chair-179",
-      "code": "179",
-      "name": "Chair 179",
+      "code": "PF-176",
+      "name": "PF-176 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -8996,8 +8996,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-180",
       "legacyKey": "chair-180",
-      "code": "180",
-      "name": "Chair 180",
+      "code": "PF-177",
+      "name": "PF-177 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9045,8 +9045,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-181",
       "legacyKey": "chair-181",
-      "code": "181",
-      "name": "Chair 181",
+      "code": "PF-178",
+      "name": "PF-178 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9094,8 +9094,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-182",
       "legacyKey": "chair-182",
-      "code": "182",
-      "name": "Chair 182",
+      "code": "PF-179",
+      "name": "PF-179 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9143,8 +9143,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-183",
       "legacyKey": "chair-183",
-      "code": "183",
-      "name": "Chair 183",
+      "code": "PF-180",
+      "name": "PF-180 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9192,8 +9192,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-184",
       "legacyKey": "chair-184",
-      "code": "184",
-      "name": "Chair 184",
+      "code": "PF-181",
+      "name": "PF-181 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9241,8 +9241,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-185",
       "legacyKey": "chair-185",
-      "code": "185",
-      "name": "Chair 185",
+      "code": "PF-182",
+      "name": "PF-182 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9290,8 +9290,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-186",
       "legacyKey": "chair-186",
-      "code": "186",
-      "name": "Chair 186",
+      "code": "PF-183",
+      "name": "PF-183 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -9339,8 +9339,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-187",
       "legacyKey": "chair-187",
-      "code": "187",
-      "name": "Chair 187",
+      "code": "PF-184",
+      "name": "PF-184 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -9389,8 +9389,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-188",
       "legacyKey": "chair-188",
-      "code": "188",
-      "name": "Chair 188",
+      "code": "PF-185",
+      "name": "PF-185 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -9438,8 +9438,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-189",
       "legacyKey": "chair-189",
-      "code": "189",
-      "name": "Chair 189",
+      "code": "PF-186",
+      "name": "PF-186 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -9490,8 +9490,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-190",
       "legacyKey": "chair-190",
-      "code": "190",
-      "name": "Chair 190",
+      "code": "PF-187",
+      "name": "PF-187 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -9541,8 +9541,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-191",
       "legacyKey": "chair-191",
-      "code": "191",
-      "name": "Chair 191",
+      "code": "PF-188",
+      "name": "PF-188 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9590,8 +9590,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-192",
       "legacyKey": "chair-192",
-      "code": "192",
-      "name": "Chair 192",
+      "code": "PF-189",
+      "name": "PF-189 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9639,8 +9639,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-193",
       "legacyKey": "chair-193",
-      "code": "193",
-      "name": "Chair 193",
+      "code": "PF-190",
+      "name": "PF-190 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9688,8 +9688,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-194",
       "legacyKey": "chair-194",
-      "code": "194",
-      "name": "Chair 194",
+      "code": "PF-191",
+      "name": "PF-191 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9737,8 +9737,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-195",
       "legacyKey": "chair-195",
-      "code": "195",
-      "name": "Chair 195",
+      "code": "PF-192",
+      "name": "PF-192 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial",
@@ -9786,8 +9786,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-196",
       "legacyKey": "chair-196",
-      "code": "196",
-      "name": "Chair 196",
+      "code": "PF-193",
+      "name": "PF-193 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -9835,8 +9835,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-197",
       "legacyKey": "chair-197",
-      "code": "197",
-      "name": "Chair 197",
+      "code": "PF-194",
+      "name": "PF-194 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -9882,8 +9882,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-198",
       "legacyKey": "chair-198",
-      "code": "198",
-      "name": "Chair 198",
+      "code": "PF-195",
+      "name": "PF-195 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -9930,8 +9930,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-199",
       "legacyKey": "chair-199",
-      "code": "199",
-      "name": "Chair 199",
+      "code": "PF-196",
+      "name": "PF-196 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial",
@@ -9982,8 +9982,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-200",
       "legacyKey": "chair-200",
-      "code": "200",
-      "name": "Chair 200",
+      "code": "PF-197",
+      "name": "PF-197 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -10029,8 +10029,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-201",
       "legacyKey": "chair-201",
-      "code": "201",
-      "name": "Chair 201",
+      "code": "PF-198",
+      "name": "PF-198 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -10076,8 +10076,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-202",
       "legacyKey": "chair-202",
-      "code": "202",
-      "name": "Chair 202",
+      "code": "PF-199",
+      "name": "PF-199 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -10124,8 +10124,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-203",
       "legacyKey": "chair-203",
-      "code": "203",
-      "name": "Chair 203",
+      "code": "PF-200",
+      "name": "PF-200 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -10169,8 +10169,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-204",
       "legacyKey": "chair-204",
-      "code": "204",
-      "name": "Chair 204",
+      "code": "PF-201",
+      "name": "PF-201 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -10219,8 +10219,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-205",
       "legacyKey": "chair-205",
-      "code": "205",
-      "name": "Chair 205",
+      "code": "PF-202",
+      "name": "PF-202 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -10268,8 +10268,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-206",
       "legacyKey": "chair-206",
-      "code": "206",
-      "name": "Chair 206",
+      "code": "PF-203",
+      "name": "PF-203 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -10317,8 +10317,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-207",
       "legacyKey": "chair-207",
-      "code": "207",
-      "name": "Chair 207",
+      "code": "PF-204",
+      "name": "PF-204 Bar Stool",
       "categories": [
         "bar-stools",
         "commercial"
@@ -10365,8 +10365,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-208",
       "legacyKey": "chair-208",
-      "code": "208",
-      "name": "Chair 208",
+      "code": "PF-205",
+      "name": "PF-205 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10416,8 +10416,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-209",
       "legacyKey": "chair-209",
-      "code": "209",
-      "name": "Chair 209",
+      "code": "PF-206",
+      "name": "PF-206 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10468,8 +10468,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-210",
       "legacyKey": "chair-210",
-      "code": "210",
-      "name": "Chair 210",
+      "code": "PF-207",
+      "name": "PF-207 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10519,8 +10519,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-211",
       "legacyKey": "chair-211",
-      "code": "211",
-      "name": "Chair 211",
+      "code": "PF-208",
+      "name": "PF-208 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10570,8 +10570,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-212",
       "legacyKey": "chair-212",
-      "code": "212",
-      "name": "Chair 212",
+      "code": "PF-209",
+      "name": "PF-209 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10621,8 +10621,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-213",
       "legacyKey": "chair-213",
-      "code": "213",
-      "name": "Chair 213",
+      "code": "PF-210",
+      "name": "PF-210 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -10670,8 +10670,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-214",
       "legacyKey": "chair-214",
-      "code": "214",
-      "name": "Chair 214",
+      "code": "PF-211",
+      "name": "PF-211 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10721,8 +10721,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-215",
       "legacyKey": "chair-215",
-      "code": "215",
-      "name": "Chair 215",
+      "code": "PF-212",
+      "name": "PF-212 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10773,8 +10773,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-216",
       "legacyKey": "chair-216",
-      "code": "216",
-      "name": "Chair 216",
+      "code": "PF-213",
+      "name": "PF-213 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10824,8 +10824,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-217",
       "legacyKey": "chair-217",
-      "code": "217",
-      "name": "Chair 217",
+      "code": "PF-214",
+      "name": "PF-214 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -10872,8 +10872,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-218",
       "legacyKey": "chair-218",
-      "code": "218",
-      "name": "Chair 218",
+      "code": "PF-215",
+      "name": "PF-215 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10923,8 +10923,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-219",
       "legacyKey": "chair-219",
-      "code": "219",
-      "name": "Chair 219",
+      "code": "PF-216",
+      "name": "PF-216 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -10970,8 +10970,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-220",
       "legacyKey": "chair-220",
-      "code": "220",
-      "name": "Chair 220",
+      "code": "PF-217",
+      "name": "PF-217 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11021,8 +11021,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-221",
       "legacyKey": "chair-221",
-      "code": "221",
-      "name": "Chair 221",
+      "code": "PF-218",
+      "name": "PF-218 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11072,8 +11072,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-222",
       "legacyKey": "chair-222",
-      "code": "222",
-      "name": "Chair 222",
+      "code": "PF-219",
+      "name": "PF-219 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11123,8 +11123,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-223",
       "legacyKey": "chair-223",
-      "code": "223",
-      "name": "Chair 223",
+      "code": "PF-220",
+      "name": "PF-220 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -11171,8 +11171,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-224",
       "legacyKey": "chair-224",
-      "code": "224",
-      "name": "Chair 224",
+      "code": "PF-221",
+      "name": "PF-221 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11222,8 +11222,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-225",
       "legacyKey": "chair-225",
-      "code": "225",
-      "name": "Chair 225",
+      "code": "PF-222",
+      "name": "PF-222 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11273,8 +11273,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-226",
       "legacyKey": "chair-226",
-      "code": "226",
-      "name": "Chair 226",
+      "code": "PF-223",
+      "name": "PF-223 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11324,8 +11324,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-227",
       "legacyKey": "chair-227",
-      "code": "227",
-      "name": "Chair 227",
+      "code": "PF-224",
+      "name": "PF-224 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -11375,8 +11375,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-228",
       "legacyKey": "chair-228",
-      "code": "228",
-      "name": "Chair 228",
+      "code": "PF-225",
+      "name": "PF-225 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11427,8 +11427,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-229",
       "legacyKey": "chair-229",
-      "code": "229",
-      "name": "Chair 229",
+      "code": "PF-226",
+      "name": "PF-226 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11478,8 +11478,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-230",
       "legacyKey": "chair-230",
-      "code": "230",
-      "name": "Chair 230",
+      "code": "PF-227",
+      "name": "PF-227 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11530,8 +11530,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-231",
       "legacyKey": "chair-231",
-      "code": "231",
-      "name": "Chair 231",
+      "code": "PF-228",
+      "name": "PF-228 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11581,8 +11581,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-232",
       "legacyKey": "chair-232",
-      "code": "232",
-      "name": "Chair 232",
+      "code": "PF-229",
+      "name": "PF-229 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11632,8 +11632,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-233",
       "legacyKey": "chair-233",
-      "code": "233",
-      "name": "Chair 233",
+      "code": "PF-230",
+      "name": "PF-230 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11683,8 +11683,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-234",
       "legacyKey": "chair-234",
-      "code": "234",
-      "name": "Chair 234",
+      "code": "PF-231",
+      "name": "PF-231 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11734,8 +11734,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-235",
       "legacyKey": "chair-235",
-      "code": "235",
-      "name": "Chair 235",
+      "code": "PF-232",
+      "name": "PF-232 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11785,8 +11785,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-236",
       "legacyKey": "chair-236",
-      "code": "236",
-      "name": "Chair 236",
+      "code": "PF-233",
+      "name": "PF-233 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11835,8 +11835,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-237",
       "legacyKey": "chair-237",
-      "code": "237",
-      "name": "Chair 237",
+      "code": "PF-234",
+      "name": "PF-234 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -11886,8 +11886,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-238",
       "legacyKey": "chair-238",
-      "code": "238",
-      "name": "Chair 238",
+      "code": "PF-235",
+      "name": "PF-235 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -11937,8 +11937,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-239",
       "legacyKey": "chair-239",
-      "code": "239",
-      "name": "Chair 239",
+      "code": "PF-236",
+      "name": "PF-236 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -11988,8 +11988,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-240",
       "legacyKey": "chair-240",
-      "code": "240",
-      "name": "Chair 240",
+      "code": "PF-237",
+      "name": "PF-237 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -12039,8 +12039,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-241",
       "legacyKey": "chair-241",
-      "code": "241",
-      "name": "Chair 241",
+      "code": "PF-238",
+      "name": "PF-238 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -12089,8 +12089,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-242",
       "legacyKey": "chair-242",
-      "code": "242",
-      "name": "Chair 242",
+      "code": "PF-239",
+      "name": "PF-239 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -12141,8 +12141,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-243",
       "legacyKey": "chair-243",
-      "code": "243",
-      "name": "Chair 243",
+      "code": "PF-240",
+      "name": "PF-240 Dining Chair",
       "categories": [
         "dining-chairs",
         "commercial"
@@ -12191,8 +12191,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-244",
       "legacyKey": "chair-244",
-      "code": "244",
-      "name": "Chair 244",
+      "code": "PF-241",
+      "name": "PF-241 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12242,8 +12242,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-245",
       "legacyKey": "chair-245",
-      "code": "245",
-      "name": "Chair 245",
+      "code": "PF-242",
+      "name": "PF-242 Dining Chair",
       "categories": [
         "dining-chairs",
         "lounge-chairs",
@@ -12294,8 +12294,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-246",
       "legacyKey": "chair-246",
-      "code": "246",
-      "name": "Chair 246",
+      "code": "PF-243",
+      "name": "PF-243 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12345,8 +12345,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-247",
       "legacyKey": "chair-247",
-      "code": "247",
-      "name": "Chair 247",
+      "code": "PF-244",
+      "name": "PF-244 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12396,8 +12396,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-248",
       "legacyKey": "chair-248",
-      "code": "248",
-      "name": "Chair 248",
+      "code": "PF-245",
+      "name": "PF-245 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12448,8 +12448,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-249",
       "legacyKey": "chair-249",
-      "code": "249",
-      "name": "Chair 249",
+      "code": "PF-246",
+      "name": "PF-246 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12499,8 +12499,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-250",
       "legacyKey": "chair-250",
-      "code": "250",
-      "name": "Chair 250",
+      "code": "PF-247",
+      "name": "PF-247 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12550,8 +12550,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-251",
       "legacyKey": "chair-251",
-      "code": "251",
-      "name": "Chair 251",
+      "code": "PF-248",
+      "name": "PF-248 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12601,8 +12601,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-252",
       "legacyKey": "chair-252",
-      "code": "252",
-      "name": "Chair 252",
+      "code": "PF-249",
+      "name": "PF-249 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12653,8 +12653,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-253",
       "legacyKey": "chair-253",
-      "code": "253",
-      "name": "Chair 253",
+      "code": "PF-250",
+      "name": "PF-250 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12705,8 +12705,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-254",
       "legacyKey": "chair-254",
-      "code": "254",
-      "name": "Chair 254",
+      "code": "PF-251",
+      "name": "PF-251 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
@@ -12753,8 +12753,8 @@ window.PACTFORM_DATA = {
     {
       "id": "chair-255",
       "legacyKey": "chair-255",
-      "code": "255",
-      "name": "Chair 255",
+      "code": "PF-252",
+      "name": "PF-252 Dining Chair",
       "categories": [
         "dining-chairs",
         "meeting-chairs",
