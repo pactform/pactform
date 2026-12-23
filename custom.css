@@ -23,8 +23,8 @@ html {
 /* Shared Asymmetric Editorial Section Header */
 .custom-section-head {
     display: grid;
-    grid-template-columns: 0.32fr 0.68fr;
-    gap: 40px;
+    grid-template-columns: 1fr;
+    gap: 24px;
     align-items: start;
     margin-bottom: 48px;
 }
@@ -461,8 +461,8 @@ html {
 
 .cta-box {
     display: grid;
-    grid-template-columns: 0.32fr 0.68fr;
-    gap: 40px;
+    grid-template-columns: 1fr;
+    gap: 24px;
     align-items: start;
     padding: 60px 56px;
     background: var(--black);

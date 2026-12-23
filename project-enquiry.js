@@ -36,7 +36,6 @@
             '<div class="updates-modal enquiry-modal hidden" id="enquiry-modal" role="dialog" aria-modal="true" aria-labelledby="enquiry-modal-title">' +
                 '<div class="updates-modal-header">' +
                     '<div>' +
-                        '<span class="updates-eyebrow" id="enquiry-eyebrow">PROJECT ENQUIRY</span>' +
                         '<h3 id="enquiry-modal-title">Submit Your Project Brief or BOQ</h3>' +
                     '</div>' +
                     '<button type="button" class="close-btn" id="close-enquiry-btn" aria-label="Close">&times;</button>' +
@@ -217,15 +216,15 @@
             form.classList.remove('hidden');
             successEl.classList.add('hidden');
             if (cfg.mode === 'custom') {
-                eyebrowEl.textContent = 'CUSTOM SPECIFICATION';
+                if (eyebrowEl) eyebrowEl.textContent = 'CUSTOM SPECIFICATION';
                 titleEl.textContent = 'Send Your Custom Spec Sheet';
                 typeEl.value = 'Custom Piece / Spec Sheet';
             } else if (cfg.mode === 'sales') {
-                eyebrowEl.textContent = 'CONTACT SALES';
+                if (eyebrowEl) eyebrowEl.textContent = 'CONTACT SALES';
                 titleEl.textContent = 'Discuss Your Project With Pactform';
                 typeEl.value = 'General Sales Enquiry';
             } else {
-                eyebrowEl.textContent = 'PROJECT ENQUIRY';
+                if (eyebrowEl) eyebrowEl.textContent = 'PROJECT ENQUIRY';
                 titleEl.textContent = 'Submit Your Project Brief or BOQ';
                 typeEl.value = 'Project / BOQ Submission';
             }

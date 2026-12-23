@@ -137,7 +137,6 @@
 
                 <!-- Honest Empty State (0 items in category or 0 filter matches) -->
                 <div class="cat-empty-state hidden" id="empty-state">
-                    <span class="cat-empty-eyebrow" id="empty-eyebrow">Catalogue</span>
                     <h2 class="cat-empty-title" id="empty-title"></h2>
                     <p class="cat-empty-body" id="empty-body"></p>
                     <div class="cat-empty-actions" id="empty-actions"></div>
@@ -473,7 +472,7 @@
                     loadMoreWrap.classList.add('hidden');
 
                     emptyStateEl.classList.remove('hidden');
-                    emptyEyebrow.textContent = cat.name;
+                    if (emptyEyebrow) emptyEyebrow.textContent = cat.name;
                     emptyTitle.textContent = 'Catalogue pieces for ' + cat.name + ' are being prepared.';
                     emptyBody.textContent = 'We do not have individual ' + cat.name.toLowerCase() + ' listed online yet. Explore our other categories or share your project brief and we will recommend or develop pieces to specification.';
                     emptyActions.innerHTML =
@@ -507,7 +506,7 @@
                     gridEl.innerHTML = '';
                     loadMoreWrap.classList.add('hidden');
                     emptyStateEl.classList.remove('hidden');
-                    emptyEyebrow.textContent = 'No matches';
+                    if (emptyEyebrow) emptyEyebrow.textContent = 'No matches';
                     emptyTitle.textContent = 'No pieces match your current selection.';
                     emptyBody.textContent = 'Try clearing one or more filters or adjusting your search keywords to see all available pieces in ' + cat.name + '.';
                     emptyActions.innerHTML = '<button type="button" class="btn btn-primary" id="empty-reset-btn">Clear filters &amp; search</button>';

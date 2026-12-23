@@ -37,7 +37,6 @@
             '<div class="updates-modal hidden" id="updates-modal" role="dialog" aria-modal="true" aria-labelledby="updates-modal-title">' +
                 '<div class="updates-modal-header">' +
                     '<div>' +
-                        '<span class="updates-eyebrow">PRODUCT UPDATES</span>' +
                         '<h3 id="updates-modal-title">New pieces, directly to your inbox.</h3>' +
                     '</div>' +
                     '<button type="button" class="close-btn" id="close-updates-btn" aria-label="Close">&times;</button>' +
