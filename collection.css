@@ -99,13 +99,12 @@ body.collections-directory-page .col-band .scroll-reveal {
 /* ---------- Sticky Category Anchor Bar ---------- */
 .col-sticky-bar {
     position: sticky;
-    top: 96px;
+    top: 118px;
     z-index: 35;
     background-color: rgba(255, 255, 255, 0.96);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    border-top: 1px solid var(--col-hairline);
-    border-bottom: 1px solid var(--col-hairline);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
 }
 
 .col-intro-nav {
@@ -173,12 +172,10 @@ body.collections-directory-page .col-band .scroll-reveal {
 
 .col-band-warm {
     background-color: var(--col-surface-warm);
-    border-bottom: 1px solid var(--col-hairline);
 }
 
 .col-band-white {
     background-color: var(--col-surface-white);
-    border-bottom: 1px solid var(--col-hairline);
 }
 
 .col-section-head {
@@ -186,9 +183,7 @@ body.collections-directory-page .col-band .scroll-reveal {
     justify-content: space-between;
     align-items: flex-end;
     gap: 24px;
-    padding-bottom: 20px;
     margin-bottom: clamp(26px, 3.2vw, 38px);
-    border-bottom: 1px solid var(--col-hairline-strong);
 }
 
 .col-section-title-wrap {
@@ -310,15 +305,8 @@ body.collections-directory-page .col-band .scroll-reveal {
     align-items: flex-start;
     justify-content: space-between;
     gap: 14px;
-    padding: 16px 0 15px;
-    border-bottom: 1px solid var(--col-hairline);
+    padding: 16px 0 6px;
     flex: 1 1 auto;
-    transition: border-color 0.22s ease;
-}
-
-.col-tile:hover .col-tile-meta,
-.col-tile:focus-visible .col-tile-meta {
-    border-bottom-color: var(--col-ink);
 }
 
 .col-tile-text {
@@ -404,14 +392,7 @@ body.collections-directory-page .col-band .scroll-reveal {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 22px 0 16px;
-    border-top: 1px solid var(--col-hairline-strong);
-    border-bottom: 1px solid var(--col-hairline);
-    transition: border-bottom-color 0.25s ease;
-}
-
-.storage-feature:hover .storage-feature-copy {
-    border-bottom-color: var(--col-ink);
+    padding: 16px 0 8px;
 }
 
 .storage-feature-title {
@@ -475,8 +456,6 @@ body.collections-directory-page .col-band .scroll-reveal {
     grid-template-columns: 1fr 1.2fr;
     gap: 28px 56px;
     align-items: start;
-    padding-top: 28px;
-    border-top: 1px solid var(--col-hairline-strong);
 }
 
 .col-custom-heading {
@@ -505,7 +484,7 @@ body.collections-directory-page .col-band .scroll-reveal {
 /* ---------- Responsive Breakpoints ---------- */
 @media (max-width: 960px) {
     .col-sticky-bar {
-        top: 90px;
+        top: 102px;
     }
 
     .col-cards-grid.is-cols-3,
@@ -530,7 +509,7 @@ body.collections-directory-page .col-band .scroll-reveal {
 
 @media (max-width: 720px) {
     .col-sticky-bar {
-        top: 86px;
+        top: 94px;
     }
 
     .col-section-head {
@@ -559,11 +538,23 @@ body.collections-directory-page .col-band .scroll-reveal {
 
 @media (max-width: 600px) {
     .col-sticky-bar {
-        top: 76px;
+        top: 91px;
+    }
+
+    .col-intro-nav {
+        gap: 6px;
+        padding: 10px 0;
+    }
+
+    .col-jump-link {
+        padding: 7px 11px;
+        gap: 5px;
+        font-size: 0.7rem;
+        letter-spacing: 0.05em;
     }
 
     .col-band {
-        scroll-margin-top: 144px;
+        scroll-margin-top: 156px;
     }
 
     .col-cards-grid,

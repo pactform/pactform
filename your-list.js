@@ -177,7 +177,7 @@
     function buildWhatsAppHref() {
         const waNum = (global.PACTFORM_WA_NUMBER && /^\d{7,16}$/.test(String(global.PACTFORM_WA_NUMBER).trim()))
             ? String(global.PACTFORM_WA_NUMBER).trim()
-            : '62xxxxxxxxxx';
+            : '8613660311316';
         if (!items.length) {
             return 'https://wa.me/' + encodeURIComponent(waNum) + '?text=' + encodeURIComponent('Hi Pactform, I would like to enquire about your furniture collection.');
         }

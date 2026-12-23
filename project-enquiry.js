@@ -27,7 +27,7 @@
 
     function getWaNumber() {
         const num = global.PACTFORM_WA_NUMBER && String(global.PACTFORM_WA_NUMBER).trim();
-        return (num && /^\d{7,16}$/.test(num)) ? num : '62xxxxxxxxxx';
+        return (num && /^\d{7,16}$/.test(num)) ? num : '8613660311316';
     }
 
     function buildModalMarkup() {
