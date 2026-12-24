@@ -6,7 +6,7 @@
 /* PACTFORM_DATA:BEGIN */
 window.PACTFORM_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-24T04:27:13.910Z",
+  "updatedAt": "2026-12-24T04:38:19.413Z",
   "categories": [
     {
       "slug": "commercial",
@@ -165,22 +165,6 @@ window.PACTFORM_DATA = {
       "intro": "",
       "aliases": [],
       "homeTitle": "",
-      "hidden": false,
-      "showOnHome": true
-    },
-    {
-      "slug": "workstations",
-      "name": "Workstations",
-      "group": "tables",
-      "image": "catalog-imports/soder-modular-workstation-system/foto1.webp",
-      "subtext": "Modular commercial workstations and desking systems engineered for modern workplaces.",
-      "intro": "Integrated cable management, durable worktops, and flexible multi-seat layouts.",
-      "aliases": [
-        "desks",
-        "office-desks",
-        "workstation"
-      ],
-      "homeTitle": "WORKSTATIONS",
       "hidden": false,
       "showOnHome": true
     }
@@ -12818,1294 +12802,9 @@ window.PACTFORM_DATA = {
       ]
     },
     {
-      "id": "soder-modular-workstation-system",
-      "legacyKey": "workstations",
-      "code": "PF-253",
-      "name": "Soder Modular Workstation System",
-      "categories": [
-        "workstations",
-        "office",
-        "commercial"
-      ],
-      "productType": "Workstations",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate"
-      ],
-      "styles": [
-        "Modern",
-        "Minimalist"
-      ],
-      "settings": [
-        "Office",
-        "Workplace"
-      ],
-      "features": [],
-      "desc": "Soder Modular Workstation System modular commercial workstation engineered for modern offices, collaborative teams, and integrated cable management.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate",
-      "goodFor": "Office, Workplace",
-      "images": [
-        "catalog-imports/soder-modular-workstation-system/foto1.webp",
-        "catalog-imports/soder-modular-workstation-system/foto2.webp",
-        "catalog-imports/soder-modular-workstation-system/foto3.webp",
-        "catalog-imports/soder-modular-workstation-system/foto4.webp",
-        "catalog-imports/soder-modular-workstation-system/foto5.webp",
-        "catalog-imports/soder-modular-workstation-system/foto6.webp",
-        "catalog-imports/soder-modular-workstation-system/foto7.webp",
-        "catalog-imports/soder-modular-workstation-system/foto8.webp",
-        "catalog-imports/soder-modular-workstation-system/foto9.webp",
-        "catalog-imports/soder-modular-workstation-system/foto10.webp",
-        "catalog-imports/soder-modular-workstation-system/foto11.webp",
-        "catalog-imports/soder-modular-workstation-system/foto12.webp",
-        "catalog-imports/soder-modular-workstation-system/foto13.webp",
-        "catalog-imports/soder-modular-workstation-system/foto14.webp",
-        "catalog-imports/soder-modular-workstation-system/foto15.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "pure40-workstation",
-      "legacyKey": "workstations",
-      "code": "PF-254",
-      "name": "Pure40 Workstation",
-      "categories": [
-        "workstations",
-        "office",
-        "commercial"
-      ],
-      "productType": "Workstations",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate"
-      ],
-      "styles": [
-        "Modern",
-        "Minimalist"
-      ],
-      "settings": [
-        "Office",
-        "Workplace"
-      ],
-      "features": [],
-      "desc": "Pure40 Workstation modular commercial workstation engineered for modern offices, collaborative teams, and integrated cable management.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate",
-      "goodFor": "Office, Workplace",
-      "images": [
-        "catalog-imports/pure40-workstation/foto1.webp",
-        "catalog-imports/pure40-workstation/foto2.webp",
-        "catalog-imports/pure40-workstation/foto3.webp",
-        "catalog-imports/pure40-workstation/foto4.webp",
-        "catalog-imports/pure40-workstation/foto5.webp",
-        "catalog-imports/pure40-workstation/foto6.webp",
-        "catalog-imports/pure40-workstation/foto7.webp",
-        "catalog-imports/pure40-workstation/foto8.webp",
-        "catalog-imports/pure40-workstation/foto9.webp",
-        "catalog-imports/pure40-workstation/foto10.webp",
-        "catalog-imports/pure40-workstation/foto11.webp",
-        "catalog-imports/pure40-workstation/foto12.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "tough-folding-table",
-      "legacyKey": "dining-tables",
-      "code": "PF-255",
-      "name": "Tough Folding Table",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Tough Folding Table commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/tough-folding-table/foto1.webp",
-        "catalog-imports/tough-folding-table/foto2.webp",
-        "catalog-imports/tough-folding-table/foto3.webp",
-        "catalog-imports/tough-folding-table/foto4.webp",
-        "catalog-imports/tough-folding-table/foto5.webp",
-        "catalog-imports/tough-folding-table/foto6.webp",
-        "catalog-imports/tough-folding-table/foto7.webp",
-        "catalog-imports/tough-folding-table/foto8.webp",
-        "catalog-imports/tough-folding-table/foto9.webp",
-        "catalog-imports/tough-folding-table/foto10.webp",
-        "catalog-imports/tough-folding-table/foto11.webp",
-        "catalog-imports/tough-folding-table/foto12.webp",
-        "catalog-imports/tough-folding-table/foto13.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "tough-sintered-stone-coffee-table",
-      "legacyKey": "coffee-tables",
-      "code": "PF-256",
-      "name": "Tough Sintered Stone Coffee Table",
-      "categories": [
-        "coffee-tables",
-        "side-tables",
-        "commercial",
-        "office"
-      ],
-      "productType": "Coffee Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Sintered Stone",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Minimalist"
-      ],
-      "settings": [
-        "Hotel",
-        "Lounge",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Tough Sintered Stone Coffee Table contract coffee table engineered for hotel lobbies, executive lounges, and commercial reception areas.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Sintered Stone, Timber",
-      "goodFor": "Hotel, Lounge, Office",
-      "images": [
-        "catalog-imports/tough-sintered-stone-coffee-table/foto1.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto2.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto3.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto4.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto5.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto6.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto7.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto8.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto9.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto10.webp",
-        "catalog-imports/tough-sintered-stone-coffee-table/foto11.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "tough-glass-top-table",
-      "legacyKey": "dining-tables",
-      "code": "PF-257",
-      "name": "Tough Glass Top Table",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Tough Glass Top Table commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/tough-glass-top-table/foto1.webp",
-        "catalog-imports/tough-glass-top-table/foto2.webp",
-        "catalog-imports/tough-glass-top-table/foto3.webp",
-        "catalog-imports/tough-glass-top-table/foto4.webp",
-        "catalog-imports/tough-glass-top-table/foto5.webp",
-        "catalog-imports/tough-glass-top-table/foto6.webp",
-        "catalog-imports/tough-glass-top-table/foto7.webp",
-        "catalog-imports/tough-glass-top-table/foto8.webp",
-        "catalog-imports/tough-glass-top-table/foto9.webp",
-        "catalog-imports/tough-glass-top-table/foto10.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "tough-powder-coated-top-table",
-      "legacyKey": "dining-tables",
-      "code": "PF-258",
-      "name": "Tough Powder-coated Top Table",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Tough Powder-coated Top Table commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/tough-powder-coated-top-table/foto1.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto2.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto3.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto4.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto5.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto6.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto7.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto8.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto9.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto10.webp",
-        "catalog-imports/tough-powder-coated-top-table/foto11.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "shade-chair-with-casters",
-      "legacyKey": "meeting-chairs",
-      "code": "PF-259",
-      "name": "Shade Chair with Casters",
-      "categories": [
-        "meeting-chairs",
-        "dining-chairs",
-        "office",
-        "commercial"
-      ],
-      "productType": "Meeting Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Moulded Shell",
-        "Powder-Coated Steel"
-      ],
-      "styles": [
-        "Contemporary",
-        "Functional"
-      ],
-      "settings": [
-        "Office",
-        "Meeting Room",
-        "Cafe"
-      ],
-      "features": [],
-      "desc": "Shade Chair with Casters contract chair engineered for meeting rooms, collaborative studios, and everyday commercial use.",
-      "dims": "Made to project specification",
-      "materialsText": "Moulded Shell, Powder-Coated Steel",
-      "goodFor": "Office, Meeting Room, Cafe",
-      "images": [
-        "catalog-imports/shade-chair-with-casters/foto1.webp",
-        "catalog-imports/shade-chair-with-casters/foto2.webp",
-        "catalog-imports/shade-chair-with-casters/foto3.webp",
-        "catalog-imports/shade-chair-with-casters/foto4.webp",
-        "catalog-imports/shade-chair-with-casters/foto5.webp",
-        "catalog-imports/shade-chair-with-casters/foto6.webp",
-        "catalog-imports/shade-chair-with-casters/foto7.webp",
-        "catalog-imports/shade-chair-with-casters/foto8.webp",
-        "catalog-imports/shade-chair-with-casters/foto9.webp",
-        "catalog-imports/shade-chair-with-casters/foto10.webp",
-        "catalog-imports/shade-chair-with-casters/foto11.webp",
-        "catalog-imports/shade-chair-with-casters/foto12.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "shade-chair-with-fixed-glides",
-      "legacyKey": "meeting-chairs",
-      "code": "PF-260",
-      "name": "Shade Chair with Fixed Glides",
-      "categories": [
-        "meeting-chairs",
-        "dining-chairs",
-        "office",
-        "commercial"
-      ],
-      "productType": "Meeting Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Moulded Shell",
-        "Powder-Coated Steel"
-      ],
-      "styles": [
-        "Contemporary",
-        "Functional"
-      ],
-      "settings": [
-        "Office",
-        "Meeting Room",
-        "Cafe"
-      ],
-      "features": [],
-      "desc": "Shade Chair with Fixed Glides contract chair engineered for meeting rooms, collaborative studios, and everyday commercial use.",
-      "dims": "Made to project specification",
-      "materialsText": "Moulded Shell, Powder-Coated Steel",
-      "goodFor": "Office, Meeting Room, Cafe",
-      "images": [
-        "catalog-imports/shade-chair-with-fixed-glides/foto1.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto2.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto3.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto4.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto5.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto6.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto7.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto8.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto9.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto10.webp",
-        "catalog-imports/shade-chair-with-fixed-glides/foto11.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "shade-round-pedestal-table",
-      "legacyKey": "dining-tables",
-      "code": "PF-261",
-      "name": "Shade Round Pedestal Table",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office",
-        "coffee-tables",
-        "side-tables"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Shade Round Pedestal Table commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/shade-round-pedestal-table/foto1.webp",
-        "catalog-imports/shade-round-pedestal-table/foto2.webp",
-        "catalog-imports/shade-round-pedestal-table/foto3.webp",
-        "catalog-imports/shade-round-pedestal-table/foto4.webp",
-        "catalog-imports/shade-round-pedestal-table/foto5.webp",
-        "catalog-imports/shade-round-pedestal-table/foto6.webp",
-        "catalog-imports/shade-round-pedestal-table/foto7.webp",
-        "catalog-imports/shade-round-pedestal-table/foto8.webp",
-        "catalog-imports/shade-round-pedestal-table/foto9.webp",
-        "catalog-imports/shade-round-pedestal-table/foto10.webp",
-        "catalog-imports/shade-round-pedestal-table/foto11.webp",
-        "catalog-imports/shade-round-pedestal-table/foto12.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "loop-round-table",
-      "legacyKey": "dining-tables",
-      "code": "PF-262",
-      "name": "Loop Round Table",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office",
-        "coffee-tables",
-        "side-tables"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Loop Round Table commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/loop-round-table/foto1.webp",
-        "catalog-imports/loop-round-table/foto2.webp",
-        "catalog-imports/loop-round-table/foto3.webp",
-        "catalog-imports/loop-round-table/foto4.webp",
-        "catalog-imports/loop-round-table/foto5.webp",
-        "catalog-imports/loop-round-table/foto6.webp",
-        "catalog-imports/loop-round-table/foto7.webp",
-        "catalog-imports/loop-round-table/foto8.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "loop-round-table-with-casters",
-      "legacyKey": "dining-tables",
-      "code": "PF-263",
-      "name": "Loop Round Table with Casters",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office",
-        "coffee-tables",
-        "side-tables"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Loop Round Table with Casters commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/loop-round-table-with-casters/foto1.webp",
-        "catalog-imports/loop-round-table-with-casters/foto2.webp",
-        "catalog-imports/loop-round-table-with-casters/foto3.webp",
-        "catalog-imports/loop-round-table-with-casters/foto4.webp",
-        "catalog-imports/loop-round-table-with-casters/foto5.webp",
-        "catalog-imports/loop-round-table-with-casters/foto6.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "loop-square-table",
-      "legacyKey": "dining-tables",
-      "code": "PF-264",
-      "name": "Loop Square Table",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office",
-        "coffee-tables"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Loop Square Table commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/loop-square-table/foto1.webp",
-        "catalog-imports/loop-square-table/foto2.webp",
-        "catalog-imports/loop-square-table/foto3.webp",
-        "catalog-imports/loop-square-table/foto4.webp",
-        "catalog-imports/loop-square-table/foto5.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "venus-coffee-table",
-      "legacyKey": "coffee-tables",
-      "code": "PF-265",
-      "name": "Venus Coffee Table",
-      "categories": [
-        "coffee-tables",
-        "side-tables",
-        "commercial",
-        "office"
-      ],
-      "productType": "Coffee Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Sintered Stone",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Minimalist"
-      ],
-      "settings": [
-        "Hotel",
-        "Lounge",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Venus Coffee Table contract coffee table engineered for hotel lobbies, executive lounges, and commercial reception areas.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Sintered Stone, Timber",
-      "goodFor": "Hotel, Lounge, Office",
-      "images": [
-        "catalog-imports/venus-coffee-table/foto1.webp",
-        "catalog-imports/venus-coffee-table/foto2.webp",
-        "catalog-imports/venus-coffee-table/foto3.webp",
-        "catalog-imports/venus-coffee-table/foto4.webp",
-        "catalog-imports/venus-coffee-table/foto5.webp",
-        "catalog-imports/venus-coffee-table/foto6.webp",
-        "catalog-imports/venus-coffee-table/foto7.webp",
-        "catalog-imports/venus-coffee-table/foto8.webp",
-        "catalog-imports/venus-coffee-table/foto9.webp",
-        "catalog-imports/venus-coffee-table/foto10.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "hera-table-series",
-      "legacyKey": "dining-tables",
-      "code": "PF-266",
-      "name": "Hera Table Series",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office",
-        "coffee-tables"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Hera Table Series commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/hera-table-series/foto1.webp",
-        "catalog-imports/hera-table-series/foto2.webp",
-        "catalog-imports/hera-table-series/foto3.webp",
-        "catalog-imports/hera-table-series/foto4.webp",
-        "catalog-imports/hera-table-series/foto5.webp",
-        "catalog-imports/hera-table-series/foto6.webp",
-        "catalog-imports/hera-table-series/foto7.webp",
-        "catalog-imports/hera-table-series/foto8.webp",
-        "catalog-imports/hera-table-series/foto9.webp",
-        "catalog-imports/hera-table-series/foto10.webp",
-        "catalog-imports/hera-table-series/foto11.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "gaea-table-series",
-      "legacyKey": "dining-tables",
-      "code": "PF-267",
-      "name": "Gaea Table Series",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office",
-        "coffee-tables"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Gaea Table Series commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/gaea-table-series/foto1.webp",
-        "catalog-imports/gaea-table-series/foto2.webp",
-        "catalog-imports/gaea-table-series/foto3.webp",
-        "catalog-imports/gaea-table-series/foto4.webp",
-        "catalog-imports/gaea-table-series/foto5.webp",
-        "catalog-imports/gaea-table-series/foto6.webp",
-        "catalog-imports/gaea-table-series/foto7.webp",
-        "catalog-imports/gaea-table-series/foto8.webp",
-        "catalog-imports/gaea-table-series/foto9.webp",
-        "catalog-imports/gaea-table-series/foto10.webp",
-        "catalog-imports/gaea-table-series/foto11.webp",
-        "catalog-imports/gaea-table-series/foto12.webp",
-        "catalog-imports/gaea-table-series/foto13.webp",
-        "catalog-imports/gaea-table-series/foto14.webp",
-        "catalog-imports/gaea-table-series/foto15.webp",
-        "catalog-imports/gaea-table-series/foto16.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "gaea-chair-series",
-      "legacyKey": "lounge-chairs",
-      "code": "PF-268",
-      "name": "Gaea Chair Series",
-      "categories": [
-        "lounge-chairs",
-        "commercial",
-        "office"
-      ],
-      "productType": "Lounge Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Upholstered Fabric",
-        "Steel Frame"
-      ],
-      "styles": [
-        "Contemporary",
-        "Sculptural"
-      ],
-      "settings": [
-        "Hotel",
-        "Lounge",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Gaea Chair Series commercial lounge chair crafted for hotel lobbies, corporate reception areas, and reading lounges.",
-      "dims": "Made to project specification",
-      "materialsText": "Upholstered Fabric, Steel Frame",
-      "goodFor": "Hotel, Lounge, Office",
-      "images": [
-        "catalog-imports/gaea-chair-series/foto1.webp",
-        "catalog-imports/gaea-chair-series/foto2.webp",
-        "catalog-imports/gaea-chair-series/foto3.webp",
-        "catalog-imports/gaea-chair-series/foto4.webp",
-        "catalog-imports/gaea-chair-series/foto5.webp",
-        "catalog-imports/gaea-chair-series/foto6.webp",
-        "catalog-imports/gaea-chair-series/foto7.webp",
-        "catalog-imports/gaea-chair-series/foto8.webp",
-        "catalog-imports/gaea-chair-series/foto9.webp",
-        "catalog-imports/gaea-chair-series/foto10.webp",
-        "catalog-imports/gaea-chair-series/foto11.webp",
-        "catalog-imports/gaea-chair-series/foto12.webp",
-        "catalog-imports/gaea-chair-series/foto13.webp",
-        "catalog-imports/gaea-chair-series/foto14.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "eros-table-series",
-      "legacyKey": "dining-tables",
-      "code": "PF-269",
-      "name": "Eros Table Series",
-      "categories": [
-        "dining-tables",
-        "commercial",
-        "office",
-        "coffee-tables"
-      ],
-      "productType": "Tables",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel",
-        "Laminate",
-        "Timber"
-      ],
-      "styles": [
-        "Contemporary",
-        "Architectural"
-      ],
-      "settings": [
-        "Restaurant",
-        "Cafe",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Eros Table Series commercial contract table designed for cafes, breakout lounges, meeting rooms, and hospitality dining.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel, Laminate, Timber",
-      "goodFor": "Restaurant, Cafe, Office",
-      "images": [
-        "catalog-imports/eros-table-series/foto1.webp",
-        "catalog-imports/eros-table-series/foto2.webp",
-        "catalog-imports/eros-table-series/foto3.webp",
-        "catalog-imports/eros-table-series/foto4.webp",
-        "catalog-imports/eros-table-series/foto5.webp",
-        "catalog-imports/eros-table-series/foto6.webp",
-        "catalog-imports/eros-table-series/foto7.webp",
-        "catalog-imports/eros-table-series/foto8.webp",
-        "catalog-imports/eros-table-series/foto9.webp",
-        "catalog-imports/eros-table-series/foto10.webp",
-        "catalog-imports/eros-table-series/foto11.webp",
-        "catalog-imports/eros-table-series/foto12.webp",
-        "catalog-imports/eros-table-series/foto13.webp",
-        "catalog-imports/eros-table-series/foto14.webp",
-        "catalog-imports/eros-table-series/foto15.webp",
-        "catalog-imports/eros-table-series/foto16.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "eros-chair-series",
-      "legacyKey": "lounge-chairs",
-      "code": "PF-270",
-      "name": "Eros Chair Series",
-      "categories": [
-        "lounge-chairs",
-        "commercial",
-        "office"
-      ],
-      "productType": "Lounge Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Upholstered Fabric",
-        "Steel Frame"
-      ],
-      "styles": [
-        "Contemporary",
-        "Sculptural"
-      ],
-      "settings": [
-        "Hotel",
-        "Lounge",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Eros Chair Series commercial lounge chair crafted for hotel lobbies, corporate reception areas, and reading lounges.",
-      "dims": "Made to project specification",
-      "materialsText": "Upholstered Fabric, Steel Frame",
-      "goodFor": "Hotel, Lounge, Office",
-      "images": [
-        "catalog-imports/eros-chair-series/foto1.webp",
-        "catalog-imports/eros-chair-series/foto2.webp",
-        "catalog-imports/eros-chair-series/foto3.webp",
-        "catalog-imports/eros-chair-series/foto4.webp",
-        "catalog-imports/eros-chair-series/foto5.webp",
-        "catalog-imports/eros-chair-series/foto6.webp",
-        "catalog-imports/eros-chair-series/foto7.webp",
-        "catalog-imports/eros-chair-series/foto8.webp",
-        "catalog-imports/eros-chair-series/foto9.webp",
-        "catalog-imports/eros-chair-series/foto10.webp",
-        "catalog-imports/eros-chair-series/foto11.webp",
-        "catalog-imports/eros-chair-series/foto12.webp",
-        "catalog-imports/eros-chair-series/foto13.webp",
-        "catalog-imports/eros-chair-series/foto14.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "spin-coat-stand-series",
-      "legacyKey": "storage",
-      "code": "PF-271",
-      "name": "Spin Coat Stand Series",
-      "categories": [
-        "storage",
-        "office",
-        "commercial"
-      ],
-      "productType": "Storage & Accessories",
-      "location": "Indoor",
-      "materials": [
-        "Powder-Coated Steel"
-      ],
-      "styles": [
-        "Minimalist",
-        "Architectural"
-      ],
-      "settings": [
-        "Office",
-        "Hotel",
-        "Reception"
-      ],
-      "features": [],
-      "desc": "Spin Coat Stand Series modular commercial coat stand and entry organiser built for offices, hotel suites, and reception spaces.",
-      "dims": "Made to project specification",
-      "materialsText": "Powder-Coated Steel",
-      "goodFor": "Office, Hotel, Reception",
-      "images": [
-        "catalog-imports/spin-coat-stand-series/foto1.webp",
-        "catalog-imports/spin-coat-stand-series/foto2.webp",
-        "catalog-imports/spin-coat-stand-series/foto3.webp",
-        "catalog-imports/spin-coat-stand-series/foto4.webp",
-        "catalog-imports/spin-coat-stand-series/foto5.webp",
-        "catalog-imports/spin-coat-stand-series/foto6.webp",
-        "catalog-imports/spin-coat-stand-series/foto7.webp",
-        "catalog-imports/spin-coat-stand-series/foto8.webp",
-        "catalog-imports/spin-coat-stand-series/foto9.webp",
-        "catalog-imports/spin-coat-stand-series/foto10.webp",
-        "catalog-imports/spin-coat-stand-series/foto11.webp",
-        "catalog-imports/spin-coat-stand-series/foto12.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "dimon-furniture-series",
-      "legacyKey": "meeting-chairs",
-      "code": "PF-272",
-      "name": "Dimon Furniture Series",
-      "categories": [
-        "meeting-chairs",
-        "dining-chairs",
-        "office",
-        "commercial"
-      ],
-      "productType": "Meeting Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Moulded Shell",
-        "Powder-Coated Steel"
-      ],
-      "styles": [
-        "Contemporary",
-        "Functional"
-      ],
-      "settings": [
-        "Office",
-        "Meeting Room",
-        "Cafe"
-      ],
-      "features": [],
-      "desc": "Dimon Furniture Series contract chair engineered for meeting rooms, collaborative studios, and everyday commercial use.",
-      "dims": "Made to project specification",
-      "materialsText": "Moulded Shell, Powder-Coated Steel",
-      "goodFor": "Office, Meeting Room, Cafe",
-      "images": [
-        "catalog-imports/dimon-furniture-series/foto1.webp",
-        "catalog-imports/dimon-furniture-series/foto2.webp",
-        "catalog-imports/dimon-furniture-series/foto3.webp",
-        "catalog-imports/dimon-furniture-series/foto4.webp",
-        "catalog-imports/dimon-furniture-series/foto5.webp",
-        "catalog-imports/dimon-furniture-series/foto6.webp",
-        "catalog-imports/dimon-furniture-series/foto7.webp",
-        "catalog-imports/dimon-furniture-series/foto8.webp",
-        "catalog-imports/dimon-furniture-series/foto9.webp",
-        "catalog-imports/dimon-furniture-series/foto10.webp",
-        "catalog-imports/dimon-furniture-series/foto11.webp",
-        "catalog-imports/dimon-furniture-series/foto12.webp",
-        "catalog-imports/dimon-furniture-series/foto13.webp",
-        "catalog-imports/dimon-furniture-series/foto14.webp",
-        "catalog-imports/dimon-furniture-series/foto15.webp",
-        "catalog-imports/dimon-furniture-series/foto16.webp",
-        "catalog-imports/dimon-furniture-series/foto17.webp",
-        "catalog-imports/dimon-furniture-series/foto18.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "tafu-chair-series",
-      "legacyKey": "lounge-chairs",
-      "code": "PF-273",
-      "name": "Tafu Chair Series",
-      "categories": [
-        "lounge-chairs",
-        "commercial",
-        "office"
-      ],
-      "productType": "Lounge Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Upholstered Fabric",
-        "Steel Frame"
-      ],
-      "styles": [
-        "Contemporary",
-        "Sculptural"
-      ],
-      "settings": [
-        "Hotel",
-        "Lounge",
-        "Office"
-      ],
-      "features": [],
-      "desc": "Tafu Chair Series commercial lounge chair crafted for hotel lobbies, corporate reception areas, and reading lounges.",
-      "dims": "Made to project specification",
-      "materialsText": "Upholstered Fabric, Steel Frame",
-      "goodFor": "Hotel, Lounge, Office",
-      "images": [
-        "catalog-imports/tafu-chair-series/foto1.webp",
-        "catalog-imports/tafu-chair-series/foto2.webp",
-        "catalog-imports/tafu-chair-series/foto3.webp",
-        "catalog-imports/tafu-chair-series/foto4.webp",
-        "catalog-imports/tafu-chair-series/foto5.webp",
-        "catalog-imports/tafu-chair-series/foto6.webp",
-        "catalog-imports/tafu-chair-series/foto7.webp",
-        "catalog-imports/tafu-chair-series/foto8.webp",
-        "catalog-imports/tafu-chair-series/foto9.webp",
-        "catalog-imports/tafu-chair-series/foto10.webp",
-        "catalog-imports/tafu-chair-series/foto11.webp",
-        "catalog-imports/tafu-chair-series/foto12.webp",
-        "catalog-imports/tafu-chair-series/foto13.webp",
-        "catalog-imports/tafu-chair-series/foto14.webp",
-        "catalog-imports/tafu-chair-series/foto15.webp",
-        "catalog-imports/tafu-chair-series/foto16.webp",
-        "catalog-imports/tafu-chair-series/foto17.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "jx-104",
-      "legacyKey": "meeting-chairs",
-      "code": "PF-274",
-      "name": "JX-104 Contract Chair",
-      "categories": [
-        "meeting-chairs",
-        "dining-chairs",
-        "office",
-        "commercial"
-      ],
-      "productType": "Meeting Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Moulded Shell",
-        "Powder-Coated Steel"
-      ],
-      "styles": [
-        "Contemporary",
-        "Functional"
-      ],
-      "settings": [
-        "Office",
-        "Meeting Room",
-        "Cafe"
-      ],
-      "features": [],
-      "desc": "JX-104 contract chair engineered for meeting rooms, collaborative studios, and everyday commercial use.",
-      "dims": "Made to project specification",
-      "materialsText": "Moulded Shell, Powder-Coated Steel",
-      "goodFor": "Office, Meeting Room, Cafe",
-      "images": [
-        "catalog-imports/jx-104/foto1.webp",
-        "catalog-imports/jx-104/foto2.webp",
-        "catalog-imports/jx-104/foto3.webp",
-        "catalog-imports/jx-104/foto4.webp",
-        "catalog-imports/jx-104/foto5.webp",
-        "catalog-imports/jx-104/foto6.webp",
-        "catalog-imports/jx-104/foto7.webp",
-        "catalog-imports/jx-104/foto8.webp",
-        "catalog-imports/jx-104/foto9.webp",
-        "catalog-imports/jx-104/foto10.webp",
-        "catalog-imports/jx-104/foto11.webp",
-        "catalog-imports/jx-104/foto12.webp",
-        "catalog-imports/jx-104/foto13.webp",
-        "catalog-imports/jx-104/foto14.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "jx-112",
-      "legacyKey": "lounge-chairs",
-      "code": "PF-275",
-      "name": "JX-112 Lounge Chair",
-      "categories": [
-        "lounge-chairs",
-        "commercial",
-        "office"
-      ],
-      "productType": "Lounge Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Upholstered Fabric",
-        "Steel Frame"
-      ],
-      "styles": [
-        "Contemporary",
-        "Sculptural"
-      ],
-      "settings": [
-        "Hotel",
-        "Lounge",
-        "Office"
-      ],
-      "features": [],
-      "desc": "JX-112 commercial lounge chair crafted for hotel lobbies, corporate reception areas, and reading lounges.",
-      "dims": "Made to project specification",
-      "materialsText": "Upholstered Fabric, Steel Frame",
-      "goodFor": "Hotel, Lounge, Office",
-      "images": [
-        "catalog-imports/jx-112/foto1.webp",
-        "catalog-imports/jx-112/foto2.webp",
-        "catalog-imports/jx-112/foto3.webp",
-        "catalog-imports/jx-112/foto4.webp",
-        "catalog-imports/jx-112/foto5.webp",
-        "catalog-imports/jx-112/foto6.webp",
-        "catalog-imports/jx-112/foto7.webp",
-        "catalog-imports/jx-112/foto8.webp",
-        "catalog-imports/jx-112/foto9.webp",
-        "catalog-imports/jx-112/foto10.webp",
-        "catalog-imports/jx-112/foto11.webp",
-        "catalog-imports/jx-112/foto12.webp",
-        "catalog-imports/jx-112/foto13.webp",
-        "catalog-imports/jx-112/foto14.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "jx-113",
-      "legacyKey": "meeting-chairs",
-      "code": "PF-276",
-      "name": "JX-113 Contract Chair",
-      "categories": [
-        "meeting-chairs",
-        "dining-chairs",
-        "office",
-        "commercial"
-      ],
-      "productType": "Meeting Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Moulded Shell",
-        "Powder-Coated Steel"
-      ],
-      "styles": [
-        "Contemporary",
-        "Functional"
-      ],
-      "settings": [
-        "Office",
-        "Meeting Room",
-        "Cafe"
-      ],
-      "features": [],
-      "desc": "JX-113 contract chair engineered for meeting rooms, collaborative studios, and everyday commercial use.",
-      "dims": "Made to project specification",
-      "materialsText": "Moulded Shell, Powder-Coated Steel",
-      "goodFor": "Office, Meeting Room, Cafe",
-      "images": [
-        "catalog-imports/jx-113/foto1.webp",
-        "catalog-imports/jx-113/foto2.webp",
-        "catalog-imports/jx-113/foto3.webp",
-        "catalog-imports/jx-113/foto4.webp",
-        "catalog-imports/jx-113/foto5.webp",
-        "catalog-imports/jx-113/foto6.webp",
-        "catalog-imports/jx-113/foto7.webp",
-        "catalog-imports/jx-113/foto8.webp",
-        "catalog-imports/jx-113/foto9.webp",
-        "catalog-imports/jx-113/foto10.webp",
-        "catalog-imports/jx-113/foto11.webp",
-        "catalog-imports/jx-113/foto12.webp",
-        "catalog-imports/jx-113/foto13.webp",
-        "catalog-imports/jx-113/foto14.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "jx-114",
-      "legacyKey": "lounge-chairs",
-      "code": "PF-277",
-      "name": "JX-114 Lounge Chair",
-      "categories": [
-        "lounge-chairs",
-        "commercial",
-        "office"
-      ],
-      "productType": "Lounge Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Upholstered Fabric",
-        "Steel Frame"
-      ],
-      "styles": [
-        "Contemporary",
-        "Sculptural"
-      ],
-      "settings": [
-        "Hotel",
-        "Lounge",
-        "Office"
-      ],
-      "features": [],
-      "desc": "JX-114 commercial lounge chair crafted for hotel lobbies, corporate reception areas, and reading lounges.",
-      "dims": "Made to project specification",
-      "materialsText": "Upholstered Fabric, Steel Frame",
-      "goodFor": "Hotel, Lounge, Office",
-      "images": [
-        "catalog-imports/jx-114/foto1.webp",
-        "catalog-imports/jx-114/foto2.webp",
-        "catalog-imports/jx-114/foto3.webp",
-        "catalog-imports/jx-114/foto4.webp",
-        "catalog-imports/jx-114/foto5.webp",
-        "catalog-imports/jx-114/foto6.webp",
-        "catalog-imports/jx-114/foto7.webp",
-        "catalog-imports/jx-114/foto8.webp",
-        "catalog-imports/jx-114/foto9.webp",
-        "catalog-imports/jx-114/foto10.webp",
-        "catalog-imports/jx-114/foto11.webp",
-        "catalog-imports/jx-114/foto12.webp",
-        "catalog-imports/jx-114/foto13.webp",
-        "catalog-imports/jx-114/foto14.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "jx-115",
-      "legacyKey": "lounge-chairs",
-      "code": "PF-278",
-      "name": "JX-115 Lounge Chair",
-      "categories": [
-        "lounge-chairs",
-        "commercial",
-        "office"
-      ],
-      "productType": "Lounge Chairs",
-      "location": "Indoor",
-      "materials": [
-        "Upholstered Fabric",
-        "Steel Frame"
-      ],
-      "styles": [
-        "Contemporary",
-        "Sculptural"
-      ],
-      "settings": [
-        "Hotel",
-        "Lounge",
-        "Office"
-      ],
-      "features": [],
-      "desc": "JX-115 commercial lounge chair crafted for hotel lobbies, corporate reception areas, and reading lounges.",
-      "dims": "Made to project specification",
-      "materialsText": "Upholstered Fabric, Steel Frame",
-      "goodFor": "Hotel, Lounge, Office",
-      "images": [
-        "catalog-imports/jx-115/foto1.webp",
-        "catalog-imports/jx-115/foto2.webp",
-        "catalog-imports/jx-115/foto3.webp",
-        "catalog-imports/jx-115/foto4.webp",
-        "catalog-imports/jx-115/foto5.webp",
-        "catalog-imports/jx-115/foto6.webp",
-        "catalog-imports/jx-115/foto7.webp",
-        "catalog-imports/jx-115/foto8.webp",
-        "catalog-imports/jx-115/foto9.webp",
-        "catalog-imports/jx-115/foto10.webp",
-        "catalog-imports/jx-115/foto11.webp",
-        "catalog-imports/jx-115/foto12.webp",
-        "catalog-imports/jx-115/foto13.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
       "id": "rope-karin",
       "legacyKey": "dining-chairs",
-      "code": "PF-279",
+      "code": "PF-253",
       "name": "Karin Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14142,11 +12841,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-karin/foto7.webp",
         "catalog-imports/rope-karin/foto8.webp",
         "catalog-imports/rope-karin/foto9.webp",
-        "catalog-imports/rope-karin/foto10.webp",
-        "catalog-imports/rope-karin/foto11.webp",
-        "catalog-imports/rope-karin/foto12.webp",
-        "catalog-imports/rope-karin/foto13.webp",
-        "catalog-imports/rope-karin/foto14.webp"
+        "catalog-imports/rope-karin/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14155,7 +12850,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-luri",
       "legacyKey": "dining-chairs",
-      "code": "PF-280",
+      "code": "PF-254",
       "name": "Luri Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14192,11 +12887,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-luri/foto7.webp",
         "catalog-imports/rope-luri/foto8.webp",
         "catalog-imports/rope-luri/foto9.webp",
-        "catalog-imports/rope-luri/foto10.webp",
-        "catalog-imports/rope-luri/foto11.webp",
-        "catalog-imports/rope-luri/foto12.webp",
-        "catalog-imports/rope-luri/foto13.webp",
-        "catalog-imports/rope-luri/foto14.webp"
+        "catalog-imports/rope-luri/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14205,7 +12896,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-fonne",
       "legacyKey": "dining-chairs",
-      "code": "PF-281",
+      "code": "PF-255",
       "name": "Fonne Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14242,11 +12933,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-fonne/foto7.webp",
         "catalog-imports/rope-fonne/foto8.webp",
         "catalog-imports/rope-fonne/foto9.webp",
-        "catalog-imports/rope-fonne/foto10.webp",
-        "catalog-imports/rope-fonne/foto11.webp",
-        "catalog-imports/rope-fonne/foto12.webp",
-        "catalog-imports/rope-fonne/foto13.webp",
-        "catalog-imports/rope-fonne/foto14.webp"
+        "catalog-imports/rope-fonne/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14255,7 +12942,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-alata",
       "legacyKey": "dining-chairs",
-      "code": "PF-282",
+      "code": "PF-256",
       "name": "Alata Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14292,9 +12979,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-alata/foto7.webp",
         "catalog-imports/rope-alata/foto8.webp",
         "catalog-imports/rope-alata/foto9.webp",
-        "catalog-imports/rope-alata/foto10.webp",
-        "catalog-imports/rope-alata/foto11.webp",
-        "catalog-imports/rope-alata/foto12.webp"
+        "catalog-imports/rope-alata/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14303,7 +12988,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-calvi",
       "legacyKey": "dining-chairs",
-      "code": "PF-283",
+      "code": "PF-257",
       "name": "Calvi Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14340,9 +13025,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-calvi/foto7.webp",
         "catalog-imports/rope-calvi/foto8.webp",
         "catalog-imports/rope-calvi/foto9.webp",
-        "catalog-imports/rope-calvi/foto10.webp",
-        "catalog-imports/rope-calvi/foto11.webp",
-        "catalog-imports/rope-calvi/foto12.webp"
+        "catalog-imports/rope-calvi/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14351,7 +13034,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-moltifao",
       "legacyKey": "dining-chairs",
-      "code": "PF-284",
+      "code": "PF-258",
       "name": "Moltifao Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14388,11 +13071,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-moltifao/foto7.webp",
         "catalog-imports/rope-moltifao/foto8.webp",
         "catalog-imports/rope-moltifao/foto9.webp",
-        "catalog-imports/rope-moltifao/foto10.webp",
-        "catalog-imports/rope-moltifao/foto11.webp",
-        "catalog-imports/rope-moltifao/foto12.webp",
-        "catalog-imports/rope-moltifao/foto13.webp",
-        "catalog-imports/rope-moltifao/foto14.webp"
+        "catalog-imports/rope-moltifao/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14401,7 +13080,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-mahon",
       "legacyKey": "dining-chairs",
-      "code": "PF-285",
+      "code": "PF-259",
       "name": "Mahon Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14438,10 +13117,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-mahon/foto7.webp",
         "catalog-imports/rope-mahon/foto8.webp",
         "catalog-imports/rope-mahon/foto9.webp",
-        "catalog-imports/rope-mahon/foto10.webp",
-        "catalog-imports/rope-mahon/foto11.webp",
-        "catalog-imports/rope-mahon/foto12.webp",
-        "catalog-imports/rope-mahon/foto13.webp"
+        "catalog-imports/rope-mahon/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14450,7 +13126,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-ibiza",
       "legacyKey": "dining-chairs",
-      "code": "PF-286",
+      "code": "PF-260",
       "name": "Ibiza Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14487,11 +13163,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-ibiza/foto7.webp",
         "catalog-imports/rope-ibiza/foto8.webp",
         "catalog-imports/rope-ibiza/foto9.webp",
-        "catalog-imports/rope-ibiza/foto10.webp",
-        "catalog-imports/rope-ibiza/foto11.webp",
-        "catalog-imports/rope-ibiza/foto12.webp",
-        "catalog-imports/rope-ibiza/foto13.webp",
-        "catalog-imports/rope-ibiza/foto14.webp"
+        "catalog-imports/rope-ibiza/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14500,7 +13172,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-haria",
       "legacyKey": "dining-chairs",
-      "code": "PF-287",
+      "code": "PF-261",
       "name": "Haria Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14537,10 +13209,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-haria/foto7.webp",
         "catalog-imports/rope-haria/foto8.webp",
         "catalog-imports/rope-haria/foto9.webp",
-        "catalog-imports/rope-haria/foto10.webp",
-        "catalog-imports/rope-haria/foto11.webp",
-        "catalog-imports/rope-haria/foto12.webp",
-        "catalog-imports/rope-haria/foto13.webp"
+        "catalog-imports/rope-haria/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14549,7 +13218,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-pula",
       "legacyKey": "dining-chairs",
-      "code": "PF-288",
+      "code": "PF-262",
       "name": "Pula Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14586,11 +13255,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-pula/foto7.webp",
         "catalog-imports/rope-pula/foto8.webp",
         "catalog-imports/rope-pula/foto9.webp",
-        "catalog-imports/rope-pula/foto10.webp",
-        "catalog-imports/rope-pula/foto11.webp",
-        "catalog-imports/rope-pula/foto12.webp",
-        "catalog-imports/rope-pula/foto13.webp",
-        "catalog-imports/rope-pula/foto14.webp"
+        "catalog-imports/rope-pula/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14599,7 +13264,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-lipari",
       "legacyKey": "dining-chairs",
-      "code": "PF-289",
+      "code": "PF-263",
       "name": "Lipari Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14642,9 +13307,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-lipari/foto13.webp",
         "catalog-imports/rope-lipari/foto14.webp",
         "catalog-imports/rope-lipari/foto15.webp",
-        "catalog-imports/rope-lipari/foto16.webp",
-        "catalog-imports/rope-lipari/foto17.webp",
-        "catalog-imports/rope-lipari/foto18.webp"
+        "catalog-imports/rope-lipari/foto16.webp"
       ],
       "captions": [],
       "published": true,
@@ -14653,7 +13316,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-galeria",
       "legacyKey": "dining-chairs",
-      "code": "PF-290",
+      "code": "PF-264",
       "name": "Galeria Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14707,9 +13370,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-galeria/foto25.webp",
         "catalog-imports/rope-galeria/foto26.webp",
         "catalog-imports/rope-galeria/foto27.webp",
-        "catalog-imports/rope-galeria/foto28.webp",
-        "catalog-imports/rope-galeria/foto29.webp",
-        "catalog-imports/rope-galeria/foto30.webp"
+        "catalog-imports/rope-galeria/foto28.webp"
       ],
       "captions": [],
       "published": true,
@@ -14718,7 +13379,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-palma",
       "legacyKey": "dining-chairs",
-      "code": "PF-291",
+      "code": "PF-265",
       "name": "Palma Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14755,11 +13416,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-palma/foto7.webp",
         "catalog-imports/rope-palma/foto8.webp",
         "catalog-imports/rope-palma/foto9.webp",
-        "catalog-imports/rope-palma/foto10.webp",
-        "catalog-imports/rope-palma/foto11.webp",
-        "catalog-imports/rope-palma/foto12.webp",
-        "catalog-imports/rope-palma/foto13.webp",
-        "catalog-imports/rope-palma/foto14.webp"
+        "catalog-imports/rope-palma/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14768,7 +13425,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-oia",
       "legacyKey": "dining-chairs",
-      "code": "PF-292",
+      "code": "PF-266",
       "name": "Oia Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14811,12 +13468,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-oia/foto13.webp",
         "catalog-imports/rope-oia/foto14.webp",
         "catalog-imports/rope-oia/foto15.webp",
-        "catalog-imports/rope-oia/foto16.webp",
-        "catalog-imports/rope-oia/foto17.webp",
-        "catalog-imports/rope-oia/foto18.webp",
-        "catalog-imports/rope-oia/foto19.webp",
-        "catalog-imports/rope-oia/foto20.webp",
-        "catalog-imports/rope-oia/foto21.webp"
+        "catalog-imports/rope-oia/foto16.webp"
       ],
       "captions": [],
       "published": true,
@@ -14825,7 +13477,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-milos",
       "legacyKey": "dining-chairs",
-      "code": "PF-293",
+      "code": "PF-267",
       "name": "Milos Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14865,11 +13517,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-milos/foto10.webp",
         "catalog-imports/rope-milos/foto11.webp",
         "catalog-imports/rope-milos/foto12.webp",
-        "catalog-imports/rope-milos/foto13.webp",
-        "catalog-imports/rope-milos/foto14.webp",
-        "catalog-imports/rope-milos/foto15.webp",
-        "catalog-imports/rope-milos/foto16.webp",
-        "catalog-imports/rope-milos/foto17.webp"
+        "catalog-imports/rope-milos/foto13.webp"
       ],
       "captions": [],
       "published": true,
@@ -14878,7 +13526,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c506-rt",
       "legacyKey": "dining-chairs",
-      "code": "PF-294",
+      "code": "PF-268",
       "name": "C506-RT Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14915,8 +13563,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c506-rt/foto7.webp",
         "catalog-imports/rope-c506-rt/foto8.webp",
         "catalog-imports/rope-c506-rt/foto9.webp",
-        "catalog-imports/rope-c506-rt/foto10.webp",
-        "catalog-imports/rope-c506-rt/foto11.webp"
+        "catalog-imports/rope-c506-rt/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14925,7 +13572,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c505-rp",
       "legacyKey": "dining-chairs",
-      "code": "PF-295",
+      "code": "PF-269",
       "name": "C505-RP Rope Chair",
       "categories": [
         "dining-chairs",
@@ -14962,8 +13609,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c505-rp/foto7.webp",
         "catalog-imports/rope-c505-rp/foto8.webp",
         "catalog-imports/rope-c505-rp/foto9.webp",
-        "catalog-imports/rope-c505-rp/foto10.webp",
-        "catalog-imports/rope-c505-rp/foto11.webp"
+        "catalog-imports/rope-c505-rp/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -14972,7 +13618,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c520-rp",
       "legacyKey": "dining-chairs",
-      "code": "PF-296",
+      "code": "PF-270",
       "name": "C520-RP Rope Chair",
       "categories": [
         "dining-chairs",
@@ -15009,8 +13655,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c520-rp/foto7.webp",
         "catalog-imports/rope-c520-rp/foto8.webp",
         "catalog-imports/rope-c520-rp/foto9.webp",
-        "catalog-imports/rope-c520-rp/foto10.webp",
-        "catalog-imports/rope-c520-rp/foto11.webp"
+        "catalog-imports/rope-c520-rp/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -15019,7 +13664,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c519-rp",
       "legacyKey": "dining-chairs",
-      "code": "PF-297",
+      "code": "PF-271",
       "name": "C519-RP Rope Chair",
       "categories": [
         "dining-chairs",
@@ -15056,8 +13701,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c519-rp/foto7.webp",
         "catalog-imports/rope-c519-rp/foto8.webp",
         "catalog-imports/rope-c519-rp/foto9.webp",
-        "catalog-imports/rope-c519-rp/foto10.webp",
-        "catalog-imports/rope-c519-rp/foto11.webp"
+        "catalog-imports/rope-c519-rp/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -15066,7 +13710,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c535-rp",
       "legacyKey": "dining-chairs",
-      "code": "PF-298",
+      "code": "PF-272",
       "name": "C535-RP Rope Chair",
       "categories": [
         "dining-chairs",
@@ -15103,9 +13747,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c535-rp/foto7.webp",
         "catalog-imports/rope-c535-rp/foto8.webp",
         "catalog-imports/rope-c535-rp/foto9.webp",
-        "catalog-imports/rope-c535-rp/foto10.webp",
-        "catalog-imports/rope-c535-rp/foto11.webp",
-        "catalog-imports/rope-c535-rp/foto12.webp"
+        "catalog-imports/rope-c535-rp/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -15114,7 +13756,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c540-rt",
       "legacyKey": "dining-chairs",
-      "code": "PF-299",
+      "code": "PF-273",
       "name": "C540-RT Rope Chair",
       "categories": [
         "dining-chairs",
@@ -15153,8 +13795,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c540-rt/foto9.webp",
         "catalog-imports/rope-c540-rt/foto10.webp",
         "catalog-imports/rope-c540-rt/foto11.webp",
-        "catalog-imports/rope-c540-rt/foto12.webp",
-        "catalog-imports/rope-c540-rt/foto13.webp"
+        "catalog-imports/rope-c540-rt/foto12.webp"
       ],
       "captions": [],
       "published": true,
@@ -15163,7 +13804,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c484-rp",
       "legacyKey": "dining-chairs",
-      "code": "PF-300",
+      "code": "PF-274",
       "name": "C484-RP Rope Chair",
       "categories": [
         "dining-chairs",
@@ -15199,8 +13840,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c484-rp/foto6.webp",
         "catalog-imports/rope-c484-rp/foto8.webp",
         "catalog-imports/rope-c484-rp/foto9.webp",
-        "catalog-imports/rope-c484-rp/foto10.webp",
-        "catalog-imports/rope-c484-rp/foto11.webp"
+        "catalog-imports/rope-c484-rp/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -15209,7 +13849,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c474-rp",
       "legacyKey": "dining-chairs",
-      "code": "PF-301",
+      "code": "PF-275",
       "name": "C474-RP Rope Chair",
       "categories": [
         "dining-chairs",
@@ -15246,8 +13886,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c474-rp/foto7.webp",
         "catalog-imports/rope-c474-rp/foto8.webp",
         "catalog-imports/rope-c474-rp/foto9.webp",
-        "catalog-imports/rope-c474-rp/foto10.webp",
-        "catalog-imports/rope-c474-rp/foto11.webp"
+        "catalog-imports/rope-c474-rp/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -15256,7 +13895,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c487-rp",
       "legacyKey": "dining-chairs",
-      "code": "PF-302",
+      "code": "PF-276",
       "name": "C487-RP Rope Chair",
       "categories": [
         "dining-chairs",
@@ -15293,8 +13932,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c487-rp/foto7.webp",
         "catalog-imports/rope-c487-rp/foto8.webp",
         "catalog-imports/rope-c487-rp/foto9.webp",
-        "catalog-imports/rope-c487-rp/foto10.webp",
-        "catalog-imports/rope-c487-rp/foto11.webp"
+        "catalog-imports/rope-c487-rp/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -15303,7 +13941,7 @@ window.PACTFORM_DATA = {
     {
       "id": "rope-c485-rp",
       "legacyKey": "dining-chairs",
-      "code": "PF-303",
+      "code": "PF-277",
       "name": "C485-RP Rope Chair",
       "categories": [
         "dining-chairs",
@@ -15340,8 +13978,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/rope-c485-rp/foto7.webp",
         "catalog-imports/rope-c485-rp/foto8.webp",
         "catalog-imports/rope-c485-rp/foto9.webp",
-        "catalog-imports/rope-c485-rp/foto10.webp",
-        "catalog-imports/rope-c485-rp/foto11.webp"
+        "catalog-imports/rope-c485-rp/foto10.webp"
       ],
       "captions": [],
       "published": true,
@@ -15350,12 +13987,11 @@ window.PACTFORM_DATA = {
     {
       "id": "cancun",
       "legacyKey": "lounge-chairs",
-      "code": "PF-304",
+      "code": "PF-278",
       "name": "Cancun Outdoor Sofa",
       "categories": [
         "lounge-chairs",
         "outdoor",
-        "outdoor-tables",
         "commercial"
       ],
       "productType": "Outdoor Lounge & Sofa",
@@ -15390,11 +14026,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/cancun/foto8.webp",
         "catalog-imports/cancun/foto9.webp",
         "catalog-imports/cancun/foto10.webp",
-        "catalog-imports/cancun/foto11.webp",
-        "catalog-imports/cancun/foto12.webp",
-        "catalog-imports/cancun/foto13.webp",
-        "catalog-imports/cancun/foto14.webp",
-        "catalog-imports/cancun/foto15.webp"
+        "catalog-imports/cancun/foto11.webp"
       ],
       "captions": [],
       "published": true,
@@ -15403,12 +14035,11 @@ window.PACTFORM_DATA = {
     {
       "id": "anafi",
       "legacyKey": "lounge-chairs",
-      "code": "PF-305",
+      "code": "PF-279",
       "name": "Anafi Outdoor Sofa",
       "categories": [
         "lounge-chairs",
         "outdoor",
-        "outdoor-tables",
         "commercial"
       ],
       "productType": "Outdoor Lounge & Sofa",
@@ -15455,12 +14086,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/anafi/foto20.webp",
         "catalog-imports/anafi/foto21.webp",
         "catalog-imports/anafi/foto22.webp",
-        "catalog-imports/anafi/foto23.webp",
-        "catalog-imports/anafi/foto24.webp",
-        "catalog-imports/anafi/foto25.webp",
-        "catalog-imports/anafi/foto26.webp",
-        "catalog-imports/anafi/foto27.webp",
-        "catalog-imports/anafi/foto28.webp"
+        "catalog-imports/anafi/foto23.webp"
       ],
       "captions": [],
       "published": true,
@@ -15469,12 +14095,11 @@ window.PACTFORM_DATA = {
     {
       "id": "mykonos",
       "legacyKey": "lounge-chairs",
-      "code": "PF-306",
+      "code": "PF-280",
       "name": "Mykonos Outdoor Sofa",
       "categories": [
         "lounge-chairs",
         "outdoor",
-        "outdoor-tables",
         "commercial"
       ],
       "productType": "Outdoor Lounge & Sofa",
@@ -15514,50 +14139,7 @@ window.PACTFORM_DATA = {
         "catalog-imports/mykonos/foto13.webp",
         "catalog-imports/mykonos/foto14.webp",
         "catalog-imports/mykonos/foto15.webp",
-        "catalog-imports/mykonos/foto16.webp",
-        "catalog-imports/mykonos/foto17.webp",
-        "catalog-imports/mykonos/foto18.webp",
-        "catalog-imports/mykonos/foto19.webp"
-      ],
-      "captions": [],
-      "published": true,
-      "flags": []
-    },
-    {
-      "id": "patmos",
-      "legacyKey": "lounge-chairs",
-      "code": "PF-307",
-      "name": "Patmos Outdoor Sofa",
-      "categories": [
-        "lounge-chairs",
-        "outdoor",
-        "outdoor-tables",
-        "commercial"
-      ],
-      "productType": "Outdoor Lounge & Sofa",
-      "location": "Outdoor",
-      "materials": [
-        "Aluminium",
-        "Outdoor Rope",
-        "Weatherproof Fabric"
-      ],
-      "styles": [
-        "Contemporary",
-        "Resort"
-      ],
-      "settings": [
-        "Hotel",
-        "Resort",
-        "Terrace"
-      ],
-      "features": [],
-      "desc": "Patmos weatherproof outdoor lounge & sofa collection designed for resort terraces, pool decks, and hospitality venues.",
-      "dims": "Made to project specification",
-      "materialsText": "Aluminium, Outdoor Rope, Weatherproof Fabric",
-      "goodFor": "Hotel, Resort, Terrace",
-      "images": [
-        "catalog-imports/patmos/foto1.webp",
-        "catalog-imports/patmos/foto2.webp"
+        "catalog-imports/mykonos/foto16.webp"
       ],
       "captions": [],
       "published": true,
